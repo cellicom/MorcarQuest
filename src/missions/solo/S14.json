@@ -1,0 +1,314 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Mago del Sonno 1: Il Salvataggio della Corona",
+ "description": "Recuperate la Corona dell'Imperatore, rubata dal Goblin Lengrati mentre tutti dormivano, e tornate alle scale.",
+ "wandering": "goblin",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "bookcase",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "torturetable",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "mummy",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "zombie",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "throne",
+   "at": "3-9",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "gargoyle",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "pit",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "fimir",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "rock",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chest",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "rock",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "gargoyle",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "zombie",
+   "at": "19-26",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "3-25",
+   "b": "3-26"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "10-24",
+   "b": "11-24"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "18-17",
+   "b": "19-17"
+  }
+ ],
+ "searches": [
+  "7-24",
+  "15-4",
+  "6-2",
+  "9-18"
+ ],
+ "events": {
+  "find@7-24": [
+   {
+    "type": "message",
+    "text": "La cassa contiene 30 monete d'oro."
+   }
+  ],
+  "find@15-4": [
+   {
+    "type": "message",
+    "text": "Chi apre il forziere è subito attaccato da 2 Goblin, piazzati come mostri erranti."
+   }
+  ],
+  "find@6-2": [
+   {
+    "type": "message",
+    "text": "Nascosta nella tomba c'è la Corona dell'Imperatore."
+   }
+  ],
+  "find@9-18": [
+   {
+    "type": "message",
+    "text": "Il camino è vecchio e danneggiato: chi cerca un tesoro qui riceve una pietra in testa e perde 2 Punti Corpo."
+   }
+  ],
+  "end@9-12": [
+   {
+    "type": "message",
+    "text": "Tornate con la Corona."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "Il Mago del Sonno 1: Il Salvataggio della Corona": "The Sleep Wizard 1: The Rescue of the Crown",
+   "Recuperate la Corona dell'Imperatore, rubata dal Goblin Lengrati mentre tutti dormivano, e tornate alle scale.": "Recover the Emperor's Crown, stolen by the Goblin Lengrati while everyone slept, and return to the stairway.",
+   "La cassa contiene 30 monete d'oro.": "The chest holds 30 gold coins.",
+   "Chi apre il forziere è subito attaccato da 2 Goblin, piazzati come mostri erranti.": "Whoever opens the chest is attacked at once by 2 Goblins, placed as wandering monsters.",
+   "Nascosta nella tomba c'è la Corona dell'Imperatore.": "The Emperor's Crown is hidden in the tomb.",
+   "Il camino è vecchio e danneggiato: chi cerca un tesoro qui riceve una pietra in testa e perde 2 Punti Corpo.": "The fireplace is old and damaged: whoever searches for treasure here is hit on the head by a stone and loses 2 Body Points.",
+   "Tornate con la Corona.": "Return with the Crown."
+  }
+ }
+}

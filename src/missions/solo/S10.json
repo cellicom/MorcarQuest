@@ -1,0 +1,478 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Caccia alle Creature 1: La Spada Caotica",
+ "description": "Morcar vuole risvegliare una creatura che dorme da secoli. Solo la Spada Caotica può distruggerla: trovatela e tornate alle scale.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "fireplace",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "cupboard",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "goblin",
+   "at": "1-7",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "goblin",
+   "at": "2-9",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "3-15",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-17",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "throne",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chest",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mummy",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chest",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chaoswarrior",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "pit",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chest",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "rock",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "rock",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "rock",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "rock",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "rock",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "goblin",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "pit",
+   "at": "13-14",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "gargoyle",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "15-1",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "gargoyle",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "rock",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "fimir",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "pit",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "orc",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "fimir",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "mummy",
+   "at": "17-20",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-5",
+   "b": "2-5"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "1-22",
+   "b": "2-22"
+  },
+  {
+   "a": "5-23",
+   "b": "6-23"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "secret": true,
+   "a": "18-3",
+   "b": "19-3"
+  }
+ ],
+ "searches": [
+  "12-11",
+  "4-7",
+  "5-11",
+  "9-19",
+  "16-10"
+ ],
+ "events": {
+  "find@12-11": [
+   {
+    "type": "message",
+    "text": "La Spada Caotica: a ogni attacco tira 1d6, è il numero di dadi d'attacco. Con uno scudo nero perdi 1 Punto Mente; a zero passi a Morcar."
+   }
+  ],
+  "find@4-7": [
+   {
+    "type": "message",
+    "text": "La cassa contiene 300 monete d'oro."
+   }
+  ],
+  "find@5-11": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto: il primo che lo apre è attaccato da un mostro errante."
+   }
+  ],
+  "find@9-19": [
+   {
+    "type": "message",
+    "text": "La cassa contiene 150 monete d'oro."
+   }
+  ],
+  "find@16-10": [
+   {
+    "type": "message",
+    "text": "Nascosto dietro l'armadio c'è il Bastone del Mago (carta artefatto)."
+   }
+  ],
+  "end@2-2": [
+   {
+    "type": "message",
+    "text": "Uscite con la Spada Caotica."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "La Caccia alle Creature 1: La Spada Caotica": "The Hunt for the Creatures 1: The Chaos Sword",
+   "Morcar vuole risvegliare una creatura che dorme da secoli. Solo la Spada Caotica può distruggerla: trovatela e tornate alle scale.": "Morcar wants to wake a creature that has slept for centuries. Only the Chaos Sword can destroy it: find it and return to the stairway.",
+   "La Spada Caotica: a ogni attacco tira 1d6, è il numero di dadi d'attacco. Con uno scudo nero perdi 1 Punto Mente; a zero passi a Morcar.": "The Chaos Sword: on every attack roll 1d6, that is the number of attack dice. On a black shield you lose 1 Mind Point; at zero you pass to Morcar.",
+   "La cassa contiene 300 monete d'oro.": "The chest holds 300 gold coins.",
+   "Il forziere è vuoto: il primo che lo apre è attaccato da un mostro errante.": "The chest is empty: the first to open it is attacked by a wandering monster.",
+   "La cassa contiene 150 monete d'oro.": "The chest holds 150 gold coins.",
+   "Nascosto dietro l'armadio c'è il Bastone del Mago (carta artefatto).": "Hidden behind the cupboard is the Wizard's Staff (artifact card).",
+   "Uscite con la Spada Caotica.": "Leave with the Chaos Sword."
+  }
+ }
+}

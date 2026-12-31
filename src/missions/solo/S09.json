@@ -1,0 +1,604 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Piaga degli Zombi",
+ "description": "Le caverne negli altopiani sono la fonte dei non morti: distruggete il Signore della Morte. Ogni vivente ucciso qui (anche un Eroe) può rialzarsi come Zombi o Scheletro.",
+ "wandering": "zombie",
+ "start": "19-13",
+ "exit": "19-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "weaponrack",
+   "at": "7-6",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "alchemistsbench",
+   "at": "10-11",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "gravestone",
+   "at": "14-6",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "gravestone",
+   "at": "14-9",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-9",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "spear",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chest",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chest",
+   "at": "2-17",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fimir",
+   "at": "2-21",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "rock",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "zombie",
+   "at": "5-9",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "zombie",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "zombie",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "rock",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "9-8",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "deathmaster",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "zombie",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "zombie",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "mummy",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "mummy",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "pit",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "zombie",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "pit",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "zombie",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "zombie",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "12-26",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "mummy",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "mummy",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "gargoyle",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "orc",
+   "at": "15-25",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "skeleton",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "spear",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "goblin",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "orc",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "orc",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "skeleton",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "rock",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "orc",
+   "at": "17-25",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "skeleton",
+   "at": "18-6",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "skeleton",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "skeleton",
+   "at": "18-8",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "orc",
+   "at": "18-19",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "goblin",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "pit",
+   "at": "19-24",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "goblin",
+   "at": "19-26",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "a": "5-12",
+   "b": "5-13"
+  },
+  {
+   "a": "5-14",
+   "b": "5-15"
+  },
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-22",
+   "b": "11-22"
+  },
+  {
+   "a": "11-9",
+   "b": "11-10"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "18-9",
+   "b": "19-9"
+  },
+  {
+   "a": "18-17",
+   "b": "19-17"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "1-18",
+   "b": "2-18"
+  },
+  {
+   "secret": true,
+   "a": "1-21",
+   "b": "2-21"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "secret": true,
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "secret": true,
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "secret": true,
+   "a": "16-25",
+   "b": "16-26"
+  }
+ ],
+ "searches": [
+  "2-15"
+ ],
+ "events": {
+  "reveal@17-23": [
+   {
+    "type": "message",
+    "text": "Questi Orchi hanno balestre: tiro a distanza con 3 dadi."
+   }
+  ],
+  "find@2-15": [
+   {
+    "type": "message",
+    "text": "Qui non si trovano trappole. La cassa di sinistra teletrasporta chi la apre nella stanza delle lapidi; le casse hanno acqua santa e 50 corone d'oro."
+   }
+  ],
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "Il Signore della Morte lancia Rianimazione, Comando, Dominio, Evoca non Morti."
+   }
+  ],
+  "defeated@9-12": [
+   {
+    "type": "message",
+    "text": "La fonte della piaga è distrutta."
+   }
+  ],
+  "end@19-13": [
+   {
+    "type": "message",
+    "text": "Tornate in superficie."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "deathmaster": {
+   "kind": "monster",
+   "name": "Signore della Morte",
+   "img": "Necromancer.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "La Piaga degli Zombi": "The Zombie Plague",
+   "Le caverne negli altopiani sono la fonte dei non morti: distruggete il Signore della Morte. Ogni vivente ucciso qui (anche un Eroe) può rialzarsi come Zombi o Scheletro.": "The caves in the highlands are the source of the undead: destroy the Lord of Death. Any living being killed here (even a Hero) may rise again as a Zombie or Skeleton.",
+   "Questi Orchi hanno balestre: tiro a distanza con 3 dadi.": "These Orcs have crossbows: ranged attack with 3 dice.",
+   "Qui non si trovano trappole. La cassa di sinistra teletrasporta chi la apre nella stanza delle lapidi; le casse hanno acqua santa e 50 corone d'oro.": "No traps are found here. The left chest teleports whoever opens it to the room of the tombstones; the chests hold holy water and 50 gold crowns.",
+   "Il Signore della Morte lancia Rianimazione, Comando, Dominio, Evoca non Morti.": "The Lord of Death casts Reanimation, Command, Domination, Summon Undead.",
+   "La fonte della piaga è distrutta.": "The source of the plague is destroyed.",
+   "Tornate in superficie.": "Return to the surface.",
+   "Signore della Morte": "Lord of Death"
+  }
+ }
+}

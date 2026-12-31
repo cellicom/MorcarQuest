@@ -1,0 +1,373 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "8. La Miniera di Belorn",
+ "description": "Morcar ha bloccato il passaggio principale. Loretome dice che un'altra via attraversa la Miniera di Belorn, un tempo la più ricca di tutte. I tunnel sono abbandonati e rischiano di crollare; i mostri li percorrono in cerca d'oro. Trovate la porta di legno che porta fuori.",
+ "wandering": "chaoswarrior",
+ "start": "1-26",
+ "exit": "19-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "3-22",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "rock",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "pit",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "chest",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "orc",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fimir",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "pit",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "gargoyle",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "3-5",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "4-3",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "4-4",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "mummy",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block2",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block2",
+   "at": "8-17",
+   "rot": 90
+  },
+  {
+   "id": "p23",
+   "type": "rock",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "rock",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "zombie",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "rock",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "rock",
+   "at": "13-26",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "rock",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "rock",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "19-18",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "19-19",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orc",
+   "at": "19-20",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "fimir",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "goblin",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "19-23",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "3-25",
+   "b": "3-26"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "13-9",
+   "b": "13-10"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  }
+ ],
+ "searches": [
+  "2-3"
+ ],
+ "events": {
+  "reveal@3-4": [
+   {
+    "type": "message",
+    "text": "Questo gargoyle è vivo e pronto a combattere. I tre forzieri attorno a lui hanno trappole a gas velenoso."
+   }
+  ],
+  "traps@2-3": [
+   {
+    "type": "message",
+    "text": "Ognuno dei tre forzieri ha una trappola a gas: vanno disattivate una alla volta."
+   }
+  ],
+  "find@2-3": [
+   {
+    "type": "message",
+    "text": "Ognuno dei tre forzieri contiene 200 monete d'oro. Se non erano state disattivate tutte e tre le trappole, tutti gli Eroi nella stanza perdono 2 Punti Corpo."
+   }
+  ],
+  "reveal@6-16": [
+   {
+    "type": "message",
+    "text": "Le due botole della miniera sono collegate da un tunnel: chi (Eroe o mostro) finisce su una si sposta nell'altra e il suo turno termina. Un Eroe che lo attraversa tira 1 dado da combattimento: con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@17-20": [
+   {
+    "type": "message",
+    "text": "Un gruppo di mostri sta cercando l'oro."
+   }
+  ],
+  "reveal@19-1": [
+   {
+    "type": "message",
+    "text": "I simboli nanici su questa porta indicano la via per il Cancello Orientale."
+   }
+  ],
+  "end@19-1": [
+   {
+    "type": "message",
+    "text": "Uscite dalla miniera, verso il Cancello Orientale."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "8. La Miniera di Belorn": "8. Belorn's Mine",
+   "Morcar ha bloccato il passaggio principale. Loretome dice che un'altra via attraversa la Miniera di Belorn, un tempo la più ricca di tutte. I tunnel sono abbandonati e rischiano di crollare; i mostri li percorrono in cerca d'oro. Trovate la porta di legno che porta fuori.": "Morcar has blocked the main passage. Loretome says another way runs through Belorn's Mine, once the richest of all. The tunnels are abandoned and in danger of collapse; monsters roam them looking for gold. Find the wooden door that leads out.",
+   "Questo gargoyle è vivo e pronto a combattere. I tre forzieri attorno a lui hanno trappole a gas velenoso.": "This gargoyle is alive and ready to fight. The three chests around it have poison gas traps.",
+   "Ognuno dei tre forzieri ha una trappola a gas: vanno disattivate una alla volta.": "Each of the three chests has a gas trap: they must be disarmed one at a time.",
+   "Ognuno dei tre forzieri contiene 200 monete d'oro. Se non erano state disattivate tutte e tre le trappole, tutti gli Eroi nella stanza perdono 2 Punti Corpo.": "Each of the three chests holds 200 gold coins. If all three traps had not been disarmed, all the Heroes in the room lose 2 Body Points.",
+   "Le due botole della miniera sono collegate da un tunnel: chi (Eroe o mostro) finisce su una si sposta nell'altra e il suo turno termina. Un Eroe che lo attraversa tira 1 dado da combattimento: con un teschio perde 1 Punto Corpo.": "The mine's two pit traps are linked by a tunnel: whoever (Hero or monster) lands on one moves to the other and their turn ends. A Hero who goes through it rolls 1 combat die: on a skull they lose 1 Body Point.",
+   "Un gruppo di mostri sta cercando l'oro.": "A group of monsters is looking for gold.",
+   "I simboli nanici su questa porta indicano la via per il Cancello Orientale.": "The dwarf runes on this door point the way to the Eastern Gate.",
+   "Uscite dalla miniera, verso il Cancello Orientale.": "You leave the mine, heading for the Eastern Gate."
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "8. La Maledizione delle Tenebre",
+ "description": "Una maledizione ha colpito il castello di Godor e il suo signore. Non fate del male a Lord Godor, o non saprete dove sono le armi leggendarie: uccidete i mostri che lo controllano.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "torturetable",
+   "at": "15-24",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chest",
+   "at": "3-10",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "chest",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "chest",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chaoswarrior",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "godor",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "throne",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "14-18",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "fimir",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "14-14",
+   "b": "14-15"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "secret": true,
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "secret": true,
+   "a": "17-21",
+   "b": "17-22"
+  }
+ ],
+ "searches": [
+  "17-22",
+  "3-10"
+ ],
+ "events": {
+  "reveal@7-13": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@7-14": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@10-10": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@10-17": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@13-13": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@13-14": [
+   {
+    "type": "message",
+    "text": "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra."
+   }
+  ],
+  "reveal@7-10": [
+   {
+    "type": "message",
+    "text": "Questi mostri non possono muoversi, ma attaccano e si difendono normalmente. Sconfitti tutti e quattro, la maledizione di Lord Godor è spezzata e i mostri fuggono."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "Lord Godor è maledetto e non può lasciare la stanza."
+   }
+  ],
+  "find@17-22": [
+   {
+    "type": "message",
+    "text": "Si sente un leggero rumore: c'è una leva. Tirandola il castello trema e la barriera magica scompare."
+   }
+  ],
+  "find@3-10": [
+   {
+    "type": "message",
+    "text": "I forzieri custodiscono gli orecchini della famiglia Godor: cercare o aprirli fa scattare un dardo avvelenato, 2 Punti Corpo."
+   }
+  ],
+  "end@13-2": [
+   {
+    "type": "message",
+    "text": "Lord Godor vi dà l'Ascia Infuocata, una delle armi leggendarie; le altre sono in mano al nemico."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "godor": {
+   "kind": "npc",
+   "name": "Lord Godor",
+   "img": "NpcNoble.png",
+   "boss": false,
+   "move": 6,
+   "atk": 2,
+   "def": 2,
+   "hp": 3,
+   "mp": 2
+  }
+ },
+ "translations": {
+  "en": {
+   "8. La Maledizione delle Tenebre": "8. The Curse of Darkness",
+   "Una maledizione ha colpito il castello di Godor e il suo signore. Non fate del male a Lord Godor, o non saprete dove sono le armi leggendarie: uccidete i mostri che lo controllano.": "A curse has struck Godor's castle and its lord. Do not harm Lord Godor, or you will never learn where the legendary weapons are: kill the monsters that control him.",
+   "Barriera magica (caselle A, tra i quattro Guerrieri del Caos sui lati della sala centrale): né Eroi né mostri possono passarci sopra.": "Magic barrier (squares A, between the four Chaos Warriors on the sides of the central room): neither Heroes nor monsters may pass over it.",
+   "Questi mostri non possono muoversi, ma attaccano e si difendono normalmente. Sconfitti tutti e quattro, la maledizione di Lord Godor è spezzata e i mostri fuggono.": "These monsters cannot move, but they attack and defend as normal. Once all four are defeated, the curse on Lord Godor is broken and the monsters flee.",
+   "Lord Godor è maledetto e non può lasciare la stanza.": "Lord Godor is cursed and cannot leave the room.",
+   "Si sente un leggero rumore: c'è una leva. Tirandola il castello trema e la barriera magica scompare.": "You hear a faint noise: there is a lever. Pull it and the castle shakes and the magic barrier vanishes.",
+   "I forzieri custodiscono gli orecchini della famiglia Godor: cercare o aprirli fa scattare un dardo avvelenato, 2 Punti Corpo.": "The chests keep the earrings of the Godor family: searching or opening them sets off a poisoned dart, 2 Body Points.",
+   "Lord Godor vi dà l'Ascia Infuocata, una delle armi leggendarie; le altre sono in mano al nemico.": "Lord Godor gives you the Flaming Axe, one of the legendary weapons; the others are in enemy hands.",
+   "Lord Godor": "Lord Godor"
+  }
+ }
+}

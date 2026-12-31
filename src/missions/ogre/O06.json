@@ -1,0 +1,666 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "6. La Fortezza del Signore degli Ogre",
+ "description": "Siete nel cuore della Fortezza, dove il Signore degli Ogre regna su tutto il clan. Uccidetelo per spezzare l'unità dell'Orda.",
+ "wandering": "ogrewarrior",
+ "start": "1-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "suneyeroom",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "stairs",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "6-6",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fireplace",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "sorcererstable",
+   "at": "6-24",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "pit",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "ogrewarrior",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "ogrewarrior",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "6-26",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "7-14",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "xenloth",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chaoswarrior",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "rock",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "9-6",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "ogrechieftain",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "ogrewarrior",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "fimir",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "ogrelord",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "ogrethrone",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "pit",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "ogrechampion",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "mummy",
+   "at": "11-18",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "zombie",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mummy",
+   "at": "11-21",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "skeleton",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "pit",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "ogrewarrior",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "rock",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chest",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "orc",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "skeleton",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "skeleton",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "ogrewarrior",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "ogrewarrior",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "block",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "zombie",
+   "at": "13-18",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "orc",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "orc",
+   "at": "14-3",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "goblin",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "pit",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "spear",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "chest",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "chest",
+   "at": "14-21",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "block2",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "chaoswarrior",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "chaoswarrior",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "ogrechampion",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "swingingaxe",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "pit",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "goblin",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "goblin",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "chaoswarrior",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "ogrewarrior",
+   "at": "18-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "2-12",
+   "b": "2-13"
+  },
+  {
+   "a": "2-14",
+   "b": "2-15"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "14-9",
+   "b": "14-10"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "18-12",
+   "b": "18-13"
+  },
+  {
+   "secret": true,
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "secret": true,
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "secret": true,
+   "a": "12-16",
+   "b": "12-17"
+  },
+  {
+   "secret": true,
+   "a": "13-18",
+   "b": "14-18"
+  }
+ ],
+ "searches": [
+  "12-20"
+ ],
+ "events": {
+  "reveal@4-10": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@4-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@9-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@12-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@13-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@13-15": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@18-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@11-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@16-10": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@7-13": [
+   {
+    "type": "message",
+    "text": "Questi due Orchi hanno le balestre: attaccano a distanza con 3 dadi."
+   }
+  ],
+  "reveal@7-23": [
+   {
+    "type": "message",
+    "text": "La camera di Xenloth, assistente di Festral: usa Blocco Mentale e Attacco Mentale (5 gettoni ciascuno)."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "La Sala Grande: il Signore degli Ogre siede con il suo generale, un capotribù orco e i suoi migliori guerrieri."
+   }
+  ],
+  "find@12-20": [
+   {
+    "type": "message",
+    "text": "Il tesoro del Signore: 700 monete d'oro in ogni cassa. Ogni cassa ha una lancia: tirate 1 dado, con un teschio si perde 1 Punto Corpo."
+   }
+  ],
+  "defeated@10-15": [
+   {
+    "type": "message",
+    "text": "Il Signore degli Ogre è caduto! Il primo Eroe che perquisisce la sala trova la sua corona, che vale 450 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "xenloth": {
+   "kind": "monster",
+   "name": "Xenloth",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 2,
+   "atk": 6,
+   "def": 4,
+   "hp": 4,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "6. La Fortezza del Signore degli Ogre": "6. The Fortress of the Ogre Lord",
+   "Siete nel cuore della Fortezza, dove il Signore degli Ogre regna su tutto il clan. Uccidetelo per spezzare l'unità dell'Orda.": "You are in the heart of the Fortress, where the Ogre Lord rules over the whole clan. Kill him to break the unity of the Horde.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (il Signore ha i suoi Punti Corpo a parte). Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ▢▢▢☠ ▢☠ ☠ (the Lord's Body Points are counted separately). Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "Questi due Orchi hanno le balestre: attaccano a distanza con 3 dadi.": "These two Orcs have crossbows: they attack from a distance with 3 dice.",
+   "La camera di Xenloth, assistente di Festral: usa Blocco Mentale e Attacco Mentale (5 gettoni ciascuno).": "The chamber of Xenloth, Festral's assistant: uses Mind Lock and Mind Attack (5 tokens each).",
+   "La Sala Grande: il Signore degli Ogre siede con il suo generale, un capotribù orco e i suoi migliori guerrieri.": "The Great Hall: the Ogre Lord sits with his general, an orc chieftain and his finest warriors.",
+   "Il tesoro del Signore: 700 monete d'oro in ogni cassa. Ogni cassa ha una lancia: tirate 1 dado, con un teschio si perde 1 Punto Corpo.": "The Lord's treasure: 700 gold coins in each chest. Each chest has a spear: roll 1 die, on a skull you lose 1 Body Point.",
+   "Il Signore degli Ogre è caduto! Il primo Eroe che perquisisce la sala trova la sua corona, che vale 450 monete d'oro.": "The Ogre Lord has fallen! The first Hero to search the hall finds his crown, worth 450 gold coins.",
+   "Xenloth": "Xenloth"
+  }
+ }
+}

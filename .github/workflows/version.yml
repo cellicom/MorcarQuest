@@ -1,0 +1,24 @@
+# Every push to a branch raises the patch number of the app. The commit made here does not start the workflow again.
+name: version
+on:
+  push:
+    branches: ['**']
+permissions:
+  contents: write
+concurrency:
+  group: version-${{ github.ref }}
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          version=$(npm version patch --no-git-tag-version)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm "Version ${version#v}" package.json package-lock.json
+          git pull -q --rebase
+          git push -q

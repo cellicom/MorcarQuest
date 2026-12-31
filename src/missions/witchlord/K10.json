@@ -1,0 +1,469 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "10. La Corte del Signore degli Stregoni",
+ "description": "Il Signore degli Stregoni ha tentato più volte di distruggervi e ogni volta lo avete fermato. Ora è fuggito nella sua sala del trono: stavolta non deve avere scampo. Partite dalla scala a chiocciola.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "throne",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "statue",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "spear",
+   "at": "1-3",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "spear",
+   "at": "1-5",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "pit",
+   "at": "1-16",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "statue",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "pit",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "mummy",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "pit",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "witchlord",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "zombie",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chaoswarrior",
+   "at": "11-18",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chaoswarrior",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "mummy",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "mummy",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "zombie",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "mummy",
+   "at": "13-18",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chest",
+   "at": "14-20",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "skeleton",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "pit",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "spear",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "skeleton",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "spear",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "skeleton",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skeleton",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "statue",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "pit",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "statue",
+   "at": "19-26",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "4-1",
+   "b": "4-2"
+  },
+  {
+   "a": "5-14",
+   "b": "5-15"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "13-9",
+   "b": "13-10"
+  },
+  {
+   "a": "15-14",
+   "b": "15-15"
+  },
+  {
+   "a": "15-18",
+   "b": "15-19"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "secret": true,
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "secret": true,
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "secret": true,
+   "a": "14-18",
+   "b": "14-19"
+  }
+ ],
+ "searches": [
+  "13-20",
+  "10-15"
+ ],
+ "events": {
+  "reveal@1-1": [
+   {
+    "type": "message",
+    "text": "Una statua magica blocca il corridoio: non si muove, non attacca, non può essere ferita né scavalcata. Chi la attacca rompe l'arma usata, anche se da lancio, e la perde; solo la Lama degli Spiriti non si rompe."
+   }
+  ],
+  "reveal@1-26": [
+   {
+    "type": "message",
+    "text": "Una statua magica blocca il corridoio: non si muove, non attacca, non può essere ferita né scavalcata. Chi la attacca rompe l'arma usata, anche se da lancio, e la perde; solo la Lama degli Spiriti non si rompe."
+   }
+  ],
+  "reveal@19-1": [
+   {
+    "type": "message",
+    "text": "Una statua magica blocca il corridoio: non si muove, non attacca, non può essere ferita né scavalcata. Chi la attacca rompe l'arma usata, anche se da lancio, e la perde; solo la Lama degli Spiriti non si rompe."
+   }
+  ],
+  "reveal@19-26": [
+   {
+    "type": "message",
+    "text": "Una statua magica blocca il corridoio: non si muove, non attacca, non può essere ferita né scavalcata. Chi la attacca rompe l'arma usata, anche se da lancio, e la perde; solo la Lama degli Spiriti non si rompe."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "Il Signore degli Stregoni vi attende! Lo feriscono solo la Lama degli Spiriti, Fuoco dell'Ira, Palla di Fiamme e il Pugnale da Lancio Magico. Conosce Evoca Non Morti, Tempesta di Fuoco, Tempesta, Fulmine, Paura e Comando."
+   }
+  ],
+  "find@13-20": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 2 Pozioni di Guarigione, ognuna ridà fino a 4 Punti Corpo."
+   }
+  ],
+  "find@10-15": [
+   {
+    "type": "message",
+    "text": "In uno scomparto segreto sotto la pietra ci sono 500 monete d'oro."
+   }
+  ],
+  "defeated@10-14": [
+   {
+    "type": "message",
+    "text": "Il Signore degli Stregoni è sconfitto e il suo esercito di morti dorme di nuovo sotto terra. Ma Skulmar è fuggito da Kalos con i libri di incantesimi più potenti, aiutato da Sir Ragnar, il traditore che un giorno salvaste. Per ora, riposate: l'Imperatore vi attende a palazzo per onorarvi."
+   }
+  ],
+  "end@2-2": [
+   {
+    "type": "message",
+    "text": "La campagna è vinta."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "statue": {
+   "kind": "monster",
+   "name": "Statua orchesca",
+   "img": "Orc.png",
+   "boss": false,
+   "move": 0,
+   "atk": 0,
+   "def": 6,
+   "hp": 1,
+   "mp": 0
+  },
+  "witchlord": {
+   "kind": "monster",
+   "name": "Signore degli Stregoni",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 10,
+   "atk": 5,
+   "def": 6,
+   "hp": 5,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "10. La Corte del Signore degli Stregoni": "10. The Court of the Witch Lord",
+   "Il Signore degli Stregoni ha tentato più volte di distruggervi e ogni volta lo avete fermato. Ora è fuggito nella sua sala del trono: stavolta non deve avere scampo. Partite dalla scala a chiocciola.": "The Witch Lord has tried several times to destroy you and each time you have stopped him. Now he has fled to his throne room: this time he must not escape. Start from the spiral stairway.",
+   "Una statua magica blocca il corridoio: non si muove, non attacca, non può essere ferita né scavalcata. Chi la attacca rompe l'arma usata, anche se da lancio, e la perde; solo la Lama degli Spiriti non si rompe.": "A magic statue blocks the corridor: it does not move, does not attack, cannot be wounded or climbed over. Whoever attacks it breaks the weapon used, even if thrown, and loses it; only the Spirit Blade does not break.",
+   "Il Signore degli Stregoni vi attende! Lo feriscono solo la Lama degli Spiriti, Fuoco dell'Ira, Palla di Fiamme e il Pugnale da Lancio Magico. Conosce Evoca Non Morti, Tempesta di Fuoco, Tempesta, Fulmine, Paura e Comando.": "The Witch Lord awaits you! Only the Spirit Blade, Fire of Wrath, Ball of Flame and the Magic Throwing Dagger can wound him. He knows Summon Undead, Fire of Wrath, Tempest, Lightning Bolt, Fear and Command.",
+   "Nel forziere ci sono 2 Pozioni di Guarigione, ognuna ridà fino a 4 Punti Corpo.": "The chest holds 2 Potions of Healing, each restoring up to 4 Body Points.",
+   "In uno scomparto segreto sotto la pietra ci sono 500 monete d'oro.": "In a secret compartment beneath the stone there are 500 gold coins.",
+   "Il Signore degli Stregoni è sconfitto e il suo esercito di morti dorme di nuovo sotto terra. Ma Skulmar è fuggito da Kalos con i libri di incantesimi più potenti, aiutato da Sir Ragnar, il traditore che un giorno salvaste. Per ora, riposate: l'Imperatore vi attende a palazzo per onorarvi.": "The Witch Lord is defeated and his army of the dead sleeps beneath the earth once more. But Skulmar has fled Kalos with the most powerful spell books, aided by Sir Ragnar, the traitor you once saved. For now, rest: the Emperor awaits you at the palace to honour you.",
+   "La campagna è vinta.": "The campaign is won.",
+   "Statua orchesca": "Orc statue",
+   "Signore degli Stregoni": "Witch Lord"
+  }
+ }
+}

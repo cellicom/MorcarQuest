@@ -1,0 +1,347 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "6. La Nave Fantasma",
+ "description": "In viaggio verso le Montagne Bianche un marinaio vi chiede aiuto per un compagno malato, poi ride: «È morto da decenni, come tutta la ciurma! E come voi, se non riuscirete a scappare.» Partite dalla sala centrale e raggiungete le scale.",
+ "wandering": "skeleton",
+ "start": "9-12",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "2-21",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "tomb",
+   "at": "15-15",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "captain",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "mummy",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "rock",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "5-20",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mummy",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chest",
+   "at": "14-5",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chest",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "pit",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "pit",
+   "at": "16-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "zombie",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "18-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "5-17",
+   "b": "5-18"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "secret": true,
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "secret": true,
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "secret": true,
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "secret": true,
+   "a": "18-23",
+   "b": "19-23"
+  }
+ ],
+ "searches": [
+  "14-5",
+  "14-11",
+  "2-21",
+  "15-15"
+ ],
+ "events": {
+  "find@14-5": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "find@14-11": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 200 monete d'oro."
+   }
+  ],
+  "find@2-21": [
+   {
+    "type": "message",
+    "text": "C'è un braccialetto da 200 monete d'oro."
+   }
+  ],
+  "find@15-15": [
+   {
+    "type": "message",
+    "text": "In una borsa di pelle ci sono 50 monete d'oro."
+   }
+  ],
+  "reveal@12-22": [
+   {
+    "type": "message",
+    "text": "Questi mostri non possono muoversi, ma attaccano e si difendono normalmente."
+   }
+  ],
+  "reveal@18-23": [
+   {
+    "type": "message",
+    "text": "Questi mostri non possono muoversi, ma attaccano e si difendono normalmente."
+   }
+  ],
+  "end@4-22": [
+   {
+    "type": "message",
+    "text": "Siete scesi dalla nave fantasma."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "captain": {
+   "kind": "monster",
+   "name": "Il Capitano",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 4,
+   "hp": 4,
+   "mp": 0
+  }
+ },
+ "translations": {
+  "en": {
+   "6. La Nave Fantasma": "6. The Ghost Ship",
+   "In viaggio verso le Montagne Bianche un marinaio vi chiede aiuto per un compagno malato, poi ride: «È morto da decenni, come tutta la ciurma! E come voi, se non riuscirete a scappare.» Partite dalla sala centrale e raggiungete le scale.": "On the way to the White Mountains a sailor asks your help for a sick shipmate, then laughs: “He has been dead for decades, like the whole crew! And so will you be, unless you can escape.” Start from the central room and reach the stairway.",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Nel forziere ci sono 200 monete d'oro.": "The chest holds 200 gold coins.",
+   "C'è un braccialetto da 200 monete d'oro.": "There is a bracelet worth 200 gold coins.",
+   "In una borsa di pelle ci sono 50 monete d'oro.": "A leather bag holds 50 gold coins.",
+   "Questi mostri non possono muoversi, ma attaccano e si difendono normalmente.": "These monsters cannot move, but they attack and defend as normal.",
+   "Siete scesi dalla nave fantasma.": "You have left the ghost ship.",
+   "Il Capitano": "The Captain"
+  }
+ }
+}

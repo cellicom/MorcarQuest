@@ -1,0 +1,758 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. La Compagnia della Morte - Mappa 3",
+ "description": "Il covo di Hinsgrim. Entrate dalla porta in basso, uccidete il traditore e raggiungete il vortice di Mentor, nella sua stanza. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.",
+ "wandering": "doomguard",
+ "start": "19-14",
+ "exit": "8-16",
+ "entries": [
+  "1-1",
+  "7-1",
+  "19-1",
+  "19-4",
+  "19-8",
+  "19-14",
+  "19-20",
+  "19-26"
+ ],
+ "neighbours": {
+  "left": "1. La Compagnia della Morte - Mappa 1",
+  "down": "3. La Compagnia della Morte - Mappa 4"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "torturetable",
+   "at": "3-20",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "7-6",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "alchemistsbench",
+   "at": "7-8",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "sorcererstable",
+   "at": "9-15",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "fireplace",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "table",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "bookcase",
+   "at": "16-19",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "doomguard",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chest",
+   "at": "3-6",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chest",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "4-4",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "fimir",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chest",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "throne",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "goblin",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "doomguard",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "gargoyle",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "delzarron",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "fimir",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chest",
+   "at": "9-23",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "throne",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "hinsgrim",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "goblin",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "doomguard",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "orc",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "chest",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "block",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "pit",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "pit",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "block",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "goblin",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "orc",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "chest",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "fimir",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "goblin",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "orc",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "goblin",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "block2",
+   "at": "19-6",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "deathsword",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "deathhalberd",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "deathscout",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "deathcrossbow",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "deathsword",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "deathhalberd",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "deathscout",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "deathcrossbow",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "deathsword",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "deathhalberd",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "deathscout",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "deathcrossbow",
+   "at": "16-23",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "3-25",
+   "b": "3-26"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-21",
+   "b": "10-21"
+  },
+  {
+   "a": "11-5",
+   "b": "11-6"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "a": "17-25",
+   "b": "17-26"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "secret": true,
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "secret": true,
+   "a": "4-5",
+   "b": "4-6"
+  },
+  {
+   "secret": true,
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "secret": true,
+   "a": "10-9",
+   "b": "11-9"
+  },
+  {
+   "secret": true,
+   "a": "12-11",
+   "b": "13-11"
+  },
+  {
+   "secret": true,
+   "a": "12-16",
+   "b": "13-16"
+  }
+ ],
+ "searches": [
+  "14-19",
+  "9-23",
+  "3-22",
+  "3-6",
+  "17-20",
+  "13-9",
+  "5-6"
+ ],
+ "events": {
+  "reveal@6-7": [
+   {
+    "type": "message",
+    "text": "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra)."
+   }
+  ],
+  "find@14-19": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro e una pozione di guarigione (fino a 4 Punti Corpo)."
+   }
+  ],
+  "find@9-23": [
+   {
+    "type": "message",
+    "text": "Il forziere esplode: 2 Punti Corpo. È vuoto."
+   }
+  ],
+  "find@3-22": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono un dardo magico (infligge automaticamente 1 Punto Corpo) e dardi normali senza limite."
+   }
+  ],
+  "find@3-6": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto."
+   }
+  ],
+  "find@17-20": [
+   {
+    "type": "message",
+    "text": "L'Eroe trova una Pozione di Guarigione (fino a 4 Punti Corpo)."
+   }
+  ],
+  "find@13-9": [
+   {
+    "type": "message",
+    "text": "La porta segreta si chiude sbattendo e la stanza si riempie di gas verde. A ogni turno l'Eroe chiuso dentro tira 1 dado: con uno scudo bianco forza la porta, altrimenti perde 1 Punto Corpo. Da fuori non si può aprire."
+   }
+  ],
+  "find@5-6": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto, ma sul tavolo c'è un Elisir di Resurrezione: riporta in vita un Eroe, che torna nella stanza con 1 Punto Corpo."
+   }
+  ],
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Hinsgrim difende con gli scudi bianchi. Lo stregone Delzarron a ogni turno può evocare nella stanza uno Zombi, uno Scheletro o una Mummia, che muove e attacca subito."
+   }
+  ],
+  "defeated@10-13": [
+   {
+    "type": "message",
+    "text": "In un angolo compare un vortice di luce blu e appare Mentor: «Vi siete comportati bene, miei Campioni. Ognuno di voi avrà un Anello della Luce. Vi riporto dall'Imperatore»."
+   }
+  ],
+  "end@8-16": [
+   {
+    "type": "message",
+    "text": "L'Imperatore ricompensa ognuno di voi con un Anello della Luce."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "hinsgrim": {
+   "kind": "monster",
+   "name": "Hinsgrim",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 5,
+   "mp": 3
+  },
+  "delzarron": {
+   "kind": "monster",
+   "name": "Delzarron",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "4. La Compagnia della Morte - Mappa 3": "4. The Company of Death - Map 3",
+   "Il covo di Hinsgrim. Entrate dalla porta in basso, uccidete il traditore e raggiungete il vortice di Mentor, nella sua stanza. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.": "Hinsgrim's lair. Enter by the door at the bottom, kill the traitor and reach Mentor's vortex, in his room. Between one map and another the Heroes do not recover Body and Mind Points or spells, but keep potions and treasures. Monsters never go through the door; on returning to a map already played they are all back in place.",
+   "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra).": "Warriors of the Company of Death and Guards of Doom: if they roll even a single black shield in defence, they block all the skulls. When Morcar places a warrior, it may be armed as Morcar wishes (sword, halberd, scout, crossbow).",
+   "Nel forziere ci sono 100 monete d'oro e una pozione di guarigione (fino a 4 Punti Corpo).": "The chest holds 100 gold coins and a potion of healing (up to 4 Body Points).",
+   "Il forziere esplode: 2 Punti Corpo. È vuoto.": "The chest explodes: 2 Body Points. It is empty.",
+   "Nel forziere ci sono un dardo magico (infligge automaticamente 1 Punto Corpo) e dardi normali senza limite.": "The chest holds a magic bolt (inflicts 1 Body Point automatically) and an unlimited supply of normal bolts.",
+   "Il forziere è vuoto.": "The chest is empty.",
+   "L'Eroe trova una Pozione di Guarigione (fino a 4 Punti Corpo).": "The Hero finds a Potion of Healing (up to 4 Body Points).",
+   "La porta segreta si chiude sbattendo e la stanza si riempie di gas verde. A ogni turno l'Eroe chiuso dentro tira 1 dado: con uno scudo bianco forza la porta, altrimenti perde 1 Punto Corpo. Da fuori non si può aprire.": "The secret door slams shut and the room fills with green gas. On every turn the Hero trapped inside rolls 1 die: on a white shield they force the door, otherwise they lose 1 Body Point. It cannot be opened from outside.",
+   "Il forziere è vuoto, ma sul tavolo c'è un Elisir di Resurrezione: riporta in vita un Eroe, che torna nella stanza con 1 Punto Corpo.": "The chest is empty, but on the table there is an Elixir of Resurrection: it brings a Hero back to life, who returns to the room with 1 Body Point.",
+   "Hinsgrim difende con gli scudi bianchi. Lo stregone Delzarron a ogni turno può evocare nella stanza uno Zombi, uno Scheletro o una Mummia, che muove e attacca subito.": "Hinsgrim defends with white shields. On each turn the sorcerer Delzarron may summon into the room a Zombie, a Skeleton or a Mummy, which moves and attacks at once.",
+   "In un angolo compare un vortice di luce blu e appare Mentor: «Vi siete comportati bene, miei Campioni. Ognuno di voi avrà un Anello della Luce. Vi riporto dall'Imperatore».": "A vortex of blue light appears in a corner and Mentor steps out: “You have done well, my Champions. Each of you shall have a Ring of Light. I will take you back to the Emperor.”",
+   "L'Imperatore ricompensa ognuno di voi con un Anello della Luce.": "The Emperor rewards each of you with a Ring of Light.",
+   "Hinsgrim": "Hinsgrim",
+   "Delzarron": "Delzarron"
+  }
+ }
+}

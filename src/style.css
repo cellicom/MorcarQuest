@@ -1,0 +1,62 @@
+@font-face { font-family: HeroQuest; src: url('/font/HeroQuest.woff2') format('woff2'); }
+@font-face { font-family: Caslon; src: url('/font/CaslonAntique.woff2') format('woff2'); }
+body { font-family: Caslon, serif; font-size: 19px; }
+.f-hq, .q-toolbar__title, .text-h6 { font-family: HeroQuest, serif; }
+:root { --header: 44px; --board: calc(1563 / 1146); }
+/* the colours of the first MorcarQuest */
+:root { --q-primary: #1e100c; --q-secondary: #fec66b; --q-accent: #8b4612; --q-positive: #21ba45; --q-negative: #c10015; }
+/* gold is too light for white text */
+.bg-secondary.text-white { color: var(--q-primary) !important; }
+.bg-heroquest { background: var(--q-primary) url('/theme/heroquest/ui/wallpaper.jpeg') center / cover no-repeat; }
+.bg-heroquest .q-toolbar { text-shadow: 1px 1px 2px #000; }
+.hero-active { background: #feb138; color: #000; }
+/* Quasar sets its own small sizes */
+.q-btn { font-size: 17px; }
+.q-field, .q-item, .q-toggle__label, .q-card { font-size: 18px; }
+.q-item__label--caption, .text-caption { font-size: 16px; line-height: 1.3; }
+.q-tooltip { font-size: 15px; }
+.q-dialog__message { font-size: 20px; }
+/* dialogs: the header stands out from the body */
+.modal-head, .q-dialog-plugin > .q-dialog__title { background: var(--q-primary); color: var(--q-secondary); }
+.q-dialog-plugin > .q-dialog__title { font-family: HeroQuest, serif; padding-top: 22px; padding-bottom: 22px; margin-bottom: 12px; }
+.modal-head { padding-top: 22px; padding-bottom: 22px; }
+.q-dialog-plugin > .q-card__actions { padding: 8px 16px 16px; }
+.q-toolbar__title { font-size: 26px; }
+/* pictures are never stretched */
+.q-avatar img { object-fit: contain; }
+.q-dialog__message { white-space: pre-line; }
+
+/* the board takes the biggest box of its own shape that fits the space */
+.fit { container-type: size; display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0; }
+.fit > .grid { width: min(100cqw, 100cqh * var(--board)); flex: none; }
+.screen { height: calc(100dvh - var(--header)); min-height: 0 !important; overflow: hidden; gap: 8px; padding: 8px; display: grid; }
+.scroll { overflow: auto; min-height: 0; min-width: 0; }
+
+/* portrait screens: everything in one column, the page scrolls */
+@media (max-aspect-ratio: 5/4) {
+  .screen { height: auto; overflow: visible; grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: auto !important; }
+  .screen .fit { container-type: inline-size; }
+  .screen .fit > .grid { width: 100cqw; }
+  .screen .scroll { overflow: visible; }
+}
+
+/* the MorcarQuest set: its own night colours, sigil and lettering */
+body.morcar { --q-primary: #1d1530; --q-secondary: #e0bd66; --q-accent: #5b3a86; }
+body.morcar .bg-heroquest { background-image: url('/theme/morcarquest/ui/wallpaper.svg'); }
+body.morcar :is(.f-hq, .q-toolbar__title, .text-h6, .q-dialog-plugin > .q-dialog__title) { font-family: Caslon, serif; }
+
+/* the PixelatedQuest set: square pixels everywhere and a 16-colour night */
+body.pixel { --q-primary: #1a1c2c; --q-secondary: #fee761; --q-accent: #68386c; }
+body.pixel .bg-heroquest { background-image: url('/theme/pixelatedquest/ui/wallpaper.png'); }
+body.pixel img, body.pixel .bg-heroquest { image-rendering: pixelated; }
+body.pixel :is(.f-hq, .q-toolbar__title, .text-h6, .q-dialog-plugin > .q-dialog__title) { font-family: monospace; font-weight: bold; }
+
+/* "colour the icons" */
+body.tinted img[data-kind='hero'] { filter: url(#tint-hero); }
+body.tinted img[data-kind='furniture'] { filter: url(#tint-furniture); }
+body.tinted img[data-kind='monster'] { filter: url(#tint-monster); }
+body.tinted img[data-kind='door'] { filter: url(#tint-door); }
+body.tinted img[data-kind='trap'] { filter: url(#tint-trap); }
+body.tinted img[data-kind='npc'] { filter: url(#tint-npc); }
+body.tinted img[data-kind='block'] { filter: url(#tint-block); }
+body.tinted img[data-kind='tile'] { filter: url(#tint-tile); }

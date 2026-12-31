@@ -1,0 +1,459 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Locanda del Caos",
+ "description": "La Locanda del Viaggiatore Stanco è in mano a uno Stregone del Caos. Entrate dalle caselle in alto e strappategli il Talismano Resuscita Morti. Le zone esterne sono un cortile; le stanze in alto a destra sono il piano di sopra, raggiunto dalle scale.",
+ "wandering": "magicskull",
+ "start": "2-13",
+ "exit": "2-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "weaponrack",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "3-15",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "3-17",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "chest",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "cupboard",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "3-22",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "spiralstairs",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "sorcererstable",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "alchemistsbench",
+   "at": "8-18",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "torturetable",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "chest",
+   "at": "11-5",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chest",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "cupboard",
+   "at": "11-6",
+   "rot": 90
+  },
+  {
+   "id": "p14",
+   "type": "chest",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fireplace",
+   "at": "15-6",
+   "rot": 90
+  },
+  {
+   "id": "p17",
+   "type": "table",
+   "at": "16-8",
+   "rot": 90
+  },
+  {
+   "id": "p18",
+   "type": "table",
+   "at": "16-11",
+   "rot": 90
+  },
+  {
+   "id": "p19",
+   "type": "spiralstairs",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "2-24",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "chaoswarrior",
+   "at": "2-25",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "throne",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chaoswarrior",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "4-21",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chest",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "throne",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "lord",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chest",
+   "at": "9-25",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block2",
+   "at": "11-13",
+   "rot": 90
+  },
+  {
+   "id": "p32",
+   "type": "block2",
+   "at": "11-14",
+   "rot": 90
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chest",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "zombie",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chaoswarrior",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "zombie",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "skeleton",
+   "at": "18-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "zombie",
+   "at": "18-4",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "2-17",
+   "b": "2-18"
+  },
+  {
+   "a": "2-21",
+   "b": "2-22"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "9-21",
+   "b": "9-22"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "14-5",
+   "b": "15-5"
+  },
+  {
+   "a": "14-9",
+   "b": "14-10"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "secret": true,
+   "a": "11-7",
+   "b": "11-8"
+  }
+ ],
+ "searches": [
+  "2-10",
+  "3-7",
+  "11-6",
+  "12-9",
+  "11-5",
+  "3-22",
+  "4-18",
+  "3-16",
+  "9-18",
+  "6-22"
+ ],
+ "events": {
+  "reveal@6-3": [
+   {
+    "type": "message",
+    "text": "Scuderie: solo i resti di due cavalli macellati."
+   }
+  ],
+  "find@2-10": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera c'è un forcone, usabile come una lancia."
+   }
+  ],
+  "find@3-7": [
+   {
+    "type": "message",
+    "text": "Latrina tarlata: chi si siede cade nella fossa, come in una trappola."
+   }
+  ],
+  "reveal@17-7": [
+   {
+    "type": "message",
+    "text": "Trappola magica: calpestando la casella davanti alla porta accanto al camino l'ingresso si chiude e si aprono le stanze di zombi e scheletri. La scoprono solo Mago o Elfo cercando trappole."
+   }
+  ],
+  "find@11-6": [
+   {
+    "type": "message",
+    "text": "Nell'armadio 40 bottiglie di vino (1 moneta l'una) e 4 botti di birra (5 l'una)."
+   }
+  ],
+  "find@12-9": [
+   {
+    "type": "message",
+    "text": "Nella cassa 21 bottiglie: 20 di vino e una pozione verde (fino a 3 Punti Corpo; vale 50 monete), che si trova solo controllandole tutte."
+   }
+  ],
+  "find@11-5": [
+   {
+    "type": "message",
+    "text": "Delle tre casse una ha un tesoro, le altre carne salata e mele. Il tavolo di tortura ha ancora una leva staccata."
+   }
+  ],
+  "find@3-22": [
+   {
+    "type": "message",
+    "text": "Due lance utilizzabili dagli Eroi."
+   }
+  ],
+  "find@4-18": [
+   {
+    "type": "message",
+    "text": "Vecchi zaini e un sacchetto con 10 monete d'oro."
+   }
+  ],
+  "find@3-16": [
+   {
+    "type": "message",
+    "text": "Pozione della Resilienza e la pergamena Vento Veloce. Poi teschi magici (2 dadi) attaccano a ogni turno di Mentor: non si uccidono, si evitano solo uscendo."
+   }
+  ],
+  "find@9-18": [
+   {
+    "type": "message",
+    "text": "Una lista di reclute non morte: scheletri, l'oste e la sua famiglia, poi, con inchiostro fresco, un mago, un nano, un elfo e un barbaro."
+   }
+  ],
+  "reveal@6-23": [
+   {
+    "type": "message",
+    "text": "La tana dello Stregone: vicino alla sua Tavola attacca e difende con 4 dadi e gli Eroi ne tirano 1 in meno; la Tavola si rompe con 3 teschi (lampo: accecati 1d6 turni). Con 1 solo Punto Corpo fugge oltre il bordo del tabellone."
+   }
+  ],
+  "find@6-22": [
+   {
+    "type": "message",
+    "text": "Uno scrigno ha i paramenti dello Stregone, l'altro 200 monete d'oro."
+   }
+  ],
+  "end@2-13": [
+   {
+    "type": "message",
+    "text": "Uscite col Talismano: distruggetelo o consegnatelo a Mentor."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "lord": {
+   "kind": "monster",
+   "name": "Signore del Caos",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 3,
+   "def": 3,
+   "hp": 5,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "La Locanda del Caos": "The Inn of Chaos",
+   "La Locanda del Viaggiatore Stanco è in mano a uno Stregone del Caos. Entrate dalle caselle in alto e strappategli il Talismano Resuscita Morti. Le zone esterne sono un cortile; le stanze in alto a destra sono il piano di sopra, raggiunto dalle scale.": "The Inn of the Weary Traveller is in the hands of a Chaos Sorcerer. Enter by the squares at the top and wrest from him the Talisman that Raises the Dead. The outer areas are a courtyard; the rooms at the top right are the upper floor, reached by the stairs.",
+   "Scuderie: solo i resti di due cavalli macellati.": "Stables: only the remains of two butchered horses.",
+   "Sulla rastrelliera c'è un forcone, usabile come una lancia.": "On the rack there is a pitchfork, usable as a spear.",
+   "Latrina tarlata: chi si siede cade nella fossa, come in una trappola.": "Worm-eaten privy: whoever sits down falls into the pit, as in a pit trap.",
+   "Trappola magica: calpestando la casella davanti alla porta accanto al camino l'ingresso si chiude e si aprono le stanze di zombi e scheletri. La scoprono solo Mago o Elfo cercando trappole.": "Magic trap: stepping on the square in front of the door beside the fireplace shuts the entrance and opens the rooms of the zombies and skeletons. Only the Wizard or Elf can find it when searching for traps.",
+   "Nell'armadio 40 bottiglie di vino (1 moneta l'una) e 4 botti di birra (5 l'una).": "In the cupboard are 40 bottles of wine (1 coin each) and 4 barrels of beer (5 each).",
+   "Nella cassa 21 bottiglie: 20 di vino e una pozione verde (fino a 3 Punti Corpo; vale 50 monete), che si trova solo controllandole tutte.": "In the chest are 21 bottles: 20 of wine and one green potion (up to 3 Body Points; worth 50 coins), found only by checking them all.",
+   "Delle tre casse una ha un tesoro, le altre carne salata e mele. Il tavolo di tortura ha ancora una leva staccata.": "Of the three chests one holds treasure, the others salted meat and apples. The torture table still has a loose lever.",
+   "Due lance utilizzabili dagli Eroi.": "Two spears usable by the Heroes.",
+   "Vecchi zaini e un sacchetto con 10 monete d'oro.": "Old backpacks and a pouch with 10 gold coins.",
+   "Pozione della Resilienza e la pergamena Vento Veloce. Poi teschi magici (2 dadi) attaccano a ogni turno di Mentor: non si uccidono, si evitano solo uscendo.": "Potion of Resilience and the Swift Wind scroll. Then magic skulls (2 dice) attack on every turn of Mentor: they cannot be killed, only avoided by leaving.",
+   "Una lista di reclute non morte: scheletri, l'oste e la sua famiglia, poi, con inchiostro fresco, un mago, un nano, un elfo e un barbaro.": "A list of undead recruits: skeletons, the innkeeper and his family, then, in fresh ink, a wizard, a dwarf, an elf and a barbarian.",
+   "La tana dello Stregone: vicino alla sua Tavola attacca e difende con 4 dadi e gli Eroi ne tirano 1 in meno; la Tavola si rompe con 3 teschi (lampo: accecati 1d6 turni). Con 1 solo Punto Corpo fugge oltre il bordo del tabellone.": "The Sorcerer's den: near his Tablet he attacks and defends with 4 dice and the Heroes roll 1 fewer; the Tablet breaks with 3 skulls (flash: blinded for 1d6 turns). With only 1 Body Point left he flees over the edge of the board.",
+   "Uno scrigno ha i paramenti dello Stregone, l'altro 200 monete d'oro.": "One casket holds the Sorcerer's vestments, the other 200 gold coins.",
+   "Uscite col Talismano: distruggetelo o consegnatelo a Mentor.": "Leave with the Talisman: destroy it or hand it to Mentor.",
+   "Signore del Caos": "Lord of Chaos"
+  }
+ }
+}

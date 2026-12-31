@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "name": "10. Il Castello del Mistero",
+ "description": "Il mago Ollar scoprì l'ingresso di una miniera d'oro e vi costruì sopra un castello magico, pieno di porte incantate e di mostri intrappolati nel tempo. Chi attraversa una porta si ferma subito e viene trasportato dove dicono 2 dadi rossi; si può passare una sola porta per turno. La missione finisce quando tutti i mostri sono morti o quando tutti gli eroi sono usciti dalle scale con un tiro di 2 o 12.",
+ "wandering": "",
+ "teleports": {
+  "2": "15-5",
+  "3": "3-10",
+  "4": "7-5",
+  "5": "12-7",
+  "6": "16-10",
+  "7": "10-16",
+  "8": "3-17",
+  "9": "17-18",
+  "10": "14-23",
+  "11": "5-23",
+  "12": "15-5"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "skeleton",
+   "at": "2-11",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "orc",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "orc",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "zombie",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "orc",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "zombie",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chaoswarrior",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chaoswarrior",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chaoswarrior",
+   "at": "13-25",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "mummy",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mummy",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "18-17",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "a": "5-23",
+   "b": "6-23"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "14-5",
+   "b": "15-5"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  }
+ ],
+ "searches": [
+  "12-24"
+ ],
+ "events": {
+  "find@12-24": [
+   {
+    "type": "message",
+    "text": "Se entrambi i guerrieri del terrore sono stati sconfitti: uno di loro portava l'Anello del Ritorno (vedi la carta artefatto)."
+   }
+  ],
+  "reveal@5-16": [
+   {
+    "type": "message",
+    "text": "L'ingresso della miniera! Potete prendere 5.000 monete d'oro, ma finché le portate non potete né attaccare né difendervi; se le posate tornano nella miniera. (Alla fine della missione scoprirete che è oro degli sciocchi.)"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "lang": "it",
+ "translations": {
+  "en": {
+   "10. Il Castello del Mistero": "10. Castle of Mystery",
+   "Il mago Ollar scoprì l'ingresso di una miniera d'oro e vi costruì sopra un castello magico, pieno di porte incantate e di mostri intrappolati nel tempo. Chi attraversa una porta si ferma subito e viene trasportato dove dicono 2 dadi rossi; si può passare una sola porta per turno. La missione finisce quando tutti i mostri sono morti o quando tutti gli eroi sono usciti dalle scale con un tiro di 2 o 12.": "The wizard Ollar discovered the entrance to a gold mine and built over it a magic castle, full of enchanted doors and of monsters trapped in time. Whoever goes through a door stops at once and is carried to where 2 red dice say; only one door may be passed each turn. The quest ends when all the monsters are dead or when all the heroes have left by the stairway with a roll of 2 or 12.",
+   "Se entrambi i guerrieri del terrore sono stati sconfitti: uno di loro portava l'Anello del Ritorno (vedi la carta artefatto).": "If both Chaos Warriors have been defeated: one of them carried the Ring of Return (see the artifact card).",
+   "L'ingresso della miniera! Potete prendere 5.000 monete d'oro, ma finché le portate non potete né attaccare né difendervi; se le posate tornano nella miniera. (Alla fine della missione scoprirete che è oro degli sciocchi.)": "The entrance to the mine! You may take 5,000 gold coins, but while carrying them you can neither attack nor defend; if you put them down they return to the mine. (At the end of the quest you will find out it is fool's gold.)"
+  }
+ }
+}

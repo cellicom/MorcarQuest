@@ -1,0 +1,626 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Pozzo del Caos",
+ "description": "Una fonte di potere del Caos è vicina. Trovate l'Anello del Potere di Festral, scagliatelo nella Fossa e poi raggiungete l'uscita.",
+ "wandering": "chaoswarrior",
+ "start": "1-6",
+ "exit": "19-24",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "chaosroom",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "pitroom",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "carpetroom",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "6-3",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "tomb",
+   "at": "2-18",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "alchemistsbench",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "bookcase",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "11-25",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "sorcererstable",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "10-19",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "2-21",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "spear",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "pit",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "5-18",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "pit",
+   "at": "5-21",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "6-1",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "elite",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "festral",
+   "at": "7-14",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "elite",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "gargoyle",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "9-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "mummy",
+   "at": "9-22",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "mummy",
+   "at": "9-25",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "ogrewarrior",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "pit",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "swingingaxe",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "spear",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block2",
+   "at": "11-19",
+   "rot": 90
+  },
+  {
+   "id": "p42",
+   "type": "spear",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "rock",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "ogrewarrior",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "elite",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "elite",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "fimir",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "fimir",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "zombie",
+   "at": "14-20",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chest",
+   "at": "14-21",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "ogrewarrior",
+   "at": "14-24",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "pit",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "goblin",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "goblin",
+   "at": "15-24",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "goblin",
+   "at": "15-25",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "ogrechampion",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "ogrewarrior",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "goblin",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "deeppit",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "goblin",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "goblin",
+   "at": "18-22",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "18-24",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "spear",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "spear",
+   "at": "19-11",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "goblin",
+   "at": "19-14",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "5-1",
+   "b": "5-2"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "a": "5-21",
+   "b": "6-21"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-6",
+   "b": "19-6"
+  },
+  {
+   "a": "18-22",
+   "b": "19-22"
+  },
+  {
+   "secret": true,
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "secret": true,
+   "a": "9-5",
+   "b": "10-5"
+  },
+  {
+   "secret": true,
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "secret": true,
+   "a": "10-18",
+   "b": "11-18"
+  },
+  {
+   "secret": true,
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "stone": true,
+   "a": "10-9",
+   "b": "10-10"
+  },
+  {
+   "stone": true,
+   "a": "10-17",
+   "b": "10-18"
+  }
+ ],
+ "searches": [
+  "8-23",
+  "13-21"
+ ],
+ "events": {
+  "reveal@10-8": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@12-22": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@14-24": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@16-14": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@16-9": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@10-9": [
+   {
+    "type": "message",
+    "text": "Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta."
+   }
+  ],
+  "reveal@12-11": [
+   {
+    "type": "message",
+    "text": "La Fossa del Caos: chi vi entra si trasforma nel Caos e resta di Morcar per sempre. È il dominio di Festral, che conosce Blocco Mentale, Controllo e Attacco Mentale (3 gettoni ciascuno)."
+   }
+  ],
+  "reveal@16-7": [
+   {
+    "type": "message",
+    "text": "Al centro c'è un pozzo senza fondo con un piccolo ponte: chi cade, Eroe o mostro, muore."
+   }
+  ],
+  "find@8-23": [
+   {
+    "type": "message",
+    "text": "Nella libreria un libro vuoto nasconde l'Anello del Potere di Festral e 10 diamanti da 75 monete d'oro."
+   }
+  ],
+  "find@13-21": [
+   {
+    "type": "message",
+    "text": "Lo scrigno è vuoto."
+   }
+  ],
+  "end@19-24": [
+   {
+    "type": "message",
+    "text": "Se l'Anello è finito nella Fossa, la fonte del Caos è distrutta."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "festral": {
+   "kind": "monster",
+   "name": "Festral",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 5,
+   "mp": 8
+  },
+  "elite": {
+   "kind": "monster",
+   "name": "Guardia di Festral",
+   "img": "ChaosWarrior.png",
+   "boss": false,
+   "move": 7,
+   "atk": 5,
+   "def": 5,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Pozzo del Caos": "5. The Pit of Chaos",
+   "Una fonte di potere del Caos è vicina. Trovate l'Anello del Potere di Festral, scagliatelo nella Fossa e poi raggiungete l'uscita.": "A source of Chaos power is close by. Find Festral's Ring of Power, throw it into the Pit and then reach the exit.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢▢▢☠ ▢▢☠ ▢▢▢☠ ▢▢☠ ☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta.": "Stone Doors: at least 2 skulls are needed to open one (Barbarian 3 dice, Dwarf and Elf 2; the Wizard cannot). Once open, it stays open.",
+   "La Fossa del Caos: chi vi entra si trasforma nel Caos e resta di Morcar per sempre. È il dominio di Festral, che conosce Blocco Mentale, Controllo e Attacco Mentale (3 gettoni ciascuno).": "The Pit of Chaos: whoever enters it turns to Chaos and belongs to Morcar forever. It is the domain of Festral, who knows Mind Lock, Control and Mind Attack (3 tokens each).",
+   "Al centro c'è un pozzo senza fondo con un piccolo ponte: chi cade, Eroe o mostro, muore.": "In the middle there is a bottomless pit with a small bridge: whoever falls, Hero or monster, dies.",
+   "Nella libreria un libro vuoto nasconde l'Anello del Potere di Festral e 10 diamanti da 75 monete d'oro.": "In the bookcase a hollow book hides Festral's Ring of Power and 10 diamonds worth 75 gold coins.",
+   "Lo scrigno è vuoto.": "The casket is empty.",
+   "Se l'Anello è finito nella Fossa, la fonte del Caos è distrutta.": "If the Ring has ended up in the Pit, the source of Chaos is destroyed.",
+   "Festral": "Festral",
+   "Guardia di Festral": "Festral's Guard"
+  }
+ }
+}

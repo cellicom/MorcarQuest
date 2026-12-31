@@ -1,0 +1,392 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "8. Le Caverne Proibite",
+ "description": "Nessun uomo è mai entrato nelle Caverne Proibite: i passaggi brulicano di morti che camminano e la volta può crollare da un momento all'altro. Partite dalla scala a chiocciola e trovate la porta d'uscita. All'inizio di ogni suo turno Morcar può mettere 2 fra scheletri, zombi e mummie disponibili negli angoli in alto a sinistra, in basso a sinistra, in basso a destra o a metà del lato destro.",
+ "wandering": "chaoswarrior",
+ "exit": "14-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "sorcererstable",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "chest",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "mummy",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "zombie",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "rock",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "zombie",
+   "at": "7-2",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "zombie",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "zombie",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "rock",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "rock",
+   "at": "9-4",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chest",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "rock",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "rock",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "13-25",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "rock",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chest",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "spear",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "rock",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "rock",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "rock",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "pit",
+   "at": "18-5",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "rock",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "18-23",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "pit",
+   "at": "19-14",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "6-1",
+   "b": "6-2"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-5",
+   "b": "19-5"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  }
+ ],
+ "searches": [
+  "3-7",
+  "12-19",
+  "16-11",
+  "15-3"
+ ],
+ "events": {
+  "find@3-7": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 360 monete d'oro e 2 aculei anti-veleno (carta Artefatto), divisibili tra 2 Eroi."
+   }
+  ],
+  "find@12-19": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto."
+   }
+  ],
+  "find@16-11": [
+   {
+    "type": "message",
+    "text": "Sul tavolo dello stregone ci sono le pergamene Guarire il Corpo e Coraggio, divisibili tra 2 Eroi."
+   }
+  ],
+  "traps@15-3": [
+   {
+    "type": "message",
+    "text": "Il forziere ha una trappola ad ago avvelenato."
+   }
+  ],
+  "find@15-3": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 2 spade corte e 2 spade lunghe (carte Equipaggiamento), divisibili tra gli Eroi. Se la trappola non era stata disattivata, l'Eroe perde 3 Punti Corpo."
+   }
+  ],
+  "end@14-26": [
+   {
+    "type": "message",
+    "text": "Uscite dalle Caverne Proibite."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "8. Le Caverne Proibite": "8. The Forbidden Caverns",
+   "Nessun uomo è mai entrato nelle Caverne Proibite: i passaggi brulicano di morti che camminano e la volta può crollare da un momento all'altro. Partite dalla scala a chiocciola e trovate la porta d'uscita. All'inizio di ogni suo turno Morcar può mettere 2 fra scheletri, zombi e mummie disponibili negli angoli in alto a sinistra, in basso a sinistra, in basso a destra o a metà del lato destro.": "No man has ever entered the Forbidden Caverns: the passages swarm with the walking dead and the roof may collapse at any moment. Start from the spiral stairway and find the exit door. At the start of each of Morcar's turns, Morcar may place 2 of the available skeletons, zombies and mummies in the top left, bottom left or bottom right corners, or halfway down the right side.",
+   "Nel forziere ci sono 360 monete d'oro e 2 aculei anti-veleno (carta Artefatto), divisibili tra 2 Eroi.": "The chest holds 360 gold coins and 2 venom antidotes (Artifact card), which may be shared between 2 Heroes.",
+   "Il forziere è vuoto.": "The chest is empty.",
+   "Sul tavolo dello stregone ci sono le pergamene Guarire il Corpo e Coraggio, divisibili tra 2 Eroi.": "On the sorcerer's table are the Heal Body and Courage scrolls, which may be shared between 2 Heroes.",
+   "Il forziere ha una trappola ad ago avvelenato.": "The chest has a poisoned needle trap.",
+   "Il forziere contiene 2 spade corte e 2 spade lunghe (carte Equipaggiamento), divisibili tra gli Eroi. Se la trappola non era stata disattivata, l'Eroe perde 3 Punti Corpo.": "The chest holds 2 shortswords and 2 longswords (Equipment cards), which may be shared among the Heroes. If the trap had not been disarmed, the Hero loses 3 Body Points.",
+   "Uscite dalle Caverne Proibite.": "You leave the Forbidden Caverns."
+  }
+ }
+}

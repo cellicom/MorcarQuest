@@ -1,0 +1,380 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Città degli Schiavi 4: Affrontare il Generale",
+ "description": "Sconfiggete il Generale Rantler: i suoi scagnozzi fuggiranno e i prigionieri saranno liberi. Poi tornate alle scale.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "9-14",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "torturetable",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "14-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "cupboard",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "1-3",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "rock",
+   "at": "1-19",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "skeleton",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "fimir",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "7-26",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "rantler",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "zombie",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "throne",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "gargoyle",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "15-26",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "throne",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chaoswarrior",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "17-12",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "19-5",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "rock",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "zombie",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "mothers",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "children",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "citizen",
+   "at": "16-8",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-12",
+   "b": "5-13"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  }
+ ],
+ "searches": [
+  "14-22",
+  "18-15"
+ ],
+ "events": {
+  "reveal@9-16": [
+   {
+    "type": "message",
+    "text": "Rantler si alza dal trono gridando: «Morte a tutti coloro che non seguono Morcar!»"
+   }
+  ],
+  "reveal@4-16": [
+   {
+    "type": "message",
+    "text": "Le mogli dei cittadini. Liberate, non se ne vanno finché i figli (stanza di fronte) sono prigionieri."
+   }
+  ],
+  "reveal@4-11": [
+   {
+    "type": "message",
+    "text": "I bambini: liberati, le madri li portano in salvo."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Un Guerriero del Caos sta torturando un cittadino."
+   }
+  ],
+  "find@14-22": [
+   {
+    "type": "message",
+    "text": "Armi in perfette condizioni: il primo Eroe ne sceglie una dalla scheda dell'Armeria."
+   }
+  ],
+  "find@18-15": [
+   {
+    "type": "message",
+    "text": "Gli abiti di Rantler, niente di valore."
+   }
+  ],
+  "defeated@9-16": [
+   {
+    "type": "message",
+    "text": "Rantler è caduto: i suoi fuggono."
+   }
+  ],
+  "end@13-2": [
+   {
+    "type": "message",
+    "text": "La città è libera."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "rantler": {
+   "kind": "monster",
+   "name": "Generale Rantler",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 5,
+   "hp": 4,
+   "mp": 6
+  },
+  "mothers": {
+   "kind": "npc",
+   "name": "Mogli prigioniere",
+   "img": "NpcWoman.png",
+   "boss": false,
+   "move": 6,
+   "atk": 0,
+   "def": 2,
+   "hp": 2,
+   "mp": 2
+  },
+  "children": {
+   "kind": "npc",
+   "name": "Bambini prigionieri",
+   "img": "NpcChild.png",
+   "boss": false,
+   "move": 6,
+   "atk": 0,
+   "def": 1,
+   "hp": 1,
+   "mp": 1
+  },
+  "citizen": {
+   "kind": "npc",
+   "name": "Cittadino torturato",
+   "img": "NpcCitizen.png",
+   "boss": false,
+   "move": 6,
+   "atk": 0,
+   "def": 1,
+   "hp": 1,
+   "mp": 1
+  }
+ },
+ "translations": {
+  "en": {
+   "La Città degli Schiavi 4: Affrontare il Generale": "The City of Slaves 4: Facing the General",
+   "Sconfiggete il Generale Rantler: i suoi scagnozzi fuggiranno e i prigionieri saranno liberi. Poi tornate alle scale.": "Defeat General Rantler: his henchmen will flee and the prisoners will be free. Then return to the stairway.",
+   "Rantler si alza dal trono gridando: «Morte a tutti coloro che non seguono Morcar!»": "Rantler rises from the throne shouting: “Death to all who do not follow Morcar!”",
+   "Le mogli dei cittadini. Liberate, non se ne vanno finché i figli (stanza di fronte) sono prigionieri.": "The townsmen's wives. Once freed, they will not leave while their children (room opposite) are prisoners.",
+   "I bambini: liberati, le madri li portano in salvo.": "The children: once freed, their mothers lead them to safety.",
+   "Un Guerriero del Caos sta torturando un cittadino.": "A Chaos Warrior is torturing a townsman.",
+   "Armi in perfette condizioni: il primo Eroe ne sceglie una dalla scheda dell'Armeria.": "Weapons in perfect condition: the first Hero chooses one from the Armoury sheet.",
+   "Gli abiti di Rantler, niente di valore.": "Rantler's clothes, nothing of value.",
+   "Rantler è caduto: i suoi fuggono.": "Rantler has fallen: his men flee.",
+   "La città è libera.": "The city is free.",
+   "Generale Rantler": "General Rantler",
+   "Mogli prigioniere": "Imprisoned wives",
+   "Bambini prigionieri": "Imprisoned children",
+   "Cittadino torturato": "Tortured townsman"
+  }
+ }
+}

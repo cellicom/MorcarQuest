@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "11. La Resistenza di Borough",
+ "description": "Senza riposo scendete nelle caverne sotto la Montagna Nera, dove Borough, ferito, difende l'artefatto. Gli Eroi iniziano senza recuperare i Punti Corpo persi e non possono fare acquisti.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "alchemistsbench",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-5",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "2-5",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "goblin",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "goblin",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "borough",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "fimir",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "pit",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "pit",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "rock",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "mummy",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "pit",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "rock",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "secret": true,
+   "a": "14-1",
+   "b": "14-2"
+  },
+  {
+   "secret": true,
+   "a": "18-4",
+   "b": "19-4"
+  }
+ ],
+ "searches": [
+  "12-4",
+  "12-24"
+ ],
+ "events": {
+  "find@12-4": [
+   {
+    "type": "message",
+    "text": "Sotto un lastrone di granito c'è una Pozione di Guarigione che ridà i Punti Corpo."
+   }
+  ],
+  "find@12-24": [
+   {
+    "type": "message",
+    "text": "Sotto un lastrone di granito c'è una Pozione di Guarigione che ridà i Punti Corpo."
+   }
+  ],
+  "reveal@7-4": [
+   {
+    "type": "message",
+    "text": "Borough lancia Palla di Fuoco e Tempesta di Fuoco, uno per turno, quante volte vuole. È immune agli incantesimi del fuoco e all'Ascia di Fuoco."
+   }
+  ],
+  "defeated@7-4": [
+   {
+    "type": "message",
+    "text": "Sul corpo di Borough c'è un artefatto leggendario: date a chi l'ha ucciso la Verga della Memoria (carta artefatto)."
+   }
+  ],
+  "end@8-11": [
+   {
+    "type": "message",
+    "text": "Lasciate la Montagna Nera."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "borough": {
+   "kind": "monster",
+   "name": "Borough ferito",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 4,
+   "atk": 3,
+   "def": 2,
+   "hp": 2,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "11. La Resistenza di Borough": "11. Borough's Last Stand",
+   "Senza riposo scendete nelle caverne sotto la Montagna Nera, dove Borough, ferito, difende l'artefatto. Gli Eroi iniziano senza recuperare i Punti Corpo persi e non possono fare acquisti.": "Without resting you go down into the caves beneath the Black Mountain, where the wounded Borough defends the artifact. The Heroes start without recovering lost Body Points and may not buy anything.",
+   "Sotto un lastrone di granito c'è una Pozione di Guarigione che ridà i Punti Corpo.": "Under a granite slab there is a Potion of Healing that restores Body Points.",
+   "Borough lancia Palla di Fuoco e Tempesta di Fuoco, uno per turno, quante volte vuole. È immune agli incantesimi del fuoco e all'Ascia di Fuoco.": "Borough casts Ball of Flame and Fire of Wrath, one per turn, as often as wished, and is immune to fire spells and to the Axe of Fire.",
+   "Sul corpo di Borough c'è un artefatto leggendario: date a chi l'ha ucciso la Verga della Memoria (carta artefatto).": "On Borough's body lies a legendary artifact: give the Rod of Memory (artifact card) to whoever made the kill.",
+   "Lasciate la Montagna Nera.": "Leave the Black Mountain.",
+   "Borough ferito": "Wounded Borough"
+  }
+ }
+}

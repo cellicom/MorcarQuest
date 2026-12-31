@@ -1,0 +1,372 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Lord Kerg 3: Il Sotterraneo",
+ "description": "Cercate Lord Kerg nel castello, liberatelo e tornate alle scale. La sua porta si apre solo con la chiave d'osso della missione 1: senza, rigiocate quella missione.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "torturetable",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "alchemistsbench",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "18-23",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "throne",
+   "at": "5-12",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "spear",
+   "at": "6-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "spear",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "fimir",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "fimir",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "gargoyle",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "mummy",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "spear",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "pit",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "zombie",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "zombie",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "kerg",
+   "at": "10-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "locked": true,
+   "a": "11-16",
+   "b": "11-17"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "secret": true,
+   "a": "10-5",
+   "b": "11-5"
+  }
+ ],
+ "searches": [
+  "11-2",
+  "17-2",
+  "18-16",
+  "18-23",
+  "9-2"
+ ],
+ "events": {
+  "find@11-2": [
+   {
+    "type": "message",
+    "text": "Sul tavolo le pergamene Palla di Fuoco e Velo di Nebbia."
+   }
+  ],
+  "find@17-2": [
+   {
+    "type": "message",
+    "text": "La fiala bianco perlaceo sembra una pozione di guarigione ma è veleno: chi la beve perde 2 Punti Corpo."
+   }
+  ],
+  "find@18-16": [
+   {
+    "type": "message",
+    "text": "Il primo Eroe che cerca il tesoro è attaccato da un mostro errante."
+   }
+  ],
+  "find@18-23": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera un elmo, un pugnale e uno scudo."
+   }
+  ],
+  "find@9-2": [
+   {
+    "type": "message",
+    "text": "Nell'armadio una pozione di guarigione e una di forza."
+   }
+  ],
+  "reveal@10-12": [
+   {
+    "type": "message",
+    "text": "Lord Kerg, torturato ma vivo: liberatelo e scortatelo alle scale."
+   }
+  ],
+  "end@2-18": [
+   {
+    "type": "message",
+    "text": "Lord Kerg è salvo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "kerg": {
+   "kind": "npc",
+   "name": "Lord Kerg",
+   "img": "NpcKnight.png",
+   "boss": false,
+   "move": 5,
+   "atk": 2,
+   "def": 2,
+   "hp": 7,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "Lord Kerg 3: Il Sotterraneo": "Lord Kerg 3: The Dungeon",
+   "Cercate Lord Kerg nel castello, liberatelo e tornate alle scale. La sua porta si apre solo con la chiave d'osso della missione 1: senza, rigiocate quella missione.": "Search for Lord Kerg in the castle, free him and return to the stairway. His door opens only with the bone key from quest 1: without it, replay that quest.",
+   "Sul tavolo le pergamene Palla di Fuoco e Velo di Nebbia.": "On the table are the Ball of Flame and Veil of Mist scrolls.",
+   "La fiala bianco perlaceo sembra una pozione di guarigione ma è veleno: chi la beve perde 2 Punti Corpo.": "The pearly white phial looks like a potion of healing but is poison: whoever drinks it loses 2 Body Points.",
+   "Il primo Eroe che cerca il tesoro è attaccato da un mostro errante.": "The first Hero to search for treasure is attacked by a wandering monster.",
+   "Sulla rastrelliera un elmo, un pugnale e uno scudo.": "On the rack are a helmet, a dagger and a shield.",
+   "Nell'armadio una pozione di guarigione e una di forza.": "In the cupboard there is a potion of healing and one of strength.",
+   "Lord Kerg, torturato ma vivo: liberatelo e scortatelo alle scale.": "Lord Kerg, tortured but alive: free him and escort him to the stairway.",
+   "Lord Kerg è salvo.": "Lord Kerg is safe.",
+   "Lord Kerg": "Lord Kerg"
+  }
+ }
+}

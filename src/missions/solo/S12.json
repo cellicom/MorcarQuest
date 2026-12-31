@@ -1,0 +1,380 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Caccia alle Creature 3: La Tana delle Creature",
+ "description": "Con la Spada Caotica e l'Ascia della Distruzione entrate nella tana e uccidete la Creatura.",
+ "wandering": "chaoswarrior",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "goblin",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "goblin",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "pit",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "rock",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "rock",
+   "at": "3-14",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "gargoyle",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "zombie",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fimir",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fimir",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block2",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chest",
+   "at": "14-23",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "pit",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chest",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "gargoyle",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "mummy",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "mummy",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "19-25",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "beast",
+   "at": "3-5",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "a": "18-24",
+   "b": "19-24"
+  },
+  {
+   "secret": true,
+   "a": "7-11",
+   "b": "8-11"
+  }
+ ],
+ "searches": [
+  "14-23",
+  "15-17"
+ ],
+ "events": {
+  "find@14-23": [
+   {
+    "type": "message",
+    "text": "Gas velenoso: senza disattivare la trappola tutti gli Eroi nella stanza perdono 2 Punti Corpo. Contiene l'anello degli incantesimi (carta artefatto)."
+   }
+  ],
+  "reveal@3-5": [
+   {
+    "type": "message",
+    "text": "Morcar ha già svegliato la Creatura. Lancia Pelle di Roccia, Comando, Ruggine, Tempesta di Fuoco; la feriscono solo la Spada Caotica e l'Ascia della Distruzione."
+   }
+  ],
+  "find@15-17": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è il Talismano di Lore (carta artefatto)."
+   }
+  ],
+  "defeated@3-5": [
+   {
+    "type": "message",
+    "text": "La Creatura è distrutta."
+   }
+  ],
+  "end@15-22": [
+   {
+    "type": "message",
+    "text": "L'Impero è salvo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "beast": {
+   "kind": "monster",
+   "name": "La Creatura",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 6,
+   "def": 7,
+   "hp": 10,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "La Caccia alle Creature 3: La Tana delle Creature": "The Hunt for the Creatures 3: The Lair of the Creatures",
+   "Con la Spada Caotica e l'Ascia della Distruzione entrate nella tana e uccidete la Creatura.": "With the Chaos Sword and the Axe of Destruction, enter the lair and kill the Creature.",
+   "Gas velenoso: senza disattivare la trappola tutti gli Eroi nella stanza perdono 2 Punti Corpo. Contiene l'anello degli incantesimi (carta artefatto).": "Poison gas: without disarming the trap all the Heroes in the room lose 2 Body Points. It holds the spell ring (artifact card).",
+   "Morcar ha già svegliato la Creatura. Lancia Pelle di Roccia, Comando, Ruggine, Tempesta di Fuoco; la feriscono solo la Spada Caotica e l'Ascia della Distruzione.": "Morcar has already woken the Creature. It casts Rock Skin, Command, Rust, Fire of Wrath; only the Chaos Sword and the Axe of Destruction can wound it.",
+   "Nel forziere c'è il Talismano di Lore (carta artefatto).": "The chest holds the Talisman of Lore (artifact card).",
+   "La Creatura è distrutta.": "The Creature is destroyed.",
+   "L'Impero è salvo.": "The Empire is safe.",
+   "La Creatura": "The Creature"
+  }
+ }
+}

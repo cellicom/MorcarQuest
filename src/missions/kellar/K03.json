@@ -1,0 +1,435 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. Il Passaggio a Spirale",
+ "description": "Oltre la grande porta di ferro, una serie di scale scende nel cuore della montagna verso la Grande Cittadella. Trovate la scala a chiocciola. Gli Orchi hanno teso trappole. Quando l'ultimo Eroe supera la terza casella del corridoio d'ingresso, un masso tondo cade lì: a ogni turno di Morcar, dal successivo, tirate 2 dadi e fatelo rotolare di tante caselle verso destra, fino all'angolo, dove blocca il passaggio per sempre. Ogni Eroe travolto tira 5 dadi da combattimento e perde 1 Punto Corpo per ogni teschio, senza difesa. Il masso non si può cercare né disattivare.",
+ "wandering": "orc",
+ "start": "1-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "11-4",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fimir",
+   "at": "2-22",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fimir",
+   "at": "3-15",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "goblin",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "4-21",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "4-26",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "5-26",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "6-21",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chaoswarrior",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "9-20",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "spear",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "spear",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orc",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "spear",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "orc",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "spear",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "fimir",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "fimir",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "orc",
+   "at": "18-22",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "19-4",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "spear",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "spear",
+   "at": "19-20",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "spear",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "pit",
+   "at": "19-22",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "8-17",
+   "b": "8-18"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "12-1",
+   "b": "12-2"
+  },
+  {
+   "a": "13-9",
+   "b": "13-10"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "18-19",
+   "b": "19-19"
+  },
+  {
+   "a": "18-24",
+   "b": "19-24"
+  },
+  {
+   "secret": true,
+   "a": "5-23",
+   "b": "6-23"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "traps@4-26": [
+   {
+    "type": "message",
+    "text": "Le trappole nei corridoi a destra e in basso sono nascoste benissimo: ogni ricerca ne rivela una sola, la più vicina all'Eroe. Solo quando è scattata o disattivata si può trovare la successiva."
+   }
+  ],
+  "reveal@8-17": [
+   {
+    "type": "message",
+    "text": "Ecco una porta d'uscita in legno! Ma è un inganno: non porta fuori."
+   }
+  ],
+  "end@11-8": [
+   {
+    "type": "message",
+    "text": "La scala a chiocciola vi porta nel cuore della montagna."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "3. Il Passaggio a Spirale": "3. The Spiral Passage",
+   "Oltre la grande porta di ferro, una serie di scale scende nel cuore della montagna verso la Grande Cittadella. Trovate la scala a chiocciola. Gli Orchi hanno teso trappole. Quando l'ultimo Eroe supera la terza casella del corridoio d'ingresso, un masso tondo cade lì: a ogni turno di Morcar, dal successivo, tirate 2 dadi e fatelo rotolare di tante caselle verso destra, fino all'angolo, dove blocca il passaggio per sempre. Ogni Eroe travolto tira 5 dadi da combattimento e perde 1 Punto Corpo per ogni teschio, senza difesa. Il masso non si può cercare né disattivare.": "Beyond the great iron door, a series of stairs leads down into the heart of the mountain towards the Great Citadel. Find the spiral stairway. The Orcs have set traps. When the last Hero passes the third square of the entrance corridor, a round boulder drops there: on each of Morcar's turns, starting from the next, roll 2 dice and roll it that many squares to the right, as far as the corner, where it blocks the way forever. Every Hero it runs over rolls 5 combat dice and loses 1 Body Point for each skull, with no defence. The boulder cannot be searched for or disarmed.",
+   "Le trappole nei corridoi a destra e in basso sono nascoste benissimo: ogni ricerca ne rivela una sola, la più vicina all'Eroe. Solo quando è scattata o disattivata si può trovare la successiva.": "The traps in the right and bottom corridors are very well hidden: each search reveals only one, the closest to the Hero. Only when it has been sprung or disarmed can the next be found.",
+   "Ecco una porta d'uscita in legno! Ma è un inganno: non porta fuori.": "A wooden exit door! But it is a trick: it does not lead out.",
+   "La scala a chiocciola vi porta nel cuore della montagna.": "The spiral stairway takes you into the heart of the mountain."
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Città degli Schiavi 2: La Chiave d'Oro",
+ "description": "Trovate la Chiave d'Oro che apre il laboratorio segreto dello Stregone Grinlam e tornate alle scale.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "18-6",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "goblin",
+   "at": "1-4",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "rock",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "5-26",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chest",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "mummy",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "spear",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "10-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "rock",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "mummy",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "throne",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chest",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "fimir",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "gargoyle",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "fimir",
+   "at": "19-3",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "4-25",
+   "b": "4-26"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "17-14",
+   "b": "17-15"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  }
+ ],
+ "searches": [
+  "13-6",
+  "5-16",
+  "8-14",
+  "7-23"
+ ],
+ "events": {
+  "find@13-6": [
+   {
+    "type": "message",
+    "text": "Nella cassa del tesoro ci sono 300 monete d'oro."
+   }
+  ],
+  "find@5-16": [
+   {
+    "type": "message",
+    "text": "Nella cassa una pozione curativa e la pergamena Velo di Nebbia."
+   }
+  ],
+  "find@8-14": [
+   {
+    "type": "message",
+    "text": "In una delle due tombe c'è la Chiave d'Oro del laboratorio di Grinlam."
+   }
+  ],
+  "find@7-23": [
+   {
+    "type": "message",
+    "text": "Trappola: un allarme fa apparire un mostro errante alle vostre spalle. Lo scrigno è vuoto."
+   }
+  ],
+  "end@4-22": [
+   {
+    "type": "message",
+    "text": "Uscite con la Chiave d'Oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "La Città degli Schiavi 2: La Chiave d'Oro": "The City of Slaves 2: The Golden Key",
+   "Trovate la Chiave d'Oro che apre il laboratorio segreto dello Stregone Grinlam e tornate alle scale.": "Find the Golden Key that opens the secret laboratory of the sorcerer Grinlam and return to the stairway.",
+   "Nella cassa del tesoro ci sono 300 monete d'oro.": "The treasure chest holds 300 gold coins.",
+   "Nella cassa una pozione curativa e la pergamena Velo di Nebbia.": "In the chest there is a healing potion and the Veil of Mist scroll.",
+   "In una delle due tombe c'è la Chiave d'Oro del laboratorio di Grinlam.": "The Golden Key to Grinlam's laboratory is in one of the two tombs.",
+   "Trappola: un allarme fa apparire un mostro errante alle vostre spalle. Lo scrigno è vuoto.": "Trap: an alarm makes a wandering monster appear behind you. The casket is empty.",
+   "Uscite con la Chiave d'Oro.": "Leave with the Golden Key."
+  }
+ }
+}

@@ -1,0 +1,500 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "9. L'Ultimo Cancello",
+ "description": "È l'ultimo cancello prima della Corte del Signore degli Stregoni. Oltre, nelle stanze di Kessandria la Regina delle Streghe, vegliano i Guerrieri del Caos della Guardia del Giudizio, più potenti di quelli già sconfitti. Trovate la scala a chiocciola che porta dritta al Signore degli Stregoni.",
+ "wandering": "chaoswarrior",
+ "start": "10-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "cupboard",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "cupboard",
+   "at": "2-25",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "6-18",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "sorcererstable",
+   "at": "11-18",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "fireplace",
+   "at": "15-15",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "table",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "doomguard",
+   "at": "2-22",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "doomguard",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "doomguard",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chest",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "zombie",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "zombie",
+   "at": "6-25",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "doomguard",
+   "at": "7-22",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "zombie",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "9-25",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "pit",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "spear",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "spear",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "pit",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "spear",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "skeleton",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "mummy",
+   "at": "13-18",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mummy",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "skeleton",
+   "at": "13-22",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "skeleton",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skeleton",
+   "at": "14-24",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "skeleton",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "skeleton",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "skeleton",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "skeleton",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "mummy",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "kessandria",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "skeleton",
+   "at": "18-18",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "skeleton",
+   "at": "18-19",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "mummy",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "skeleton",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-21",
+   "b": "4-22"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "secret": true,
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "secret": true,
+   "a": "18-17",
+   "b": "19-17"
+  }
+ ],
+ "searches": [
+  "3-23",
+  "7-23"
+ ],
+ "events": {
+  "reveal@3-23": [
+   {
+    "type": "message",
+    "text": "Guardiani del Giudizio: guerrieri d'élite che si difendono con gli scudi bianchi."
+   }
+  ],
+  "find@3-23": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 240 monete d'oro e un bracciale di guarigione (carta Artefatto)."
+   }
+  ],
+  "find@7-23": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera ci sono 2 pugnali da lancio magici (carta Artefatto), divisibili tra 2 Eroi."
+   }
+  ],
+  "reveal@18-17": [
+   {
+    "type": "message",
+    "text": "Kessandria, la Regina delle Streghe! È immune agli incantesimi, tranne quelli di fuoco. Conosce Fulmine, Tempesta, Paura, Dormire e Nube del Caos; con la Pozione della Velocità muove 12 caselle. Se è malridotta fugge dalla porta segreta verso la scala a chiocciola, aprendo le porte che le servono: se ci arriva, toglietela."
+   }
+  ],
+  "end@13-2": [
+   {
+    "type": "message",
+    "text": "La scala a chiocciola sale alla Corte del Signore degli Stregoni."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "doomguard": {
+   "kind": "monster",
+   "name": "Guardiano del Giudizio",
+   "img": "ChaosWarrior.png",
+   "boss": false,
+   "move": 8,
+   "atk": 4,
+   "def": 5,
+   "hp": 3,
+   "mp": 3
+  },
+  "kessandria": {
+   "kind": "monster",
+   "name": "Kessandria",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 6,
+   "hp": 5,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "9. L'Ultimo Cancello": "9. The Last Gate",
+   "È l'ultimo cancello prima della Corte del Signore degli Stregoni. Oltre, nelle stanze di Kessandria la Regina delle Streghe, vegliano i Guerrieri del Caos della Guardia del Giudizio, più potenti di quelli già sconfitti. Trovate la scala a chiocciola che porta dritta al Signore degli Stregoni.": "This is the last gate before the Court of the Witch Lord. Beyond it, in the chambers of Kessandria the Witch Queen, the Chaos Warriors of the Doom Guard keep watch, mightier than those already defeated. Find the spiral stairway that leads straight to the Witch Lord.",
+   "Guardiani del Giudizio: guerrieri d'élite che si difendono con gli scudi bianchi.": "Guardians of Doom: elite warriors who defend on white shields.",
+   "Nel forziere ci sono 240 monete d'oro e un bracciale di guarigione (carta Artefatto).": "The chest holds 240 gold coins and a healing bracelet (Artifact card).",
+   "Sulla rastrelliera ci sono 2 pugnali da lancio magici (carta Artefatto), divisibili tra 2 Eroi.": "On the rack are 2 magic throwing daggers (Artifact card), which may be shared between 2 Heroes.",
+   "Kessandria, la Regina delle Streghe! È immune agli incantesimi, tranne quelli di fuoco. Conosce Fulmine, Tempesta, Paura, Dormire e Nube del Caos; con la Pozione della Velocità muove 12 caselle. Se è malridotta fugge dalla porta segreta verso la scala a chiocciola, aprendo le porte che le servono: se ci arriva, toglietela.": "Kessandria, the Witch Queen! She is immune to spells, except fire spells. She knows Lightning Bolt, Tempest, Fear, Sleep and Cloud of Chaos; with the Potion of Speed she moves 12 squares. If badly hurt she flees through the secret door towards the spiral stairway, opening whatever doors she needs: if she gets there, remove her.",
+   "La scala a chiocciola sale alla Corte del Signore degli Stregoni.": "The spiral stairway climbs to the Court of the Witch Lord.",
+   "Guardiano del Giudizio": "Guardian of Doom",
+   "Kessandria": "Kessandria"
+  }
+ }
+}

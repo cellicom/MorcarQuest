@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "2. La Fortezza di Digos",
+ "description": "La principessa Miku, figlia del Signore di Nifon, è stata rapita. Cercatela nella fortezza di Digos e tornate alle scale con notizie: 100 monete d'oro a testa.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "torturetable",
+   "at": "2-11",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "goblin",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "goblin",
+   "at": "4-4",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "7-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "mummy",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chest",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "19-5",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "11-9",
+   "b": "11-10"
+  },
+  {
+   "a": "13-5",
+   "b": "13-6"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "secret": true,
+   "hidden": true,
+   "a": "18-8",
+   "b": "19-8"
+  }
+ ],
+ "searches": [
+  "5-3",
+  "18-12",
+  "13-8"
+ ],
+ "events": {
+  "reveal@6-10": [
+   {
+    "type": "message",
+    "text": "Sul muro è inciso: «Sono la principessa Miku. Sono scappata e mi nascondo nel sotterraneo. Salvatemi!»"
+   }
+  ],
+  "find@5-3": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Il Guerriero del Caos non può lasciare la stanza."
+   }
+  ],
+  "defeated@16-8": [
+   {
+    "type": "message",
+    "text": "Il camino emette un suono e crolla, rivelando una porta segreta."
+   },
+   {
+    "type": "revealDoor",
+    "door": "18-8|19-8",
+    "open": false
+   }
+  ],
+  "find@18-12": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 50 monete d'oro."
+   }
+  ],
+  "find@13-8": [
+   {
+    "type": "message",
+    "text": "Un gioiello da 100 monete d'oro e un messaggio: «Mi hanno scoperta. Ho sentito che mi porteranno nella Fortezza del Dolore. Venite a salvarmi!»"
+   }
+  ],
+  "end@8-6": [
+   {
+    "type": "message",
+    "text": "Portate le notizie al Signore di Nifon."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "2. La Fortezza di Digos": "2. The Fortress of Digos",
+   "La principessa Miku, figlia del Signore di Nifon, è stata rapita. Cercatela nella fortezza di Digos e tornate alle scale con notizie: 100 monete d'oro a testa.": "Princess Miku, daughter of the Lord of Nifon, has been kidnapped. Search for her in the fortress of Digos and return to the stairway with news: 100 gold coins each.",
+   "Sul muro è inciso: «Sono la principessa Miku. Sono scappata e mi nascondo nel sotterraneo. Salvatemi!»": "Carved on the wall: “I am Princess Miku. I have escaped and I am hiding in the dungeon. Save me!”",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Il Guerriero del Caos non può lasciare la stanza.": "The Chaos Warrior cannot leave the room.",
+   "Il camino emette un suono e crolla, rivelando una porta segreta.": "The fireplace makes a noise and collapses, revealing a secret door.",
+   "Nel forziere ci sono 50 monete d'oro.": "The chest holds 50 gold coins.",
+   "Un gioiello da 100 monete d'oro e un messaggio: «Mi hanno scoperta. Ho sentito che mi porteranno nella Fortezza del Dolore. Venite a salvarmi!»": "A jewel worth 100 gold coins and a message: “They have found me. I heard that they will take me to the Fortress of Pain. Come and save me!”",
+   "Portate le notizie al Signore di Nifon.": "Take the news to the Lord of Nifon."
+  }
+ }
+}

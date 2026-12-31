@@ -1,0 +1,396 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Salone dei Re dei Nani",
+ "description": "Belorn costruì la grande cittadella e i suoi discendenti riposano accanto a lui: re come Holgar, che guidò i suoi alla Collina di Keloth, e Garin, caduto con i fratelli difendendo le sale. Nella sala funeraria c'è un'altra parte della mappa di Grin: trovatela e fuggite dalla porta di legno.",
+ "wandering": "fimir",
+ "start": "1-26",
+ "exit": "10-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "bookcase",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "1-24",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "chest",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeletonking",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeletonking",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeletonking",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeletonking",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "8-10",
+   "b": "8-11"
+  },
+  {
+   "a": "12-10",
+   "b": "12-11"
+  },
+  {
+   "a": "8-16",
+   "b": "8-17"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-16",
+   "b": "12-17"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "secret": true,
+   "a": "8-9",
+   "b": "8-10"
+  }
+ ],
+ "searches": [
+  "5-3"
+ ],
+ "events": {
+  "reveal@19-25": [
+   {
+    "type": "message",
+    "text": "Il suono lontano di guerrieri echeggia nel corridoio: una squadra di guerra è sulle vostre tracce, il tempo stringe! Da ora, a ogni turno di Morcar, tirate 1 dado: tanti mostri entrano nel corridoio dalla porta di ferro da cui siete arrivati, scelti fra lo Stregone del Caos, il Gargoyle, 1 Zombi, 4 Scheletri e 3 Goblin."
+   }
+  ],
+  "reveal@8-17": [
+   {
+    "type": "revealDoor",
+    "door": "8-10|8-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-10|12-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "8-16|8-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-16|10-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-16|12-17",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Tutte le porte della sala si aprono insieme. Lo Zombi si muove e attacca come sempre; i Re scheletrici restano immobili finché uno di loro non viene attaccato, poi dal turno successivo attaccano tutti."
+   }
+  ],
+  "find@5-3": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è la seconda parte della mappa di pietra di Grin: prendete un segnalino mappa."
+   }
+  ],
+  "end@10-1": [
+   {
+    "type": "message",
+    "text": "Fuggite dal Salone dei Re."
+   }
+  ],
+  "reveal@10-17": [
+   {
+    "type": "revealDoor",
+    "door": "8-10|8-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-10|12-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "8-16|8-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-16|10-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-16|12-17",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Tutte le porte della sala si aprono insieme. Lo Zombi si muove e attacca come sempre; i Re scheletrici restano immobili finché uno di loro non viene attaccato, poi dal turno successivo attaccano tutti."
+   }
+  ],
+  "reveal@12-17": [
+   {
+    "type": "revealDoor",
+    "door": "8-10|8-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-10|12-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "8-16|8-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-16|10-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-16|12-17",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Tutte le porte della sala si aprono insieme. Lo Zombi si muove e attacca come sempre; i Re scheletrici restano immobili finché uno di loro non viene attaccato, poi dal turno successivo attaccano tutti."
+   }
+  ],
+  "reveal@12-10": [
+   {
+    "type": "revealDoor",
+    "door": "8-10|8-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-10|12-11",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "8-16|8-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-16|10-17",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-16|12-17",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Tutte le porte della sala si aprono insieme. Lo Zombi si muove e attacca come sempre; i Re scheletrici restano immobili finché uno di loro non viene attaccato, poi dal turno successivo attaccano tutti."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "skeletonking": {
+   "kind": "monster",
+   "name": "Re scheletrico",
+   "img": "Skeleton.png",
+   "boss": false,
+   "move": 6,
+   "atk": 3,
+   "def": 4,
+   "hp": 2,
+   "mp": 0
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Salone dei Re dei Nani": "5. The Hall of the Dwarf Kings",
+   "Belorn costruì la grande cittadella e i suoi discendenti riposano accanto a lui: re come Holgar, che guidò i suoi alla Collina di Keloth, e Garin, caduto con i fratelli difendendo le sale. Nella sala funeraria c'è un'altra parte della mappa di Grin: trovatela e fuggite dalla porta di legno.": "Belorn built the great citadel and his descendants rest beside him: kings such as Holgar, who led his people to Keloth Hill, and Garin, who fell with his brothers defending the halls. In the burial chamber lies another part of Grin's map: find it and flee by the wooden door.",
+   "Il suono lontano di guerrieri echeggia nel corridoio: una squadra di guerra è sulle vostre tracce, il tempo stringe! Da ora, a ogni turno di Morcar, tirate 1 dado: tanti mostri entrano nel corridoio dalla porta di ferro da cui siete arrivati, scelti fra lo Stregone del Caos, il Gargoyle, 1 Zombi, 4 Scheletri e 3 Goblin.": "The distant sound of warriors echoes down the corridor: a war party is on your trail, time is short! From now on, on each of Morcar's turns, roll 1 die: that many monsters enter the corridor from the iron door you came in by, chosen from the Chaos Sorcerer, the Gargoyle, 1 Zombie, 4 Skeletons and 3 Goblins.",
+   "Tutte le porte della sala si aprono insieme. Lo Zombi si muove e attacca come sempre; i Re scheletrici restano immobili finché uno di loro non viene attaccato, poi dal turno successivo attaccano tutti.": "All the doors of the hall open together. The Zombie moves and attacks as usual; the skeleton Kings stay motionless until one of them is attacked, then from the next turn they all attack.",
+   "Nel forziere c'è la seconda parte della mappa di pietra di Grin: prendete un segnalino mappa.": "The chest holds the second part of Grin's stone map: take a map token.",
+   "Fuggite dal Salone dei Re.": "You flee the Hall of the Kings.",
+   "Re scheletrico": "Skeleton King"
+  }
+ }
+}

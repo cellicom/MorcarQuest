@@ -1,0 +1,346 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. Il Ritorno del Vendicatore (solo Elfo)",
+ "description": "Missione in solitaria per l'Elfo, che può scegliere 3 degli 8 incantesimi elfici. La regina Terrellia vuole che recuperi il Vendicatore, una spada leggendaria rubata dagli agenti di Morcar. La porta di ferro è l'unico modo per entrare e uscire dalla fortezza.",
+ "wandering": "mummy",
+ "start": "1-1",
+ "exit": "1-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "fireplace",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "4-15",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "16-10",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "15-16",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "goblin",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chest",
+   "at": "2-17",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "mummy",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "5-18",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "mummy",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "throne",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chest",
+   "at": "6-12",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "7-6",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "wmtrap",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "rock",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "trapdoor",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "rock",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block2",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "trapdoor",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "2-21",
+   "b": "2-22"
+  },
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-25",
+   "b": "4-26"
+  },
+  {
+   "a": "8-16",
+   "b": "8-17"
+  },
+  {
+   "a": "18-12",
+   "b": "18-13"
+  },
+  {
+   "a": "18-14",
+   "b": "18-15"
+  },
+  {
+   "secret": true,
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "secret": true,
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "secret": true,
+   "a": "4-7",
+   "b": "5-7"
+  }
+ ],
+ "searches": [
+  "14-10",
+  "2-17",
+  "6-11"
+ ],
+ "events": {
+  "reveal@12-11": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@17-13": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@10-24": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@4-19": [
+   {
+    "type": "message",
+    "text": "I mostri di questa stanza sono immobili e le azioni dell'Elfo non li toccano, finché non scatta la trappola del forziere vicino alla tomba. Intanto qui si può cercare il tesoro."
+   }
+  ],
+  "find@14-10": [
+   {
+    "type": "message",
+    "text": "In una delle librerie è nascosto un Elisir di Vita."
+   }
+  ],
+  "find@2-17": [
+   {
+    "type": "message",
+    "text": "Trappola! Se l'Elfo non l'ha disinnescata prima, al prossimo turno di Morcar i mostri della stanza accanto si attivano ed entrano qui. Se l'aveva disinnescata, il forziere è vuoto e i mostri sono sconfitti, ma nella tomba c'è il Vendicatore: torna dalla regina."
+   }
+  ],
+  "find@6-11": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono due Pozioni di Guarigione."
+   }
+  ],
+  "end@1-1": [
+   {
+    "type": "message",
+    "text": "L'Elfo consegna il Vendicatore alla regina Terrellia, che lo premia con un paio di Bracciali Elfici."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "1. Il Ritorno del Vendicatore (solo Elfo)": "1. The Return of the Avenger (Elf only)",
+   "Missione in solitaria per l'Elfo, che può scegliere 3 degli 8 incantesimi elfici. La regina Terrellia vuole che recuperi il Vendicatore, una spada leggendaria rubata dagli agenti di Morcar. La porta di ferro è l'unico modo per entrare e uscire dalla fortezza.": "A solo quest for the Elf, who may choose 3 of the 8 elven spells. Queen Terrellia wants the Elf to recover the Avenger, a legendary sword stolen by Morcar's agents. The iron door is the only way in and out of the fortress.",
+   "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo.": "Pit traps linked by a tunnel: a Hero or monster that steps onto one passes at once to the other and their turn ends. The tunnel is dangerous: a Hero who goes through it rolls 1 die and on a skull loses 1 Body Point.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "I mostri di questa stanza sono immobili e le azioni dell'Elfo non li toccano, finché non scatta la trappola del forziere vicino alla tomba. Intanto qui si può cercare il tesoro.": "The monsters in this room are motionless and the Elf's actions do not affect them until the trap on the chest near the tomb goes off. Meanwhile you may search for treasure here.",
+   "In una delle librerie è nascosto un Elisir di Vita.": "An Elixir of Life is hidden in one of the bookcases.",
+   "Trappola! Se l'Elfo non l'ha disinnescata prima, al prossimo turno di Morcar i mostri della stanza accanto si attivano ed entrano qui. Se l'aveva disinnescata, il forziere è vuoto e i mostri sono sconfitti, ma nella tomba c'è il Vendicatore: torna dalla regina.": "Trap! If the Elf did not disarm it first, on Morcar's next turn the monsters in the next room wake and come in here. If the Elf had disarmed it, the chest is empty and the monsters are defeated, but the Avenger is in the tomb: return to the queen.",
+   "Nel forziere ci sono due Pozioni di Guarigione.": "The chest holds two Potions of Healing.",
+   "L'Elfo consegna il Vendicatore alla regina Terrellia, che lo premia con un paio di Bracciali Elfici.": "The Elf delivers the Avenger to Queen Terrellia, who rewards the Elf with a pair of Elven Bracers."
+  }
+ }
+}

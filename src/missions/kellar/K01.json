@@ -1,0 +1,471 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. La Grande Porta",
+ "description": "L'Imperatore è assediato nella Rocca di Kellar e solo un passaggio dimenticato, la Rupe di Grin, può salvarlo. Mentor vi accompagna fino alla Grande Porta: oltre, nelle Sale di Belorn, sarete soli. Vi affida dei cristalli: quando si illuminano di rosso, guardateci dentro. Attraversate le sale e uscite dalla porta di legno nell'angolo opposto.",
+ "wandering": "orc",
+ "start": "1-1",
+ "exit": "19-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "torturetable",
+   "at": "2-20",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "7-18",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-9",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fimir",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "pit",
+   "at": "2-11",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chest",
+   "at": "2-12",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "pit",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "3-14",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "4-17",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "gargoyle",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chest",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "spear",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "orc",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "fimir",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "pit",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "block",
+   "at": "16-26",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "fimir",
+   "at": "17-26",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-10",
+   "b": "2-10"
+  },
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "5-12",
+   "b": "5-13"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "9-6",
+   "b": "10-6"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "secret": true,
+   "a": "7-15",
+   "b": "8-15"
+  },
+  {
+   "secret": true,
+   "hidden": true,
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "secret": true,
+   "hidden": true,
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "secret": true,
+   "hidden": true,
+   "a": "5-19",
+   "b": "6-19"
+  }
+ ],
+ "searches": [
+  "3-10",
+  "9-21"
+ ],
+ "events": {
+  "reveal@4-14": [
+   {
+    "type": "revealDoor",
+    "door": "3-17|3-18",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "4-14|4-15",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "5-19|6-19",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Una magia spalanca tre porte nascoste: i mostri ai due lati possono attraversarle e attaccare. Nessuna ricerca avrebbe potuto trovarle."
+   }
+  ],
+  "find@3-10": [
+   {
+    "type": "message",
+    "text": "Il forziere della stanza con le botole è vuoto."
+   }
+  ],
+  "traps@9-21": [
+   {
+    "type": "message",
+    "text": "Il forziere accanto al gargoyle è intrappolato. Disattivata la trappola capite cosa sarebbe successo: la statua di pietra avrebbe preso vita e vi avrebbe attaccato."
+   }
+  ],
+  "find@9-21": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 200 monete d'oro. Se la trappola non era stata disattivata, il gargoyle prende vita e vi attacca subito."
+   }
+  ],
+  "reveal@8-20": [
+   {
+    "type": "message",
+    "text": "Un gargoyle immobile come una statua di pietra veglia su un forziere. Non può essere ferito finché non si muove o attacca."
+   }
+  ],
+  "end@19-26": [
+   {
+    "type": "message",
+    "text": "La porta di legno si chiude alle vostre spalle: avanti, verso le Sale dei Guerrieri."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "1. La Grande Porta": "1. The Great Gate",
+   "L'Imperatore è assediato nella Rocca di Kellar e solo un passaggio dimenticato, la Rupe di Grin, può salvarlo. Mentor vi accompagna fino alla Grande Porta: oltre, nelle Sale di Belorn, sarete soli. Vi affida dei cristalli: quando si illuminano di rosso, guardateci dentro. Attraversate le sale e uscite dalla porta di legno nell'angolo opposto.": "The Emperor is besieged in Kellar's Keep and only a forgotten passage, Grin's Crag, can save him. Mentor goes with you as far as the Great Gate: beyond it, in the Halls of Belorn, you will be alone. Mentor entrusts you with some crystals: when they glow red, look into them. Cross the halls and leave by the wooden door in the opposite corner.",
+   "Una magia spalanca tre porte nascoste: i mostri ai due lati possono attraversarle e attaccare. Nessuna ricerca avrebbe potuto trovarle.": "Magic throws open three hidden doors: the monsters on either side may pass through them and attack. No search could have found them.",
+   "Il forziere della stanza con le botole è vuoto.": "The chest in the room with the pit traps is empty.",
+   "Il forziere accanto al gargoyle è intrappolato. Disattivata la trappola capite cosa sarebbe successo: la statua di pietra avrebbe preso vita e vi avrebbe attaccato.": "The chest beside the gargoyle is trapped. Once the trap is disarmed you understand what would have happened: the stone statue would have come to life and attacked you.",
+   "Nel forziere ci sono 200 monete d'oro. Se la trappola non era stata disattivata, il gargoyle prende vita e vi attacca subito.": "The chest holds 200 gold coins. If the trap had not been disarmed, the gargoyle comes to life and attacks you at once.",
+   "Un gargoyle immobile come una statua di pietra veglia su un forziere. Non può essere ferito finché non si muove o attacca.": "A gargoyle, motionless as a stone statue, watches over a chest. It cannot be wounded until it moves or attacks.",
+   "La porta di legno si chiude alle vostre spalle: avanti, verso le Sale dei Guerrieri.": "The wooden door shuts behind you: onward, to the Halls of the Warriors."
+  }
+ }
+}

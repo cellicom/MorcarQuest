@@ -1,0 +1,633 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "2. La Compagnia della Morte - Mappa 2",
+ "description": "Entrate dalla porta in alto e raggiungete la porta sul bordo destro, che conduce alla mappa 4. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.",
+ "wandering": "doomguard",
+ "start": "1-7",
+ "entries": [
+  "1-7",
+  "1-14",
+  "1-20",
+  "1-26",
+  "7-26",
+  "13-26",
+  "17-26",
+  "19-26"
+ ],
+ "neighbours": {
+  "up": "1. La Compagnia della Morte - Mappa 1",
+  "right": "3. La Compagnia della Morte - Mappa 4"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "weaponrack",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "2-23",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "6-3",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "sorcererstable",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "alchemistsbench",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "16-2",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "table",
+   "at": "16-7",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "fireplace",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "torturetable",
+   "at": "16-15",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "bookcase",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "1-22",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "doomguard",
+   "at": "5-25",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "fimir",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chest",
+   "at": "6-17",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "throne",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "6-26",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "mummy",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "doomguard",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "vadim",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block2",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "block2",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chest",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "doomguard",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "15-26",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "doomguard",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "deathsword",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "deathhalberd",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "deathscout",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "deathcrossbow",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "deathsword",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "deathhalberd",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "deathscout",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "deathcrossbow",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "deathsword",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "deathhalberd",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "deathscout",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "deathcrossbow",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "deathsword",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "deathhalberd",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "deathscout",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "deathcrossbow",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "deathsword",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "deathhalberd",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "deathscout",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "a": "4-21",
+   "b": "4-22"
+  },
+  {
+   "a": "4-25",
+   "b": "4-26"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "9-17",
+   "b": "9-18"
+  },
+  {
+   "a": "11-10",
+   "b": "11-11"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "15-12",
+   "b": "15-13"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  },
+  {
+   "a": "17-25",
+   "b": "17-26"
+  },
+  {
+   "a": "18-10",
+   "b": "19-10"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  },
+  {
+   "secret": true,
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "secret": true,
+   "a": "9-16",
+   "b": "9-17"
+  }
+ ],
+ "searches": [
+  "6-17",
+  "18-3",
+  "11-8",
+  "6-9"
+ ],
+ "events": {
+  "reveal@8-15": [
+   {
+    "type": "message",
+    "text": "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra)."
+   }
+  ],
+  "find@6-17": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono due pugnali. Le armi della rastrelliera sono di scarsa qualità."
+   }
+  ],
+  "find@18-3": [
+   {
+    "type": "message",
+    "text": "Nella rastrelliera c'è una balestra con 6 dardi: segnatene uno a ogni tiro."
+   }
+  ],
+  "find@11-8": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è una pozione di guarigione."
+   }
+  ],
+  "reveal@8-5": [
+   {
+    "type": "message",
+    "text": "La tomba di Vadim Gorfell. Lo Zombi è il suo spirito: tirate pure i dadi, ma sopravvive a ogni colpo. Lo uccide solo un incantesimo che infligge 1 Punto Corpo o la Spada dello Spirito."
+   }
+  ],
+  "find@6-9": [
+   {
+    "type": "message",
+    "text": "Sull'altare c'è un Libro Magico di Rune. Leggendolo vi sentite invadere da una forza enorme... ma un Gargoyle balza fuori dal libro: l'Eroe perde 1 Punto Corpo. Piazzate il Gargoyle nella stanza: attacca subito un'altra volta."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "vadim": {
+   "kind": "monster",
+   "name": "Spirito di Vadim Gorfell",
+   "img": "Zombie.png",
+   "boss": true,
+   "move": 5,
+   "atk": 2,
+   "def": 3,
+   "hp": 1,
+   "mp": 0
+  }
+ },
+ "translations": {
+  "en": {
+   "2. La Compagnia della Morte - Mappa 2": "2. The Company of Death - Map 2",
+   "Entrate dalla porta in alto e raggiungete la porta sul bordo destro, che conduce alla mappa 4. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.": "Enter by the door at the top and reach the door on the right edge, which leads to map 4. Between one map and another the Heroes do not recover Body and Mind Points or spells, but keep potions and treasures. Monsters never go through the door; on returning to a map already played they are all back in place.",
+   "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra).": "Warriors of the Company of Death and Guards of Doom: if they roll even a single black shield in defence, they block all the skulls. When Morcar places a warrior, it may be armed as Morcar wishes (sword, halberd, scout, crossbow).",
+   "Nel forziere ci sono due pugnali. Le armi della rastrelliera sono di scarsa qualità.": "The chest holds two daggers. The weapons on the rack are of poor quality.",
+   "Nella rastrelliera c'è una balestra con 6 dardi: segnatene uno a ogni tiro.": "On the rack there is a crossbow with 6 bolts: cross one off for every shot.",
+   "Nel forziere c'è una pozione di guarigione.": "The chest holds a potion of healing.",
+   "La tomba di Vadim Gorfell. Lo Zombi è il suo spirito: tirate pure i dadi, ma sopravvive a ogni colpo. Lo uccide solo un incantesimo che infligge 1 Punto Corpo o la Spada dello Spirito.": "The tomb of Vadim Gorfell. The Zombie is his spirit: roll the dice by all means, but it survives every blow. Only a spell that inflicts 1 Body Point, or the Spirit Blade, can kill it.",
+   "Sull'altare c'è un Libro Magico di Rune. Leggendolo vi sentite invadere da una forza enorme... ma un Gargoyle balza fuori dal libro: l'Eroe perde 1 Punto Corpo. Piazzate il Gargoyle nella stanza: attacca subito un'altra volta.": "On the altar there is a Magic Book of Runes. Reading it, you feel an enormous strength flood into you... but a Gargoyle leaps out of the book: the Hero loses 1 Body Point. Place the Gargoyle in the room: it attacks once more at once.",
+   "Spirito di Vadim Gorfell": "Spirit of Vadim Gorfell"
+  }
+ }
+}

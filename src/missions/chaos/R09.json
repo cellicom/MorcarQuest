@@ -1,0 +1,347 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "9. La Valle di Valor",
+ "description": "Nella Valle di Valor c'è la mappa dei tesori leggendari, custodita da Ginim, un Gargoyle la cui maledizione colpisce mente e corpo. Recuperate la mappa e raggiungete le scale.",
+ "wandering": "mummy",
+ "start": "3-3",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-24",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "2-20",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "5-8",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "6-24",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "pit",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "pit",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "rock",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "pit",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "13-21",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chest",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "fimir",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "ginim",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chest",
+   "at": "18-20",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "5-14",
+   "b": "5-15"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "8-5",
+   "b": "8-6"
+  },
+  {
+   "a": "9-17",
+   "b": "9-18"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "15-9",
+   "b": "15-10"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "secret": true,
+   "a": "9-2",
+   "b": "10-2"
+  },
+  {
+   "secret": true,
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "secret": true,
+   "a": "9-25",
+   "b": "10-25"
+  },
+  {
+   "secret": true,
+   "a": "12-17",
+   "b": "12-18"
+  }
+ ],
+ "searches": [
+  "8-9",
+  "14-7",
+  "2-20",
+  "18-20"
+ ],
+ "events": {
+  "reveal@3-3": [
+   {
+    "type": "message",
+    "text": "Maledizione di Ginim: all'inizio di ogni suo turno l'Eroe tira tanti dadi da combattimento quanti i suoi Punti Mente; senza almeno uno scudo bianco perde 1 Punto Corpo."
+   }
+  ],
+  "find@8-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "find@14-7": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "find@2-20": [
+   {
+    "type": "message",
+    "text": "In un cassetto del banco dell'alchimista c'è una gemma da 200 monete d'oro."
+   }
+  ],
+  "defeated@16-20": [
+   {
+    "type": "message",
+    "text": "Ginim è sconfitto: la maledizione è spezzata."
+   }
+  ],
+  "find@18-20": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è una mappa consumata, coperta di polvere d'oro (300 monete d'oro). Ora andate alle scale."
+   }
+  ],
+  "end@15-24": [
+   {
+    "type": "message",
+    "text": "Avete la mappa dei tesori leggendari."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "ginim": {
+   "kind": "monster",
+   "name": "Ginim",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 3,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "9. La Valle di Valor": "9. The Valley of Valor",
+   "Nella Valle di Valor c'è la mappa dei tesori leggendari, custodita da Ginim, un Gargoyle la cui maledizione colpisce mente e corpo. Recuperate la mappa e raggiungete le scale.": "In the Valley of Valor lies the map of the legendary treasures, guarded by Ginim, a Gargoyle whose curse strikes mind and body. Recover the map and reach the stairway.",
+   "Maledizione di Ginim: all'inizio di ogni suo turno l'Eroe tira tanti dadi da combattimento quanti i suoi Punti Mente; senza almeno uno scudo bianco perde 1 Punto Corpo.": "Curse of Ginim: at the start of each of their turns a Hero rolls as many combat dice as their Mind Points; without at least one white shield they lose 1 Body Point.",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "In un cassetto del banco dell'alchimista c'è una gemma da 200 monete d'oro.": "In a drawer of the alchemist's bench there is a gem worth 200 gold coins.",
+   "Ginim è sconfitto: la maledizione è spezzata.": "Ginim is defeated: the curse is broken.",
+   "Nel forziere c'è una mappa consumata, coperta di polvere d'oro (300 monete d'oro). Ora andate alle scale.": "The chest holds a worn map covered in gold dust (300 gold coins). Now go to the stairway.",
+   "Avete la mappa dei tesori leggendari.": "You have the map of the legendary treasures.",
+   "Ginim": "Ginim"
+  }
+ }
+}

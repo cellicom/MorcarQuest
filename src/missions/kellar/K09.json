@@ -1,0 +1,425 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "9. Il Cancello Orientale",
+ "description": "Siete vicini alla Fortezza di Kellar come mai prima. Superate il Cancello Orientale, senza dubbio sorvegliato, per raggiungere la Rupe di Grin. Oltre il Cancello vi servirà la mappa di pietra: difendete i 4 pezzi con la vita!",
+ "wandering": "fimir",
+ "start": "19-26",
+ "exit": "1-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "6-7",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "14-6",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "alchemistsbench",
+   "at": "14-8",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "goblin",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "7-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "8-18",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "chest",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "fimir",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "fimir",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "fimir",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "petrokk",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "spear",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chaoswarrior",
+   "at": "14-23",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "shifter",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "chaoswarrior",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "chaoswarrior",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "19-1",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "a": "18-17",
+   "b": "19-17"
+  }
+ ],
+ "searches": [
+  "12-7"
+ ],
+ "events": {
+  "defeated@15-16": [
+   {
+    "type": "message",
+    "text": "Il mostro era un mutaforma! Mescolate le carte mostro e scopritene una: quella è la sua nuova forma, aggiungetela sulla stessa casella. Muore davvero solo se la carta scoperta è la stessa forma appena uccisa."
+   }
+  ],
+  "reveal@12-20": [
+   {
+    "type": "message",
+    "text": "Petrokk! A ogni suo turno attacca la mente di ogni Eroe nella sua stanza o corridoio e in linea di vista: tira 2 dadi da combattimento, ogni teschio toglie 1 Punto Mente. A 0 Punti Mente l'Eroe perde i sensi per il resto della missione, salvo un Elisir di Vita."
+   }
+  ],
+  "defeated@12-20": [
+   {
+    "type": "message",
+    "text": "Petrokk è caduto."
+   }
+  ],
+  "find@12-7": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto."
+   }
+  ],
+  "reveal@1-14": [
+   {
+    "type": "message",
+    "text": "Il Cancello Orientale è chiuso da una magia nanica. Barbaro, Elfo e Mago passano solo ottenendo con 2 dadi un totale pari o inferiore ai loro Punti Mente attuali; il Nano, che conosce la magia, tira 1 solo dado. Chi fallisce termina il turno."
+   }
+  ],
+  "end@1-13": [
+   {
+    "type": "message",
+    "text": "Il Cancello Orientale è alle vostre spalle."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "petrokk": {
+   "kind": "monster",
+   "name": "Petrokk",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 3,
+   "def": 4,
+   "hp": 5,
+   "mp": 3
+  },
+  "shifter": {
+   "kind": "monster",
+   "name": "Mutaforma",
+   "img": "Fimir.png",
+   "boss": false,
+   "move": 6,
+   "atk": 3,
+   "def": 3,
+   "hp": 2,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "9. Il Cancello Orientale": "9. The Eastern Gate",
+   "Siete vicini alla Fortezza di Kellar come mai prima. Superate il Cancello Orientale, senza dubbio sorvegliato, per raggiungere la Rupe di Grin. Oltre il Cancello vi servirà la mappa di pietra: difendete i 4 pezzi con la vita!": "You are closer to Kellar's Keep than ever before. Get past the Eastern Gate, surely guarded, to reach Grin's Crag. Beyond the Gate you will need the stone map: defend the 4 pieces with your lives!",
+   "Il mostro era un mutaforma! Mescolate le carte mostro e scopritene una: quella è la sua nuova forma, aggiungetela sulla stessa casella. Muore davvero solo se la carta scoperta è la stessa forma appena uccisa.": "The monster was a shapeshifter! Shuffle the monster cards and turn one over: that is its new form, add it on the same square. It truly dies only if the card turned over is the same form just killed.",
+   "Petrokk! A ogni suo turno attacca la mente di ogni Eroe nella sua stanza o corridoio e in linea di vista: tira 2 dadi da combattimento, ogni teschio toglie 1 Punto Mente. A 0 Punti Mente l'Eroe perde i sensi per il resto della missione, salvo un Elisir di Vita.": "Petrokk! On each of its turns it attacks the mind of every Hero in its room or corridor and in line of sight: roll 2 combat dice, each skull takes away 1 Mind Point. At 0 Mind Points the Hero is unconscious for the rest of the quest, unless given an Elixir of Life.",
+   "Petrokk è caduto.": "Petrokk has fallen.",
+   "Il forziere è vuoto.": "The chest is empty.",
+   "Il Cancello Orientale è chiuso da una magia nanica. Barbaro, Elfo e Mago passano solo ottenendo con 2 dadi un totale pari o inferiore ai loro Punti Mente attuali; il Nano, che conosce la magia, tira 1 solo dado. Chi fallisce termina il turno.": "The Eastern Gate is sealed by dwarf magic. The Barbarian, Elf and Wizard pass only by rolling a total on 2 dice equal to or lower than their current Mind Points; the Dwarf, who knows the magic, rolls only 1 die. Whoever fails ends their turn.",
+   "Il Cancello Orientale è alle vostre spalle.": "The Eastern Gate is behind you.",
+   "Petrokk": "Petrokk",
+   "Mutaforma": "Shapeshifter"
+  }
+ }
+}

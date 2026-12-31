@@ -1,0 +1,718 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. La Compagnia della Morte - Mappa 1",
+ "description": "L'Imperatore vi manda nei labirinti sotto la città vecchia: trovate il traditore Hinsgrim e uccidetelo. Scendete dalla scala a chiocciola e raggiungete la porta sul bordo in basso, che conduce alla mappa 2. (La porta sul bordo destro porta alla mappa 3.) Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.",
+ "wandering": "doomguard",
+ "entries": [
+  "1-26",
+  "7-26",
+  "19-7",
+  "19-14",
+  "19-20",
+  "19-26"
+ ],
+ "neighbours": {
+  "right": "4. La Compagnia della Morte - Mappa 3",
+  "down": "2. La Compagnia della Morte - Mappa 2"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "2-6",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "2-10",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "torturetable",
+   "at": "3-20",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "sorcererstable",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fireplace",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fireplace",
+   "at": "14-22",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "bookcase",
+   "at": "14-18",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "16-7",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "bookcase",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "1-24",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "pit",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "mummy",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mummy",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "zombie",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "5-9",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "doomguard",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "7-14",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "doomguard",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "pit",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "pit",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "pit",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "doomguard",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "fimir",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "doomguard",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "orc",
+   "at": "11-25",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "orc",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "fimir",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "chest",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "chest",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "throne",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "orc",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "fimir",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "pit",
+   "at": "12-26",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "fimir",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "orc",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "orc",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "doomguard",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "orc",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "orc",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "orc",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "fimir",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "goblin",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "orc",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "orc",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "fimir",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "orc",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "orc",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "orc",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "fimir",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "block",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "orc",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "orc",
+   "at": "19-24",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "secret": true,
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "secret": true,
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "secret": true,
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "secret": true,
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "secret": true,
+   "a": "16-14",
+   "b": "16-15"
+  }
+ ],
+ "searches": [
+  "12-9",
+  "16-16",
+  "12-12"
+ ],
+ "events": {
+  "reveal@7-9": [
+   {
+    "type": "message",
+    "text": "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra)."
+   }
+  ],
+  "reveal@15-4": [
+   {
+    "type": "message",
+    "text": "Morcar può aprire la porta segreta di questa stanza (A) nel suo turno: i mostri compaiono e possono subito muovere e attaccare."
+   }
+  ],
+  "reveal@8-9": [
+   {
+    "type": "message",
+    "text": "Morcar può aprire la porta segreta (H) nel suo turno: i mostri oltre compaiono e possono subito muovere e attaccare."
+   }
+  ],
+  "find@12-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 50 monete d'oro."
+   }
+  ],
+  "find@16-16": [
+   {
+    "type": "message",
+    "text": "L'Eroe trova una pergamena: se è l'Elfo o il Mago può saltare un turno, leggerla e recuperare tutti gli incantesimi."
+   }
+  ],
+  "reveal@12-20": [
+   {
+    "type": "message",
+    "text": "Fa molto caldo. L'Eroe che termina il movimento in questa stanza tira 1d6: con un risultato pari o superiore ai suoi Punti Mente si addormenta e perde 1 Punto Corpo; a ogni turno successivo tira 1d6 e si sveglia solo con un risultato pari o inferiore ai Punti Mente, altrimenti perde 1 altro Punto Corpo."
+   }
+  ],
+  "reveal@2-24": [
+   {
+    "type": "message",
+    "text": "Tempio della Forza: uccisi tutti i mostri, un Eroe può meditare (nel suo turno non fa altro). Tira 1d6: se è pari o inferiore ai suoi Punti Corpo li recupera tutti, altrimenti ne perde 1."
+   }
+  ],
+  "find@12-12": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "reveal@19-7": [
+   {
+    "type": "message",
+    "text": "Si apre la porta: appare lo spettro di Mentor. «Fate attenzione al fantasma di Vadim Gorfell. Non combattetelo.»"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "1. La Compagnia della Morte - Mappa 1": "1. The Company of Death - Map 1",
+   "L'Imperatore vi manda nei labirinti sotto la città vecchia: trovate il traditore Hinsgrim e uccidetelo. Scendete dalla scala a chiocciola e raggiungete la porta sul bordo in basso, che conduce alla mappa 2. (La porta sul bordo destro porta alla mappa 3.) Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.": "The Emperor sends you into the labyrinths beneath the old city: find the traitor Hinsgrim and kill him. Come down the spiral stairway and reach the door on the bottom edge, which leads to map 2. (The door on the right edge leads to map 3.) Between one map and another the Heroes do not recover Body and Mind Points or spells, but keep potions and treasures. Monsters never go through the door; on returning to a map already played they are all back in place.",
+   "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra).": "Warriors of the Company of Death and Guards of Doom: if they roll even a single black shield in defence, they block all the skulls. When Morcar places a warrior, it may be armed as Morcar wishes (sword, halberd, scout, crossbow).",
+   "Morcar può aprire la porta segreta di questa stanza (A) nel suo turno: i mostri compaiono e possono subito muovere e attaccare.": "Morcar may open the secret door of this room (A) on Morcar's turn: the monsters appear and may move and attack at once.",
+   "Morcar può aprire la porta segreta (H) nel suo turno: i mostri oltre compaiono e possono subito muovere e attaccare.": "Morcar may open the secret door (H) on Morcar's turn: the monsters beyond appear and may move and attack at once.",
+   "Nel forziere ci sono 50 monete d'oro.": "The chest holds 50 gold coins.",
+   "L'Eroe trova una pergamena: se è l'Elfo o il Mago può saltare un turno, leggerla e recuperare tutti gli incantesimi.": "The Hero finds a scroll: if it is the Elf or the Wizard, they may miss a turn, read it and recover all their spells.",
+   "Fa molto caldo. L'Eroe che termina il movimento in questa stanza tira 1d6: con un risultato pari o superiore ai suoi Punti Mente si addormenta e perde 1 Punto Corpo; a ogni turno successivo tira 1d6 e si sveglia solo con un risultato pari o inferiore ai Punti Mente, altrimenti perde 1 altro Punto Corpo.": "It is very hot. A Hero who ends a move in this room rolls 1d6: on a result equal to or higher than their Mind Points they fall asleep and lose 1 Body Point; on each following turn they roll 1d6 and wake up only on a result equal to or lower than their Mind Points, otherwise they lose 1 more Body Point.",
+   "Tempio della Forza: uccisi tutti i mostri, un Eroe può meditare (nel suo turno non fa altro). Tira 1d6: se è pari o inferiore ai suoi Punti Corpo li recupera tutti, altrimenti ne perde 1.": "Temple of Strength: once all monsters are dead, a Hero may meditate (doing nothing else that turn). Roll 1d6: if it is equal to or lower than their Body Points they recover them all, otherwise they lose 1.",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Si apre la porta: appare lo spettro di Mentor. «Fate attenzione al fantasma di Vadim Gorfell. Non combattetelo.»": "The door opens: the ghost of Mentor appears. “Beware the ghost of Vadim Gorfell. Do not fight it.”"
+  }
+ }
+}

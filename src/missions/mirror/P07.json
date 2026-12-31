@@ -1,0 +1,788 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "7. La Palude di Gliness",
+ "description": "Assaltate la roccaforte di Sinestra nelle paludi di Gliness: la porta per il Regno della Riflessione è nel sotterraneo più profondo. Partite dalla scala a chiocciola (A) e cercate quella che scende al livello inferiore.",
+ "wandering": "giantwolf",
+ "start": "11-6",
+ "exit": "5-10",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "spiralstairs",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "spiralstairs",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "2-11",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "torturetable",
+   "at": "5-6",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "3-22",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "alchemistsbench",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "cupboard",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "bookcase",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "weaponrack",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chest",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "trapdoor",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "mirrorogre",
+   "at": "3-10",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "gargoyle",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "giantwolf",
+   "at": "3-20",
+   "rot": 90
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mirrorogre",
+   "at": "4-9",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "giantwolf",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "pit",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "throne",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "6-1",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chaoswarrior",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "spear",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "7-1",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "zombie",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "wmtrap",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "spear",
+   "at": "7-22",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "spear",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "mummy",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "8-18",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "zombie",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "mummy",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mirrorogre",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chaoswarrior",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "orc",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "orc",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "skeleton",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chest",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "fimir",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "fimir",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "fimir",
+   "at": "11-22",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "fimir",
+   "at": "11-24",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "skeleton",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "goblin",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "zombie",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "chaoswarrior",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "pit",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "zombie",
+   "at": "13-18",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "goblin",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "chaoswarrior",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "skeleton",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "goblin",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "fimir",
+   "at": "14-26",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "giantwolf",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "goblin",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "pit",
+   "at": "15-24",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "fimir",
+   "at": "15-26",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "skeleton",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "giantwolf",
+   "at": "16-8",
+   "rot": 90
+  },
+  {
+   "id": "p77",
+   "type": "goblin",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "chest",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "goblin",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "chaoswarrior",
+   "at": "16-26",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "goblin",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "pit",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "pit",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "pit",
+   "at": "17-12",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "spear",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p86",
+   "type": "spear",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p87",
+   "type": "spear",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p88",
+   "type": "block2",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p89",
+   "type": "chaoswarrior",
+   "at": "17-26",
+   "rot": 0
+  },
+  {
+   "id": "p90",
+   "type": "skeleton",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p91",
+   "type": "spear",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p92",
+   "type": "spear",
+   "at": "18-18",
+   "rot": 0
+  },
+  {
+   "id": "p93",
+   "type": "giantwolf",
+   "at": "18-26",
+   "rot": 90
+  },
+  {
+   "id": "p94",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p95",
+   "type": "trapdoor",
+   "at": "4-23",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-9",
+   "b": "5-9"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "11-17",
+   "b": "11-18"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "a": "17-14",
+   "b": "17-15"
+  },
+  {
+   "a": "18-18",
+   "b": "18-19"
+  },
+  {
+   "a": "18-21",
+   "b": "18-22"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "secret": true,
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "secret": true,
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "secret": true,
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "portcullis": true,
+   "locked": true,
+   "a": "17-21",
+   "b": "18-21"
+  }
+ ],
+ "searches": [
+  "11-9",
+  "14-10",
+  "16-20",
+  "9-11",
+  "2-11"
+ ],
+ "events": {
+  "reveal@3-8": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@4-18": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@15-8": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@3-20": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@18-26": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@7-15": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@4-23": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@5-6": [
+   {
+    "type": "message",
+    "text": "Lupi Mannari in questa missione: l'Eroe colpito tira 2 dadi a ogni suo turno e con 10-12 si trasforma in lupo per il turno di Morcar. Si guarisce con la Pozione Anti Lupo o la Pozione Ricostituente."
+   }
+  ],
+  "find@11-9": [
+   {
+    "type": "message",
+    "text": "Gas velenoso! Se la trappola non era disinnescata, ogni Eroe nella stanza perde 1 Punto Corpo. Nel forziere ci sono 650 monete d'oro."
+   }
+  ],
+  "find@14-10": [
+   {
+    "type": "message",
+    "text": "Nella rastrelliera c'è una borsa degli attrezzi, con la chiave d'ottone."
+   }
+  ],
+  "reveal@18-21": [
+   {
+    "type": "message",
+    "text": "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone."
+   }
+  ],
+  "find@16-20": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 2 Pozioni di Guarigione."
+   }
+  ],
+  "find@9-11": [
+   {
+    "type": "message",
+    "text": "L'Eroe trova 2 Pozioni Anti Lupo."
+   }
+  ],
+  "find@2-11": [
+   {
+    "type": "message",
+    "text": "Sotto il tavolo c'è la Sfera di Cristallo: date all'Eroe la carta artefatto, la tessera e i gettoni."
+   }
+  ],
+  "end@5-10": [
+   {
+    "type": "message",
+    "text": "La scala conduce al livello inferiore del castello di Sinestra."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "7. La Palude di Gliness": "7. The Swamp of Gliness",
+   "Assaltate la roccaforte di Sinestra nelle paludi di Gliness: la porta per il Regno della Riflessione è nel sotterraneo più profondo. Partite dalla scala a chiocciola (A) e cercate quella che scende al livello inferiore.": "Storm Sinestra's stronghold in the swamps of Gliness: the door to the Realm of Reflection is in the deepest dungeon. Start from the spiral stairway (A) and look for the one that leads down to the lower level.",
+   "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo.": "Pit traps linked by a tunnel: a Hero or monster that steps onto one passes at once to the other and their turn ends. The tunnel is dangerous: a Hero who goes through it rolls 1 die and on a skull loses 1 Body Point.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Lupi Mannari in questa missione: l'Eroe colpito tira 2 dadi a ogni suo turno e con 10-12 si trasforma in lupo per il turno di Morcar. Si guarisce con la Pozione Anti Lupo o la Pozione Ricostituente.": "Werewolves in this quest: a Hero who is hit rolls 2 dice on each of their turns and on 10-12 turns into a wolf for Morcar's turn. It is cured with the Anti-Wolf Potion or the Restorative Potion.",
+   "Gas velenoso! Se la trappola non era disinnescata, ogni Eroe nella stanza perde 1 Punto Corpo. Nel forziere ci sono 650 monete d'oro.": "Poison gas! If the trap was not disarmed, every Hero in the room loses 1 Body Point. The chest holds 650 gold coins.",
+   "Nella rastrelliera c'è una borsa degli attrezzi, con la chiave d'ottone.": "On the rack there is a tool kit, with the brass key.",
+   "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone.": "Portcullis: it blocks movement and sight until opened with its mechanism or with the brass key.",
+   "Nel forziere ci sono 2 Pozioni di Guarigione.": "The chest holds 2 Potions of Healing.",
+   "L'Eroe trova 2 Pozioni Anti Lupo.": "The Hero finds 2 Anti-Wolf Potions.",
+   "Sotto il tavolo c'è la Sfera di Cristallo: date all'Eroe la carta artefatto, la tessera e i gettoni.": "Under the table is the Crystal Ball: give the Hero the artifact card, the tile and the tokens.",
+   "La scala conduce al livello inferiore del castello di Sinestra.": "The stairway leads to the lower level of Sinestra's castle."
+  }
+ }
+}

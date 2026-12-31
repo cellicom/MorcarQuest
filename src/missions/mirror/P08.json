@@ -1,0 +1,690 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "8. La Tempesta si Avvicina",
+ "description": "Sinestra sa della vostra missione e raduna i suoi servi: fate presto. Partite dalla scala a chiocciola (A) e trovate nel secondo livello quella che scende ancora.",
+ "wandering": "chaoswarrior",
+ "start": "2-24",
+ "exit": "17-2",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "quicksand",
+   "at": "8-11",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "spiralstairs",
+   "at": "2-24",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "spiralstairs",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "tomb",
+   "at": "7-18",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "alchemistsbench",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "giantwolf",
+   "at": "2-17",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "giantwolf",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "giantwolf",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "pit",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "giantwolf",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "zombie",
+   "at": "4-21",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chaoswarrior",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "5-17",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "zombie",
+   "at": "5-20",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "rock",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "rock",
+   "at": "5-24",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "rock",
+   "at": "5-25",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "zombie",
+   "at": "6-25",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "giantwolf",
+   "at": "7-23",
+   "rot": 90
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "7-25",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "spear",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "fimir",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "giantwolf",
+   "at": "8-22",
+   "rot": 90
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chest",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "pit",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chest",
+   "at": "9-20",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "skeleton",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "zombie",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "zombie",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "skeleton",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "skeleton",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "mummy",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mummy",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "gargoyle",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "skeleton",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "skeleton",
+   "at": "13-22",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "mummy",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "skeleton",
+   "at": "13-26",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "zombie",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "giantwolf",
+   "at": "14-22",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "zombie",
+   "at": "14-26",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "giantwolf",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "mirrorogre",
+   "at": "15-5",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "mummy",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "block2",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "chaoswarrior",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "chaoswarrior",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "giantwolf",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "zombie",
+   "at": "15-26",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "skeleton",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "mirrorogre",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "mirrorogre",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "giantwolf",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "mummy",
+   "at": "16-26",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "giantwolf",
+   "at": "17-5",
+   "rot": 90
+  },
+  {
+   "id": "p73",
+   "type": "skeleton",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "skeleton",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "skeleton",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "chaoswarrior",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "giantwolf",
+   "at": "17-12",
+   "rot": 90
+  },
+  {
+   "id": "p78",
+   "type": "chaoswarrior",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "mummy",
+   "at": "17-26",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "skeleton",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "6-15",
+   "b": "7-15"
+  },
+  {
+   "a": "9-16",
+   "b": "9-17"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "15-25",
+   "b": "15-26"
+  },
+  {
+   "secret": true,
+   "a": "3-21",
+   "b": "3-22"
+  },
+  {
+   "secret": true,
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "secret": true,
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "secret": true,
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "secret": true,
+   "a": "14-24",
+   "b": "15-24"
+  }
+ ],
+ "searches": [
+  "9-20",
+  "9-11",
+  "14-10"
+ ],
+ "events": {
+  "reveal@3-18": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@4-15": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@4-19": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@14-22": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@15-2": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@15-22": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@16-23": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@2-17": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@7-23": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@8-22": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@17-5": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@17-12": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@2-24": [
+   {
+    "type": "message",
+    "text": "Quando entri in questo livello sotterraneo, i tuoi piedi affondano leggermente nel terreno fradicio. Un odore umido e di muffa permea l'aria."
+   }
+  ],
+  "reveal@9-11": [
+   {
+    "type": "message",
+    "text": "Il Gargoyle di questa stanza lancia gli incantesimi del Caos Dominare e Tempesta di Fuoco. Un fossato di sabbie mobili divide la stanza: per saltarlo tirate 1 dado; con uno scudo nero l'Eroe arriva dall'altra parte, altrimenti affonda, scarta subito 2 oggetti e il turno finisce; al turno successivo esce sul lato opposto e il turno finisce."
+   }
+  ],
+  "find@9-20": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono una Bacchetta d'Osso e 500 monete d'oro."
+   }
+  ],
+  "find@9-11": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è una gemma da 900 monete d'oro."
+   }
+  ],
+  "find@14-10": [
+   {
+    "type": "message",
+    "text": "L'Eroe trova un Infuso Eroico."
+   }
+  ],
+  "end@17-2": [
+   {
+    "type": "message",
+    "text": "La scala a chiocciola conduce al livello successivo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "8. La Tempesta si Avvicina": "8. The Storm Draws Near",
+   "Sinestra sa della vostra missione e raduna i suoi servi: fate presto. Partite dalla scala a chiocciola (A) e trovate nel secondo livello quella che scende ancora.": "Sinestra knows of your mission and is gathering her servants: hurry. Start from the spiral stairway (A) and find, on the second level, the one that goes down further.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Quando entri in questo livello sotterraneo, i tuoi piedi affondano leggermente nel terreno fradicio. Un odore umido e di muffa permea l'aria.": "As you enter this underground level, your feet sink slightly into the sodden earth. A damp, mouldy smell fills the air.",
+   "Il Gargoyle di questa stanza lancia gli incantesimi del Caos Dominare e Tempesta di Fuoco. Un fossato di sabbie mobili divide la stanza: per saltarlo tirate 1 dado; con uno scudo nero l'Eroe arriva dall'altra parte, altrimenti affonda, scarta subito 2 oggetti e il turno finisce; al turno successivo esce sul lato opposto e il turno finisce.": "The Gargoyle in this room casts the Chaos spells Dominate and Fire of Wrath. A ditch of quicksand divides the room: to jump it roll 1 die; on a black shield the Hero reaches the other side, otherwise they sink, discard 2 items at once and their turn ends; on the next turn they come out on the opposite side and their turn ends.",
+   "Nel forziere ci sono una Bacchetta d'Osso e 500 monete d'oro.": "The chest holds a Wand of Bone and 500 gold coins.",
+   "Nel forziere c'è una gemma da 900 monete d'oro.": "The chest holds a gem worth 900 gold coins.",
+   "L'Eroe trova un Infuso Eroico.": "The Hero finds a Heroic Brew.",
+   "La scala a chiocciola conduce al livello successivo.": "The spiral stairway leads to the next level."
+  }
+ }
+}

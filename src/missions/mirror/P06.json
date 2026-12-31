@@ -1,0 +1,632 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "6. Gli Ospiti di Tormuk",
+ "description": "Il negromante Tormuk ha stregato due arcieri elfici, le migliori guardie della Regina: trovateli e spezzate l'incantesimo. Entrate dalla porta di ferro e uscite da quella di legno.",
+ "wandering": "fimir",
+ "start": "19-26",
+ "exit": "1-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "gravestone",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "torturetable",
+   "at": "2-18",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "cupboard",
+   "at": "6-18",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "15-16",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "tomb",
+   "at": "15-23",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "gargoyle",
+   "at": "2-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "giantwolf",
+   "at": "3-6",
+   "rot": 90
+  },
+  {
+   "id": "p17",
+   "type": "fimir",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "elvenwarrior",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "elvenarcher",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "elvenarcher",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "fimir",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "tormuk",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "5-18",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "5-20",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "zombie",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block2",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "7-22",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "7-25",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chest",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chest",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chest",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "mummy",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mummy",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "skeleton",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "spear",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "chaoswarrior",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "chaoswarrior",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "chaoswarrior",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "fimir",
+   "at": "9-23",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "giantwolf",
+   "at": "10-12",
+   "rot": 90
+  },
+  {
+   "id": "p55",
+   "type": "giantwolf",
+   "at": "10-13",
+   "rot": 90
+  },
+  {
+   "id": "p56",
+   "type": "chaoswarrior",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "elvenwarrior",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "giantwolf",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "wmtrap",
+   "at": "13-26",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "orc",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "fimir",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "14-18",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "goblin",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "mummy",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "orc",
+   "at": "16-15",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "goblin",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "goblin",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "mummy",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "orc",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "goblin",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "zombie",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "zombie",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "fimir",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "orc",
+   "at": "18-18",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "zombie",
+   "at": "18-22",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "rock",
+   "at": "19-24",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "rock",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "2-9",
+   "b": "2-10"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "6-17",
+   "b": "7-17"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-22",
+   "b": "19-22"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "secret": true,
+   "a": "4-14",
+   "b": "4-15"
+  }
+ ],
+ "searches": [
+  "6-18",
+  "8-12",
+  "2-15"
+ ],
+ "events": {
+  "reveal@12-14": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@3-6": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@10-12": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@13-26": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@5-16": [
+   {
+    "type": "message",
+    "text": "Tormuk conosce gli incantesimi del Caos Specchio Magico, Colpo Mentale, Rianimazione, Evocare i Lupi, Licantropia e Dominare."
+   }
+  ],
+  "reveal@4-7": [
+   {
+    "type": "message",
+    "text": "Gli Arcieri Elfici combattono contro gli Eroi finché restano vivi altri mostri in questa stanza. Poi l'incantesimo si spezza: quelli ancora vivi passano dalla vostra parte, muovono e attaccano dopo l'Elfo, che li comanda."
+   }
+  ],
+  "find@6-18": [
+   {
+    "type": "message",
+    "text": "Nell'armadio ci sono 2 Pozioni Curative (4 Punti Corpo ciascuna)."
+   }
+  ],
+  "find@8-12": [
+   {
+    "type": "message",
+    "text": "Ogni forziere ha una trappola: chi cerca prima di averle disinnescate tutte perde 2 Punti Corpo per ogni trappola attiva. Il primo Eroe trova 1000 monete d'oro e l'Asta Arcaica."
+   }
+  ],
+  "find@2-15": [
+   {
+    "type": "message",
+    "text": "Sul tavolo c'è una pergamena Tesoro Senza Fato."
+   }
+  ],
+  "end@1-1": [
+   {
+    "type": "message",
+    "text": "Lasciate il castello di Tormuk."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "tormuk": {
+   "kind": "monster",
+   "name": "Tormuk",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 4,
+   "hp": 6,
+   "mp": 6
+  }
+ },
+ "translations": {
+  "en": {
+   "6. Gli Ospiti di Tormuk": "6. The Guests of Tormuk",
+   "Il negromante Tormuk ha stregato due arcieri elfici, le migliori guardie della Regina: trovateli e spezzate l'incantesimo. Entrate dalla porta di ferro e uscite da quella di legno.": "The necromancer Tormuk has bewitched two elven archers, the Queen's finest guards: find them and break the spell. Enter by the iron door and leave by the wooden one.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Tormuk conosce gli incantesimi del Caos Specchio Magico, Colpo Mentale, Rianimazione, Evocare i Lupi, Licantropia e Dominare.": "Tormuk knows the Chaos spells Magic Mirror, Mind Blow, Reanimation, Summon Wolves, Lycanthropy and Dominate.",
+   "Gli Arcieri Elfici combattono contro gli Eroi finché restano vivi altri mostri in questa stanza. Poi l'incantesimo si spezza: quelli ancora vivi passano dalla vostra parte, muovono e attaccano dopo l'Elfo, che li comanda.": "The Elven Archers fight against the Heroes as long as other monsters in this room are still alive. Then the spell breaks: those still living come over to your side, moving and attacking after the Elf, who commands them.",
+   "Nell'armadio ci sono 2 Pozioni Curative (4 Punti Corpo ciascuna).": "In the cupboard there are 2 Healing Potions (4 Body Points each).",
+   "Ogni forziere ha una trappola: chi cerca prima di averle disinnescate tutte perde 2 Punti Corpo per ogni trappola attiva. Il primo Eroe trova 1000 monete d'oro e l'Asta Arcaica.": "Each chest has a trap: whoever searches before disarming all of them loses 2 Body Points for each active trap. The first Hero finds 1000 gold coins and the Arcane Staff.",
+   "Sul tavolo c'è una pergamena Tesoro Senza Fato.": "On the table there is a Treasure Without Fate scroll.",
+   "Lasciate il castello di Tormuk.": "You leave Tormuk's castle.",
+   "Tormuk": "Tormuk"
+  }
+ }
+}

@@ -1,0 +1,515 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Conflitto Finale",
+ "description": "Morcar ha salvato i suoi quattro luogotenenti e li ha riuniti nella Cittadella delle Tenebre, ma lo sforzo lo ha indebolito. Al suo primo turno Morcar mostra la sala centrale: i 4 Maghi possono aprire porte e porte segrete, e ogni stanza in cui entrano va preparata. Quando tutti e 4 i Maghi del Caos sono uccisi, la missione termina subito.",
+ "wandering": "highmage",
+ "start": "19-14",
+ "exit": "19-14",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "sorcererstable",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "torturetable",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "orc",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "7-18",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "fimir",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chest",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "8-18",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "mummy",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "mummy",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "fimir",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "9-5",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "highmage",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "stormmaster",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "necromancer",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orcshaman",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "11-18",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fireburst",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chaoswarrior",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "skeleton",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "gargoyle",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chaoswarrior",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "pit",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "rock",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "rock",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "orc",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "pit",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "rock",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "rock",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "pit",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "pit",
+   "at": "18-14",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "zombie",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "orc",
+   "at": "19-10",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "orc",
+   "at": "19-11",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "hurricane",
+   "at": "19-19",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "rock",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "19-23",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "orc",
+   "at": "19-24",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "9-19",
+   "b": "10-19"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "15-9",
+   "b": "15-10"
+  },
+  {
+   "a": "14-18",
+   "b": "14-19"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "13-17",
+   "b": "13-18"
+  },
+  {
+   "secret": true,
+   "a": "13-12",
+   "b": "14-12"
+  }
+ ],
+ "searches": [
+  "8-11"
+ ],
+ "events": {
+  "reveal@12-4": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@19-19": [
+   {
+    "type": "message",
+    "text": "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola."
+   }
+  ],
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "I quattro Maghi del Caos, ognuno con i suoi 6 incantesimi. Quando tutti e 4 i Maghi del Caos sono uccisi, la missione termina subito."
+   }
+  ],
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Ciascuno dei forzieri contiene 500 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "necromancer": {
+   "kind": "monster",
+   "name": "Fanrax",
+   "img": "Necromancer.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 6,
+   "hp": 5,
+   "mp": 7
+  },
+  "orcshaman": {
+   "kind": "monster",
+   "name": "Grawshak",
+   "img": "OrcShaman.png",
+   "boss": true,
+   "move": 5,
+   "atk": 5,
+   "def": 5,
+   "hp": 5,
+   "mp": 7
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Conflitto Finale": "5. The Final Conflict",
+   "Morcar ha salvato i suoi quattro luogotenenti e li ha riuniti nella Cittadella delle Tenebre, ma lo sforzo lo ha indebolito. Al suo primo turno Morcar mostra la sala centrale: i 4 Maghi possono aprire porte e porte segrete, e ogni stanza in cui entrano va preparata. Quando tutti e 4 i Maghi del Caos sono uccisi, la missione termina subito.": "Morcar has saved his four lieutenants and gathered them in the Citadel of Darkness, but the effort has weakened him. On his first turn Morcar reveals the central room: the 4 Mages may open doors and secret doors, and every room they enter must be set up. When all 4 Chaos Mages are killed, the quest ends at once.",
+   "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola.": "Explosive fire trap: when a Hero enters here, put the token in the centre. At the start of Morcar's turn it explodes and attacks everyone in the room with 3 dice. It can only be disarmed with the Tempest spell. It goes off only once.",
+   "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola.": "Hurricane trap: whoever passes the square marked with an X is struck by the wind coming from the far end of the corridor. All figures are pushed back 8 squares, or as far as a wall or a trap.",
+   "I quattro Maghi del Caos, ognuno con i suoi 6 incantesimi. Quando tutti e 4 i Maghi del Caos sono uccisi, la missione termina subito.": "The four Chaos Mages, each with his 6 spells. When all 4 Chaos Mages are killed, the quest ends at once.",
+   "Ciascuno dei forzieri contiene 500 monete d'oro.": "Each of the chests holds 500 gold coins.",
+   "Fanrax": "Fanrax",
+   "Grawshak": "Grawshak"
+  }
+ }
+}

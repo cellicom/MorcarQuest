@@ -1,0 +1,560 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "7. Il Passaggio Orientale",
+ "description": "La Porta Orientale segna la fine delle Sale di Belorn, ma prima c'è il Passaggio Orientale, ben sorvegliato. L'ultima parte della mappa di Grin è qui: trovatela e fuggite dalla porta di legno. Il Passaggio ha due uscite: quella in basso a destra conduce al Cancello Orientale (missione 9), quella in alto a sinistra alla Miniera di Belorn (missione 8).",
+ "wandering": "chaoswarrior",
+ "start": "19-14",
+ "exit": "19-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "7-23",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "weaponrack",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "cupboard",
+   "at": "16-6",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "15-15",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "chaoswarrior",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "spear",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "pit",
+   "at": "2-24",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "spear",
+   "at": "2-25",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "fimir",
+   "at": "3-10",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "3-17",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "gargoyle",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "pit",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "4-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "spear",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block2",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "5-24",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "block",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "7-18",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "ograk",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "10-19",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chest",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orc",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "fimir",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "orc",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "fimir",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "fimir",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "goblin",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "goblin",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "goblin",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "rock",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "spear",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "orc",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "orc",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "block",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "goblin",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "pit",
+   "at": "19-18",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "spear",
+   "at": "19-19",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "spear",
+   "at": "19-20",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "spear",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "spear",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "spear",
+   "at": "19-23",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "spear",
+   "at": "19-24",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "spear",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-10",
+   "b": "2-10"
+  },
+  {
+   "a": "1-25",
+   "b": "2-25"
+  },
+  {
+   "a": "3-12",
+   "b": "3-13"
+  },
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "5-23",
+   "b": "6-23"
+  },
+  {
+   "a": "8-17",
+   "b": "8-18"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "14-18",
+   "b": "14-19"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "6-18"
+  }
+ ],
+ "searches": [
+  "7-25",
+  "11-9"
+ ],
+ "events": {
+  "reveal@7-21": [
+   {
+    "type": "message",
+    "text": "Ograk, il famigerato capitano degli Orchi che per anni ha razziato le province di confine! In un suo turno Morcar può usare la porta segreta per farlo muovere."
+   }
+  ],
+  "defeated@7-21": [
+   {
+    "type": "message",
+    "text": "Ograk è caduto."
+   }
+  ],
+  "find@7-25": [
+   {
+    "type": "message",
+    "text": "Nel cassetto del tavolo c'è un Elisir di Vita (carta Artefatto)."
+   }
+  ],
+  "find@11-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è l'ultima parte della mappa di pietra di Grin: prendete l'ultimo segnalino."
+   }
+  ],
+  "traps@3-24": [
+   {
+    "type": "message",
+    "text": "Il gargoyle è una statua di pietra: non può ferire e non può essere ferito."
+   }
+  ],
+  "reveal@1-1": [
+   {
+    "type": "message",
+    "text": "Sulla porta d'uscita ci sono simboli di pericolo: conduce alla Miniera di Belorn (missione 8). Se uscite da qui, la missione è completata."
+   }
+  ],
+  "end@19-26": [
+   {
+    "type": "message",
+    "text": "La porta di legno conduce al Cancello Orientale."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "ograk": {
+   "kind": "monster",
+   "name": "Ograk",
+   "img": "Orc.png",
+   "boss": true,
+   "move": 8,
+   "atk": 5,
+   "def": 6,
+   "hp": 6,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "7. Il Passaggio Orientale": "7. The Eastern Passage",
+   "La Porta Orientale segna la fine delle Sale di Belorn, ma prima c'è il Passaggio Orientale, ben sorvegliato. L'ultima parte della mappa di Grin è qui: trovatela e fuggite dalla porta di legno. Il Passaggio ha due uscite: quella in basso a destra conduce al Cancello Orientale (missione 9), quella in alto a sinistra alla Miniera di Belorn (missione 8).": "The Eastern Gate marks the end of the Halls of Belorn, but first comes the Eastern Passage, well guarded. The last part of Grin's map is here: find it and flee by the wooden door. The Passage has two exits: the one at the bottom right leads to the Eastern Gate (quest 9), the one at the top left to Belorn's Mine (quest 8).",
+   "Ograk, il famigerato capitano degli Orchi che per anni ha razziato le province di confine! In un suo turno Morcar può usare la porta segreta per farlo muovere.": "Ograk, the notorious Orc captain who has raided the border provinces for years! On one of Morcar's turns, Morcar may use the secret door to move him.",
+   "Ograk è caduto.": "Ograk has fallen.",
+   "Nel cassetto del tavolo c'è un Elisir di Vita (carta Artefatto).": "In the table drawer there is an Elixir of Life (Artifact card).",
+   "Nel forziere c'è l'ultima parte della mappa di pietra di Grin: prendete l'ultimo segnalino.": "The chest holds the last part of Grin's stone map: take the last token.",
+   "Il gargoyle è una statua di pietra: non può ferire e non può essere ferito.": "The gargoyle is a stone statue: it cannot wound and cannot be wounded.",
+   "Sulla porta d'uscita ci sono simboli di pericolo: conduce alla Miniera di Belorn (missione 8). Se uscite da qui, la missione è completata.": "There are warning signs on the exit door: it leads to Belorn's Mine (quest 8). If you leave this way, the quest is complete.",
+   "La porta di legno conduce al Cancello Orientale.": "The wooden door leads to the Eastern Gate.",
+   "Ograk": "Ograk"
+  }
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "6. Il Sentiero Ghiacciato",
+ "description": "La porta di ferro conduce in corridoi vuoti da secoli, ora di nuovo abitati. I servitori dell'Orrore Ghiacciato si radunano per impedirvi di trovare la porta di legno.",
+ "wandering": "chaoswarrior",
+ "start": "1-26",
+ "exit": "1-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "icevault2x3",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "iceslide",
+   "at": "10-18",
+   "rot": 270
+  },
+  {
+   "id": "p3",
+   "type": "iceledge",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "gremlinroom",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "slipperyice2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "slipperyice2",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "slipperyice2",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "2-6",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "bookcase",
+   "at": "4-12",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "tomb",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "sorcererstable",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "torturetable",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fireplace",
+   "at": "15-15",
+   "rot": 90
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "1-5",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "1-7",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "stalactite",
+   "at": "1-9",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chest",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "stalactite",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "fimir",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chaoswarrior",
+   "at": "3-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chaoswarrior",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "spear",
+   "at": "4-9",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "wmtrap",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "swordsman",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "swordsman",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "pit",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "crossbowman",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "crossbowman",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "stalactite",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "wmtrap",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "stalactite",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "wmtrap",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "polarbear",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "polarbear",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "stalactite",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "zombie",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "mummy",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mummy",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "zombie",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "chest",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "chaoswarrior",
+   "at": "14-3",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "goblin",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "orc",
+   "at": "14-18",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "chaoswarrior",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "gargoyle",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "orc",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "icegremlin",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "goblin",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "icegremlin",
+   "at": "16-1",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "fimir",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "chaoswarrior",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "goblin",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "icegremlin",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "orc",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "icegremlin",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "fimir",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "icegremlin",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "orc",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "yeti",
+   "at": "19-24",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "yeti",
+   "at": "19-25",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "halberdier",
+   "at": "6-5",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-9",
+   "b": "2-9"
+  },
+  {
+   "a": "2-12",
+   "b": "2-13"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "4-9",
+   "b": "5-9"
+  },
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "a": "13-17",
+   "b": "14-17"
+  },
+  {
+   "a": "14-5",
+   "b": "15-5"
+  },
+  {
+   "a": "15-5",
+   "b": "15-6"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-14",
+   "b": "18-15"
+  },
+  {
+   "a": "18-18",
+   "b": "18-19"
+  }
+ ],
+ "searches": [
+  "17-20",
+  "3-8",
+  "3-2",
+  "6-2",
+  "17-6",
+  "12-9"
+ ],
+ "events": {
+  "reveal@19-24": [
+   {
+    "type": "message",
+    "text": "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti."
+   }
+  ],
+  "reveal@19-25": [
+   {
+    "type": "message",
+    "text": "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti."
+   }
+  ],
+  "reveal@11-6": [
+   {
+    "type": "message",
+    "text": "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi."
+   }
+  ],
+  "reveal@11-7": [
+   {
+    "type": "message",
+    "text": "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi."
+   }
+  ],
+  "reveal@15-17": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@16-1": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@16-17": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@17-1": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@18-1": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@5-1": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@10-10": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@10-26": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "traps@1-9": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@3-4": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@9-17": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@10-17": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@11-17": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "reveal@11-8": [
+   {
+    "type": "message",
+    "text": "Stanza ghiacciata: a ogni turno in cui un Eroe entra o resta qui tira 1 dado; con un teschio perde 1 Punto Corpo. I mostri non ne risentono."
+   }
+  ],
+  "reveal@10-18": [
+   {
+    "type": "message",
+    "text": "Scivolo di ghiaccio (segreto, non si trova con la ricerca): l'Eroe che vi mette piede è trascinato fino all'ultima casella, nel verso della freccia, e il suo turno finisce. Con uno scudo bianco su 1 dado perde 1 Punto Corpo. I mostri non possono risalirlo."
+   }
+  ],
+  "reveal@14-10": [
+   {
+    "type": "message",
+    "text": "Crepaccio ghiacciato: entrando nella stanza, e a ogni turno in cui vi resta, l'Eroe tira 1 dado. Con uno scudo nero scivola e perde 1 Punto Corpo, poi tira di nuovo: un altro scudo nero e precipita per sempre, altrimenti torna sulla casella da cui è entrato e il turno finisce."
+   }
+  ],
+  "reveal@6-13": [
+   {
+    "type": "message",
+    "text": "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono."
+   }
+  ],
+  "reveal@13-13": [
+   {
+    "type": "message",
+    "text": "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono."
+   }
+  ],
+  "reveal@19-7": [
+   {
+    "type": "message",
+    "text": "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono."
+   }
+  ],
+  "find@17-20": [
+   {
+    "type": "message",
+    "text": "120 monete d'oro, una spada lunga e una pergamena (pescate una carta). Qui ci sono anche tutti gli oggetti rubati dai Gremlin."
+   }
+  ],
+  "find@3-8": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera c'è un'armatura a piastre."
+   }
+  ],
+  "find@3-2": [
+   {
+    "type": "message",
+    "text": "250 monete d'oro e una pozione di guarigione (ridà 4 Punti Corpo)."
+   }
+  ],
+  "find@6-2": [
+   {
+    "type": "message",
+    "text": "Una balestra e una gemma che vale 300 monete d'oro."
+   }
+  ],
+  "find@17-6": [
+   {
+    "type": "message",
+    "text": "2 pergamene: pescate 2 carte pergamena."
+   }
+  ],
+  "find@12-9": [
+   {
+    "type": "message",
+    "text": "Lo scrigno è vuoto. Se la trappola di gas non è stata disinnescata, ogni Eroe nella stanza perde 2 Punti Corpo."
+   }
+  ],
+  "traps@12-9": [
+   {
+    "type": "message",
+    "text": "Lo scrigno nasconde una trappola di gas velenoso."
+   }
+  ],
+  "end@1-1": [
+   {
+    "type": "message",
+    "text": "Avete superato il Sentiero Ghiacciato."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "6. Il Sentiero Ghiacciato": "6. The Frozen Path",
+   "La porta di ferro conduce in corridoi vuoti da secoli, ora di nuovo abitati. I servitori dell'Orrore Ghiacciato si radunano per impedirvi di trovare la porta di legno.": "The iron door leads into corridors empty for centuries, now inhabited again. The servants of the Frozen Horror are gathering to stop you from finding the wooden door.",
+   "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti.": "Yeti: if its attack takes at least 1 Body Point, it seizes the Hero in a bear hug. On each of Morcar's turns the Hero loses 1 Body Point unless they roll a white shield. Neither of them moves or attacks anything else until the Hero dies or their companions kill the Yeti.",
+   "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi.": "Polar war bear: attacks twice with 3 dice (paw and spiked mace), against the same Hero or two different ones.",
+   "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano.": "Ice Gremlin: on Morcar's turn it either attacks or steals an item from a Hero (not the armour, shield or weapon in use) and runs off. If at the start of Morcar's next turn no Hero can see it, it has escaped: cross off the item. If they kill it first, they get it back.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo.": "Icicle: unless disarmed, it falls on the first Hero to enter the square: 1 Body Point.",
+   "Stanza ghiacciata: a ogni turno in cui un Eroe entra o resta qui tira 1 dado; con un teschio perde 1 Punto Corpo. I mostri non ne risentono.": "Frozen room: on every turn in which a Hero enters or stays here, they roll 1 die; on a skull they lose 1 Body Point. Monsters are not affected.",
+   "Scivolo di ghiaccio (segreto, non si trova con la ricerca): l'Eroe che vi mette piede è trascinato fino all'ultima casella, nel verso della freccia, e il suo turno finisce. Con uno scudo bianco su 1 dado perde 1 Punto Corpo. I mostri non possono risalirlo.": "Ice chute (secret, cannot be found by searching): a Hero who steps onto it is dragged to the last square, in the direction of the arrow, and their turn ends. On a white shield on 1 die they lose 1 Body Point. Monsters cannot climb back up it.",
+   "Crepaccio ghiacciato: entrando nella stanza, e a ogni turno in cui vi resta, l'Eroe tira 1 dado. Con uno scudo nero scivola e perde 1 Punto Corpo, poi tira di nuovo: un altro scudo nero e precipita per sempre, altrimenti torna sulla casella da cui è entrato e il turno finisce.": "Frozen crevasse: on entering the room, and on every turn spent in it, a Hero rolls 1 die. On a black shield they slip and lose 1 Body Point, then roll again: another black shield and they plunge to their doom forever, otherwise they return to the square they entered from and their turn ends.",
+   "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono.": "Ice slab: for every square entered, the Hero rolls 1 die. On a white shield they fall and their turn ends: while down they neither act nor defend until their next turn. Monsters are not affected.",
+   "120 monete d'oro, una spada lunga e una pergamena (pescate una carta). Qui ci sono anche tutti gli oggetti rubati dai Gremlin.": "120 gold coins, a longsword and a scroll (draw a card). All the items stolen by the Gremlins are here too.",
+   "Sulla rastrelliera c'è un'armatura a piastre.": "There is a suit of plate armour on the rack.",
+   "250 monete d'oro e una pozione di guarigione (ridà 4 Punti Corpo).": "250 gold coins and a potion of healing (restores 4 Body Points).",
+   "Una balestra e una gemma che vale 300 monete d'oro.": "A crossbow and a gem worth 300 gold coins.",
+   "2 pergamene: pescate 2 carte pergamena.": "2 scrolls: draw 2 scroll cards.",
+   "Lo scrigno è vuoto. Se la trappola di gas non è stata disinnescata, ogni Eroe nella stanza perde 2 Punti Corpo.": "The casket is empty. If the gas trap was not disarmed, every Hero in the room loses 2 Body Points.",
+   "Lo scrigno nasconde una trappola di gas velenoso.": "The casket hides a poison gas trap.",
+   "Avete superato il Sentiero Ghiacciato.": "You have made it through the Frozen Path."
+  }
+ }
+}

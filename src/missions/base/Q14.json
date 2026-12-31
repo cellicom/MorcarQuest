@@ -1,0 +1,335 @@
+{
+ "version": 2,
+ "name": "14. Ritorno a Barak Tor",
+ "description": "Con la Lama dello Spirito tornate a Barak Tor e sconfiggete il Signore dei Negromanti. Il Re è partito per affrontare gli orchi al Passo di Fuoco Oscuro: se fallite, i non morti lo colpiranno alle spalle e niente fermerà le forze del terrore.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "1-8",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block2",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "tomb",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "throne",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "pit",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "mummy",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "zombie",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "mummy",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "4-1",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "zombie",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "witchlord",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "zombie",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "skeleton",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "16-1",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-12",
+   "b": "3-13"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "4-21",
+   "b": "4-22"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "17-1",
+   "b": "17-2"
+  },
+  {
+   "secret": true,
+   "a": "5-12",
+   "b": "5-13"
+  }
+ ],
+ "searches": [
+  "11-4"
+ ],
+ "events": {
+  "find@11-4": [
+   {
+    "type": "message",
+    "text": "La tomba del Signore dei Negromanti è vuota."
+   }
+  ],
+  "reveal@4-24": [
+   {
+    "type": "message",
+    "text": "Il Signore dei Negromanti! Solo la Lama dello Spirito può ferirlo. Conosce: evoca non morti, paura (due volte), palla di fuoco, comando e tempesta."
+   }
+  ],
+  "defeated@4-24": [
+   {
+    "type": "message",
+    "text": "Svanisce in una nube di fumo nero; a terra tintinna l'Anello degli Incantesimi (vedi la carta artefatto). Gli eroi sopravvissuti sono proclamati Campioni dal Re!"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "witchlord": {
+   "kind": "monster",
+   "name": "Signore dei Negromanti",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 10,
+   "atk": 5,
+   "hp": 4,
+   "mp": 6,
+   "def": 6
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "14. Ritorno a Barak Tor": "14. Return to Barak Tor",
+   "Con la Lama dello Spirito tornate a Barak Tor e sconfiggete il Signore dei Negromanti. Il Re è partito per affrontare gli orchi al Passo di Fuoco Oscuro: se fallite, i non morti lo colpiranno alle spalle e niente fermerà le forze del terrore.": "With the Spirit Blade you return to Barak Tor to defeat the Witch Lord. The King has left to face the orcs at Black Fire Pass: if you fail, the undead will strike him from behind and nothing will stop the forces of Chaos.",
+   "La tomba del Signore dei Negromanti è vuota.": "The Witch Lord's tomb is empty.",
+   "Il Signore dei Negromanti! Solo la Lama dello Spirito può ferirlo. Conosce: evoca non morti, paura (due volte), palla di fuoco, comando e tempesta.": "The Witch Lord! Only the Spirit Blade can harm him. He knows: Summon Undead, Fear (twice), Ball of Flame, Command and Tempest.",
+   "Svanisce in una nube di fumo nero; a terra tintinna l'Anello degli Incantesimi (vedi la carta artefatto). Gli eroi sopravvissuti sono proclamati Campioni dal Re!": "He vanishes in a cloud of black smoke; the Spell Ring clinks to the floor (see the artifact card). The surviving heroes are named Champions by the King!",
+   "Signore dei Negromanti": "Witch Lord"
+  }
+ }
+}

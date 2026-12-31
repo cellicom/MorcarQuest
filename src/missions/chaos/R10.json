@@ -1,0 +1,269 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "10. La Montagna Nera",
+ "description": "La mappa segna cinque luoghi. Il primo è la Montagna Nera, casa di Borough, il mago che ha resuscitato Grimdead.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "3-22",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "15-2",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "goblin",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "rock",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "mummy",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "goblin",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "rock",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "throne",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chaoswarrior",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "11-21",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "fimir",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "19-26",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "borough",
+   "at": "10-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "11-16",
+   "b": "11-17"
+  },
+  {
+   "a": "13-17",
+   "b": "13-18"
+  },
+  {
+   "a": "17-25",
+   "b": "17-26"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "secret": true,
+   "a": "14-20",
+   "b": "15-20"
+  }
+ ],
+ "searches": [
+  "11-21",
+  "15-2"
+ ],
+ "events": {
+  "find@11-21": [
+   {
+    "type": "message",
+    "text": "Lo scrigno si apre da solo con un sinistro scricchiolio: un'aura magica vi fa recuperare tutti i Punti Corpo."
+   }
+  ],
+  "find@15-2": [
+   {
+    "type": "message",
+    "text": "Sullo scaffale c'è una Pozione di Guarigione."
+   }
+  ],
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Borough resta davanti al trono. Borough lancia Palla di Fuoco e Tempesta di Fuoco, uno per turno, quante volte vuole. È immune agli incantesimi del fuoco e all'Ascia di Fuoco."
+   }
+  ],
+  "defeated@10-13": [
+   {
+    "type": "message",
+    "text": "Borough batte un pugno a terra, recita un incantesimo e svanisce. Il pavimento crolla: le scale vanno ora sulle quattro caselle X (righe 8-9, colonne 11-12). La missione finisce quando tutti le hanno prese; la prossima segue subito, senza riposo né acquisti."
+   }
+  ],
+  "end@15-22": [
+   {
+    "type": "message",
+    "text": "Scendete nelle profondità della Montagna Nera."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "borough": {
+   "kind": "monster",
+   "name": "Borough",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 4,
+   "hp": 4,
+   "mp": 6
+  }
+ },
+ "translations": {
+  "en": {
+   "10. La Montagna Nera": "10. The Black Mountain",
+   "La mappa segna cinque luoghi. Il primo è la Montagna Nera, casa di Borough, il mago che ha resuscitato Grimdead.": "The map marks five places. The first is the Black Mountain, home of Borough, the sorcerer who raised Grimdead.",
+   "Lo scrigno si apre da solo con un sinistro scricchiolio: un'aura magica vi fa recuperare tutti i Punti Corpo.": "The casket opens by itself with a sinister creak: a magic aura restores all your Body Points.",
+   "Sullo scaffale c'è una Pozione di Guarigione.": "On the shelf there is a Potion of Healing.",
+   "Borough resta davanti al trono. Borough lancia Palla di Fuoco e Tempesta di Fuoco, uno per turno, quante volte vuole. È immune agli incantesimi del fuoco e all'Ascia di Fuoco.": "Borough stays in front of the throne. Borough casts Ball of Flame and Fire of Wrath, one per turn, as often as wished, and is immune to fire spells and to the Axe of Fire.",
+   "Borough batte un pugno a terra, recita un incantesimo e svanisce. Il pavimento crolla: le scale vanno ora sulle quattro caselle X (righe 8-9, colonne 11-12). La missione finisce quando tutti le hanno prese; la prossima segue subito, senza riposo né acquisti.": "Borough strikes the ground with one fist, recites a spell and vanishes. The floor collapses: the stairway now goes on the four squares marked X (rows 8-9, columns 11-12). The quest ends when everyone has taken it; the next follows at once, with no rest and no purchases.",
+   "Scendete nelle profondità della Montagna Nera.": "Go down into the depths of the Black Mountain.",
+   "Borough": "Borough"
+  }
+ }
+}

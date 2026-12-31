@@ -1,0 +1,616 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. Le Sale delle Carogne",
+ "description": "Prima di arrivare al vostro obiettivo dovete attraversare le sale da pranzo degli Ogre, dove si dedicano al loro passatempo preferito.",
+ "wandering": "fimir",
+ "start": "17-26",
+ "exit": "18-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "torturetable",
+   "at": "6-3",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "15-5",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "sorcererstable",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fireplace",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "swingingblade",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "swingingblade",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "1-16",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "swingingblade",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "swingingblade",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "swingingblade",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "zombie",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "2-17",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "zombie",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "4-17",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "6-5",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "6-17",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "swingingaxe",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "9-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "ogrewarrior",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "ogrewarrior",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "ogrechampion",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "orc",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "rock",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orc",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "gargoyle",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "spear",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "chaoswarrior",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "mummy",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "skeleton",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "pit",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "chaoswarrior",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "chaoswarrior",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "skeleton",
+   "at": "13-18",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "skeleton",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "spear",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "skeleton",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "mummy",
+   "at": "14-21",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "chaoswarrior",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "fimir",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "fimir",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "chaoswarrior",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "chaoswarrior",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "chaoswarrior",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "fimir",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "chest",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "ogrewarrior",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "ogrewarrior",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "swingingaxe",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "chaoswarrior",
+   "at": "18-2",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "chaoswarrior",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "deeppit",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "rock",
+   "at": "18-25",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "9-5",
+   "b": "10-5"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "9-16",
+   "b": "9-17"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-21",
+   "b": "18-22"
+  },
+  {
+   "secret": true,
+   "a": "6-1",
+   "b": "6-2"
+  },
+  {
+   "secret": true,
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "secret": true,
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "secret": true,
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "secret": true,
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "secret": true,
+   "a": "18-25",
+   "b": "18-26"
+  },
+  {
+   "secret": true,
+   "a": "18-19",
+   "b": "19-19"
+  },
+  {
+   "stone": true,
+   "a": "1-13",
+   "b": "2-13"
+  },
+  {
+   "stone": true,
+   "a": "1-14",
+   "b": "2-14"
+  }
+ ],
+ "searches": [
+  "16-19",
+  "17-11"
+ ],
+ "events": {
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@9-15": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@17-4": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@17-7": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@10-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@1-14": [
+   {
+    "type": "message",
+    "text": "La Lama Oscillante qui scatta solo se un Eroe apre la porta a destra, e in nessun altro modo."
+   }
+  ],
+  "reveal@5-6": [
+   {
+    "type": "message",
+    "text": "I due Goblin hanno archi corti: attaccano a distanza con 2 dadi."
+   }
+  ],
+  "find@16-19": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 200 monete d'oro e alcune vecchie ossa."
+   }
+  ],
+  "find@17-11": [
+   {
+    "type": "message",
+    "text": "In un nascondiglio dietro il camino ci sono 5 diamanti da 100 monete d'oro ciascuno."
+   }
+  ],
+  "end@18-1": [
+   {
+    "type": "message",
+    "text": "Vi lasciate alle spalle le Sale delle Carogne."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "4. Le Sale delle Carogne": "4. The Halls of Carrion",
+   "Prima di arrivare al vostro obiettivo dovete attraversare le sale da pranzo degli Ogre, dove si dedicano al loro passatempo preferito.": "Before reaching your goal you must cross the Ogres' dining halls, where they enjoy their favourite pastime.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠ ▢▢▢☠ ▢☠ ☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "La Lama Oscillante qui scatta solo se un Eroe apre la porta a destra, e in nessun altro modo.": "The Swinging Blade here goes off only if a Hero opens the door on the right, and in no other way.",
+   "I due Goblin hanno archi corti: attaccano a distanza con 2 dadi.": "The two Goblins have short bows: they attack from a distance with 2 dice.",
+   "Il forziere contiene 200 monete d'oro e alcune vecchie ossa.": "The chest holds 200 gold coins and some old bones.",
+   "In un nascondiglio dietro il camino ci sono 5 diamanti da 100 monete d'oro ciascuno.": "In a hiding place behind the fireplace there are 5 diamonds worth 100 gold coins each.",
+   "Vi lasciate alle spalle le Sale delle Carogne.": "You leave the Halls of Carrion behind."
+  }
+ }
+}

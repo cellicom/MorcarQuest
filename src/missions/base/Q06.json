@@ -1,0 +1,352 @@
+{
+ "version": 2,
+ "name": "6. L'Eredità del Signore degli Orchi",
+ "description": "Grak, figlio di Ulag, ha giurato vendetta e vi ha catturati in un'imboscata. Mentre la guardia dorme forzate la serratura della cella con un osso di ratto. Vi hanno tolto tutto: finché non ritrovate l'equipaggiamento non potete usarlo né lanciare incantesimi, attaccate con 1 dado e difendete con 2. Nella cella non si cercano tesori. Recuperate le vostre cose e fuggite dalle scale.",
+ "wandering": "fimir",
+ "start": "11-6",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "14-6",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "2-5",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "torturetable",
+   "at": "6-20",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "fireplace",
+   "at": "16-5",
+   "rot": 90
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "pit",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "pit",
+   "at": "19-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "fimir",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "grak",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "18-8",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "18-10",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "19-6",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "19-20",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "9-10",
+   "b": "9-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "9-19",
+   "b": "10-19"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  }
+ ],
+ "searches": [
+  "4-2"
+ ],
+ "events": {
+  "find@4-2": [
+   {
+    "type": "message",
+    "text": "Nell'armadio c'è il vostro equipaggiamento! Ogni eroe deve entrare in questa stanza per riprenderselo; entrando torna a lanciare incantesimi."
+   }
+  ],
+  "reveal@14-8": [
+   {
+    "type": "message",
+    "text": "Queste scale portano alla libertà: l'eroe che ci arriva è fuggito."
+   }
+  ],
+  "reveal@16-7": [
+   {
+    "type": "message",
+    "text": "Grak impugna un bastone e indossa il Mantello del Mago. Può lanciare un incantesimo del terrore per turno invece di attaccare: paura, sonno e tempesta."
+   }
+  ],
+  "defeated@16-7": [
+   {
+    "type": "message",
+    "text": "Grak è morto. Il Mantello del Mago spetta allo stregone: prendete la carta artefatto."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "grak": {
+   "kind": "monster",
+   "name": "Grak",
+   "img": "Orc.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "hp": 3,
+   "mp": 3,
+   "def": 4
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "6. L'Eredità del Signore degli Orchi": "6. Legacy of the Orc Warlord",
+   "Grak, figlio di Ulag, ha giurato vendetta e vi ha catturati in un'imboscata. Mentre la guardia dorme forzate la serratura della cella con un osso di ratto. Vi hanno tolto tutto: finché non ritrovate l'equipaggiamento non potete usarlo né lanciare incantesimi, attaccate con 1 dado e difendete con 2. Nella cella non si cercano tesori. Recuperate le vostre cose e fuggite dalle scale.": "Grak, son of Ulag, has sworn revenge and has captured you in an ambush. While the guard sleeps you pick the lock of your cell with a rat bone. Everything has been taken from you: until you find your equipment you cannot use it or cast spells, you attack with 1 die and defend with 2. No treasure searches in the cell. Recover your belongings and escape by the stairway.",
+   "Nell'armadio c'è il vostro equipaggiamento! Ogni eroe deve entrare in questa stanza per riprenderselo; entrando torna a lanciare incantesimi.": "Your equipment is in the cupboard! Each hero must enter this room to take it back; on entering they can cast spells again.",
+   "Queste scale portano alla libertà: l'eroe che ci arriva è fuggito.": "This stairway leads to freedom: a hero who reaches it has escaped.",
+   "Grak impugna un bastone e indossa il Mantello del Mago. Può lanciare un incantesimo del terrore per turno invece di attaccare: paura, sonno e tempesta.": "Grak wields a staff and wears the Wizard's Cloak. Instead of attacking he can cast one Chaos spell per turn: Fear, Sleep and Tempest.",
+   "Grak è morto. Il Mantello del Mago spetta allo stregone: prendete la carta artefatto.": "Grak is dead. The Wizard's Cloak goes to the wizard: take the artifact card.",
+   "Grak": "Grak"
+  }
+ }
+}

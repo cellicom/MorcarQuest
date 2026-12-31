@@ -1,0 +1,406 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Mago del Sonno 3: Il Corno Magico",
+ "description": "Trovate il Corno Magico che risveglierà l'Impero e tornate alle scale.",
+ "wandering": "gargoyle",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "sorcererstable",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "cupboard",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "alchemistsbench",
+   "at": "8-11",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "fireplace",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "table",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chaoswarrior",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "rock",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "3-14",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "zombie",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "gargoyle",
+   "at": "11-18",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "rock",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "throne",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "pit",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chest",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "chaoswarrior",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chest",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chest",
+   "at": "17-25",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "gargoyle",
+   "at": "18-19",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-9",
+   "b": "18-10"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "secret": true,
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "secret": true,
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "secret": true,
+   "a": "10-19",
+   "b": "11-19"
+  }
+ ],
+ "searches": [
+  "8-11",
+  "14-2",
+  "6-15",
+  "6-10",
+  "17-23",
+  "5-2"
+ ],
+ "events": {
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Sul banco dell'alchimista giace il Corno Magico."
+   }
+  ],
+  "find@14-2": [
+   {
+    "type": "message",
+    "text": "Armi arrugginite e inutili."
+   }
+  ],
+  "find@6-15": [
+   {
+    "type": "message",
+    "text": "Tra le vecchie pergamene della libreria ce n'è una arrotolata con dentro una gemma da 60 monete d'oro."
+   }
+  ],
+  "find@6-10": [
+   {
+    "type": "message",
+    "text": "Trappola: un'esplosione magica toglie 2 Punti Corpo a tutti gli Eroi nella stanza."
+   }
+  ],
+  "find@17-23": [
+   {
+    "type": "message",
+    "text": "Ogni cassa di questa stanza contiene 50 monete d'oro."
+   }
+  ],
+  "find@5-2": [
+   {
+    "type": "message",
+    "text": "Sul tavolo del mago c'è una pozione curativa."
+   }
+  ],
+  "end@14-10": [
+   {
+    "type": "message",
+    "text": "Suonate il Corno: l'Impero si sveglia. 200 monete a testa per lo Stregone e 200 per la Corona."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "Il Mago del Sonno 3: Il Corno Magico": "The Sleep Wizard 3: The Magic Horn",
+   "Trovate il Corno Magico che risveglierà l'Impero e tornate alle scale.": "Find the Magic Horn that will wake the Empire and return to the stairway.",
+   "Sul banco dell'alchimista giace il Corno Magico.": "The Magic Horn lies on the alchemist's bench.",
+   "Armi arrugginite e inutili.": "Rusty and useless weapons.",
+   "Tra le vecchie pergamene della libreria ce n'è una arrotolata con dentro una gemma da 60 monete d'oro.": "Among the old scrolls in the bookcase one is rolled up with a gem worth 60 gold coins inside.",
+   "Trappola: un'esplosione magica toglie 2 Punti Corpo a tutti gli Eroi nella stanza.": "Trap: a magic explosion takes 2 Body Points from all the Heroes in the room.",
+   "Ogni cassa di questa stanza contiene 50 monete d'oro.": "Each chest in this room holds 50 gold coins.",
+   "Sul tavolo del mago c'è una pozione curativa.": "There is a healing potion on the wizard's table.",
+   "Suonate il Corno: l'Impero si sveglia. 200 monete a testa per lo Stregone e 200 per la Corona.": "Sound the Horn: the Empire wakes. 200 coins each for the Sorcerer and 200 for the Crown."
+  }
+ }
+}

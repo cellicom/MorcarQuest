@@ -1,0 +1,476 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. Il Salvataggio (solo Barbaro)",
+ "description": "I servitori dell'Orrore Ghiacciato hanno portato Gothar, il Grande Saggio dei Barbari, in una fortezza del Caos. Trovatelo e riportatelo sano e salvo alla scala a chiocciola. I mostri attaccano solo il Barbaro: Gothar va preso vivo. Se il Barbaro muore, Gothar è catturato.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-2",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "4-12",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "tomb",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "torturetable",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "sorcererstable",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "2-8",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "yeti",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "mummy",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fimir",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "6-17",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "wmtrap",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "pit",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "pit",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "pit",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chest",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "wmtrap",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "fimir",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "chaoswarrior",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "pit",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "icegremlin",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "icegremlin",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "zombie",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "chest",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "gothar",
+   "at": "9-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "2-5",
+   "b": "2-6"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "a": "18-9",
+   "b": "18-10"
+  },
+  {
+   "secret": true,
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "secret": true,
+   "a": "11-7",
+   "b": "11-8"
+  }
+ ],
+ "searches": [
+  "9-7",
+  "2-8",
+  "18-12",
+  "12-2"
+ ],
+ "events": {
+  "reveal@3-4": [
+   {
+    "type": "message",
+    "text": "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti."
+   }
+  ],
+  "reveal@16-4": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@17-3": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@7-15": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@13-1": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@9-13": [
+   {
+    "type": "message",
+    "text": "I due Guerrieri del Caos hanno appena legato Gothar al tavolo di tortura. Uccisi entrambi, Gothar è libero: lo controlla il Barbaro e si muove dopo di lui."
+   }
+  ],
+  "find@9-7": [
+   {
+    "type": "message",
+    "text": "Nella rastrelliera c'è un'ascia da battaglia."
+   }
+  ],
+  "find@2-8": [
+   {
+    "type": "message",
+    "text": "Nella cassa ci sono 70 monete d'oro."
+   }
+  ],
+  "find@18-12": [
+   {
+    "type": "message",
+    "text": "Nella cassa c'è un elmo."
+   }
+  ],
+  "find@12-2": [
+   {
+    "type": "message",
+    "text": "Nella cassa ci sono 150 monete d'oro. Se la trappola velenosa non è stata disinnescata, il Barbaro perde 1 Punto Corpo."
+   }
+  ],
+  "traps@12-2": [
+   {
+    "type": "message",
+    "text": "La cassa nasconde una trappola velenosa."
+   }
+  ],
+  "end@8-2": [
+   {
+    "type": "message",
+    "text": "Gothar è salvo: le prove in solitaria sono superate."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "gothar": {
+   "kind": "npc",
+   "name": "Gothar",
+   "img": "NpcMage.png",
+   "boss": false,
+   "move": 6,
+   "atk": 1,
+   "def": 2,
+   "hp": 2,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "3. Il Salvataggio (solo Barbaro)": "3. The Rescue (Barbarian only)",
+   "I servitori dell'Orrore Ghiacciato hanno portato Gothar, il Grande Saggio dei Barbari, in una fortezza del Caos. Trovatelo e riportatelo sano e salvo alla scala a chiocciola. I mostri attaccano solo il Barbaro: Gothar va preso vivo. Se il Barbaro muore, Gothar è catturato.": "The servants of the Frozen Horror have taken Gothar, the High Mage of the Barbarians, to a Chaos fortress. Find him and bring him safe and sound to the spiral stairway. The monsters attack only the Barbarian: Gothar is to be taken alive. If the Barbarian dies, Gothar is captured.",
+   "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti.": "Yeti: if its attack takes at least 1 Body Point, it seizes the Hero in a bear hug. On each of Morcar's turns the Hero loses 1 Body Point unless they roll a white shield. Neither of them moves or attacks anything else until the Hero dies or their companions kill the Yeti.",
+   "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano.": "Ice Gremlin: on Morcar's turn it either attacks or steals an item from a Hero (not the armour, shield or weapon in use) and runs off. If at the start of Morcar's next turn no Hero can see it, it has escaped: cross off the item. If they kill it first, they get it back.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "I due Guerrieri del Caos hanno appena legato Gothar al tavolo di tortura. Uccisi entrambi, Gothar è libero: lo controlla il Barbaro e si muove dopo di lui.": "The two Chaos Warriors have just tied Gothar to the torture table. Once both are killed, Gothar is free: the Barbarian controls him and he moves after the Barbarian.",
+   "Nella rastrelliera c'è un'ascia da battaglia.": "There is a battle axe on the rack.",
+   "Nella cassa ci sono 70 monete d'oro.": "The chest holds 70 gold coins.",
+   "Nella cassa c'è un elmo.": "There is a helmet in the chest.",
+   "Nella cassa ci sono 150 monete d'oro. Se la trappola velenosa non è stata disinnescata, il Barbaro perde 1 Punto Corpo.": "The chest holds 150 gold coins. If the poison trap was not disarmed, the Barbarian loses 1 Body Point.",
+   "La cassa nasconde una trappola velenosa.": "The chest hides a poison trap.",
+   "Gothar è salvo: le prove in solitaria sono superate.": "Gothar is safe: the solo trials are passed.",
+   "Gothar": "Gothar"
+  }
+ }
+}

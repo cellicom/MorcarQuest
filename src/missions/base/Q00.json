@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "0. Il labirinto",
+ "description": "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da uno dei quattro angoli della plancia: spostateli lì prima di cominciare. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.",
+ "wandering": "orc",
+ "start": "19-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "orc",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "orc",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "19-11",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "6-21",
+   "b": "6-22"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-21",
+   "b": "11-21"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "a": "13-18",
+   "b": "14-18"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "secret": true,
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "secret": true,
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "secret": true,
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "secret": true,
+   "a": "12-17",
+   "b": "12-18"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "reveal@19-1": [
+   {
+    "type": "revealAll"
+   }
+  ],
+  "end@9-13": [
+   {
+    "type": "message",
+    "text": "Siete usciti dal labirinto! Il primo Eroe arrivato alla scala riceve 100 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "0. Il labirinto": "0. The Maze",
+   "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da uno dei quattro angoli della plancia: spostateli lì prima di cominciare. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.": "Your last test before setting out: use everything you have been taught and find the way out. The whole map is visible from the start. Each Hero begins in one of the four corners of the board: move them there before you begin. The quest ends when all the Heroes have reached the spiral stairway in the centre; the first to get there wins 100 gold coins.",
+   "Siete usciti dal labirinto! Il primo Eroe arrivato alla scala riceve 100 monete d'oro.": "You are out of the maze! The first Hero to reach the stairway receives 100 gold coins."
+  }
+ }
+}

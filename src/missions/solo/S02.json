@@ -1,0 +1,466 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Le Sale di Durrag-Dol",
+ "description": "Durrag-Dol, sala del Clan Durrag, è infestata dagli Skaven. Recuperate Sognirstane, il martello di Dimrond, e i tesori del clan, e dedicateli sull'Altare dell'Antenato Vivente: chi porta via un tesoro non dedicato è maledetto (si difende con un dado in meno).",
+ "wandering": "skaven",
+ "start": "1-16",
+ "exit": "1-16",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "greatpit",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "2-2",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "sorcererstable",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "7-9",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "cupboard",
+   "at": "2-19",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "tomb",
+   "at": "7-22",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "8-18",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "pit",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "whiteseer",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skaven",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skaven",
+   "at": "4-5",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skaven",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skaven",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skaven",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skaven",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "pit",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "rock",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "ratogre",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "throne",
+   "at": "9-3",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chest",
+   "at": "9-4",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skaven",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skaven",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "ratogre",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "rock",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "skaven",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "pit",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skaven",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skaven",
+   "at": "19-14",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "2-21",
+   "b": "2-22"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "7-11",
+   "b": "8-11"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "12-12",
+   "b": "13-12"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "fake": true,
+   "a": "13-10",
+   "b": "14-10"
+  },
+  {
+   "secret": true,
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "secret": true,
+   "a": "6-21",
+   "b": "6-22"
+  },
+  {
+   "secret": true,
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "secret": true,
+   "a": "18-1",
+   "b": "18-2"
+  }
+ ],
+ "searches": [
+  "9-25",
+  "8-18",
+  "2-19",
+  "9-6",
+  "3-7",
+  "9-4"
+ ],
+ "events": {
+  "find@9-25": [
+   {
+    "type": "message",
+    "text": "Tomba di Dimrond-a-Durrag, col suo viso scolpito. Chi la apre in cerca di tesori fa apparire uno Scheletro in una casella vuota adiacente."
+   }
+  ],
+  "find@8-18": [
+   {
+    "type": "message",
+    "text": "Il forziere ha una trappola: se non disinnescata, 1 Punto Corpo. Contiene 100 monete d'oro e Sognirstane: attacco con 2 dadi, si può lanciare (se il mostro muore il martello resta nella sua casella, e va raccolto con un'azione di attacco; altrimenti torna in mano). Chi lo possiede è immune alla magia elementale."
+   }
+  ],
+  "find@2-19": [
+   {
+    "type": "message",
+    "text": "Allevamento di topi: chi termina il movimento accanto all'armadio è attaccato con 1 dado. I topi ignorano ogni attacco."
+   }
+  ],
+  "reveal@7-13": [
+   {
+    "type": "message",
+    "text": "Il grande pozzo è il condotto verso le miniere: non ci sono muri intorno alla sala centrale, solo il baratro. Gli Skaven tirano pietre con la fionda (1 dado, a distanza) appena vi vedono."
+   }
+  ],
+  "reveal@13-10": [
+   {
+    "type": "message",
+    "text": "Questa porta è falsa: non si apre."
+   }
+  ],
+  "reveal@14-9": [
+   {
+    "type": "message",
+    "text": "Il Ratto Orco e gli Skaven conoscono la trappola del blocco che cade e non entrano in quella casella."
+   }
+  ],
+  "find@9-6": [
+   {
+    "type": "message",
+    "text": "Il camino è scolpito con le gesta del Clan Durrag nella prima guerra contro Morcar."
+   }
+  ],
+  "find@3-7": [
+   {
+    "type": "message",
+    "text": "Nella libreria ci sono cronache e registri del Clan Durrag: alla Lega dei Nani valgono 50 monete d'oro."
+   }
+  ],
+  "reveal@3-11": [
+   {
+    "type": "message",
+    "text": "Un coro di voci rauche sussurra: «Dedica il tuo tesoro su questo altare e ricevi la nostra benedizione»."
+   }
+  ],
+  "reveal@2-5": [
+   {
+    "type": "message",
+    "text": "Un globo di gas velenoso si schianta a terra: per 3 turni ogni creatura nella stanza, tranne il Veggente Bianco, subisce 1 dado di veleno (un teschio = 1 Punto Corpo, senza difesa). Il Veggente lancia Paura, Tempesta e Tempesta di Fuoco, e una volta per turno può rubare un incantesimo all'Elfo o al Mago."
+   }
+  ],
+  "find@9-4": [
+   {
+    "type": "message",
+    "text": "Sala del Conte-Re: il forziere è bloccato e stregato. Chi lo tocca subisce 3 dadi contro i Punti Mente, senza difesa. Si apre con il Nano (serratura o trappola) o sedendo sul trono con Sognirstane. Contiene 100 monete d'oro."
+   }
+  ],
+  "end@1-16": [
+   {
+    "type": "message",
+    "text": "Lasciate Durrag-Dol."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "Le Sale di Durrag-Dol": "The Halls of Durrag-Dol",
+   "Durrag-Dol, sala del Clan Durrag, è infestata dagli Skaven. Recuperate Sognirstane, il martello di Dimrond, e i tesori del clan, e dedicateli sull'Altare dell'Antenato Vivente: chi porta via un tesoro non dedicato è maledetto (si difende con un dado in meno).": "Durrag-Dol, hall of Clan Durrag, is infested with Skaven. Recover Sognirstane, the hammer of Dimrond, and the clan's treasures, and dedicate them on the Altar of the Living Ancestor: whoever carries off an undedicated treasure is cursed (defends with one die fewer).",
+   "Tomba di Dimrond-a-Durrag, col suo viso scolpito. Chi la apre in cerca di tesori fa apparire uno Scheletro in una casella vuota adiacente.": "Tomb of Dimrond-a-Durrag, with his carved face. Whoever opens it in search of treasure makes a Skeleton appear on an empty adjacent square.",
+   "Il forziere ha una trappola: se non disinnescata, 1 Punto Corpo. Contiene 100 monete d'oro e Sognirstane: attacco con 2 dadi, si può lanciare (se il mostro muore il martello resta nella sua casella, e va raccolto con un'azione di attacco; altrimenti torna in mano). Chi lo possiede è immune alla magia elementale.": "The chest has a trap: if not disarmed, 1 Body Point. It holds 100 gold coins and Sognirstane: attacks with 2 dice and can be thrown (if the monster dies the hammer stays on its square and must be picked up with an attack action; otherwise it returns to the hand). Its owner is immune to elemental magic.",
+   "Allevamento di topi: chi termina il movimento accanto all'armadio è attaccato con 1 dado. I topi ignorano ogni attacco.": "Rat breeding pen: whoever ends a move next to the cupboard is attacked with 1 die. The rats ignore all attacks.",
+   "Il grande pozzo è il condotto verso le miniere: non ci sono muri intorno alla sala centrale, solo il baratro. Gli Skaven tirano pietre con la fionda (1 dado, a distanza) appena vi vedono.": "The great shaft is the duct to the mines: there are no walls around the central room, only the chasm. The Skaven sling stones (1 die, ranged) as soon as they see you.",
+   "Questa porta è falsa: non si apre.": "This door is false: it does not open.",
+   "Il Ratto Orco e gli Skaven conoscono la trappola del blocco che cade e non entrano in quella casella.": "The Rat Ogre and the Skaven know about the falling block trap and do not step onto that square.",
+   "Il camino è scolpito con le gesta del Clan Durrag nella prima guerra contro Morcar.": "The fireplace is carved with the deeds of Clan Durrag in the first war against Morcar.",
+   "Nella libreria ci sono cronache e registri del Clan Durrag: alla Lega dei Nani valgono 50 monete d'oro.": "In the bookcase are chronicles and ledgers of Clan Durrag: to the Dwarf League they are worth 50 gold coins.",
+   "Un coro di voci rauche sussurra: «Dedica il tuo tesoro su questo altare e ricevi la nostra benedizione».": "A chorus of hoarse voices whispers: “Dedicate your treasure on this altar and receive our blessing”.",
+   "Un globo di gas velenoso si schianta a terra: per 3 turni ogni creatura nella stanza, tranne il Veggente Bianco, subisce 1 dado di veleno (un teschio = 1 Punto Corpo, senza difesa). Il Veggente lancia Paura, Tempesta e Tempesta di Fuoco, e una volta per turno può rubare un incantesimo all'Elfo o al Mago.": "A globe of poison gas crashes to the ground: for 3 turns every creature in the room, except the White Seer, suffers 1 die of poison (one skull = 1 Body Point, no defence). The Seer casts Fear, Tempest and Fire of Wrath, and once per turn may steal a spell from the Elf or the Wizard.",
+   "Sala del Conte-Re: il forziere è bloccato e stregato. Chi lo tocca subisce 3 dadi contro i Punti Mente, senza difesa. Si apre con il Nano (serratura o trappola) o sedendo sul trono con Sognirstane. Contiene 100 monete d'oro.": "Hall of the Count-King: the chest is locked and bewitched. Whoever touches it suffers 3 dice against Mind Points, with no defence. It opens with the Dwarf (lock or trap) or by sitting on the throne with Sognirstane. It holds 100 gold coins.",
+   "Lasciate Durrag-Dol.": "You leave Durrag-Dol."
+  }
+ }
+}

@@ -1,0 +1,613 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "7. Corsa verso la Superficie",
+ "description": "L'allarme è suonato. Fuggite dalle profondità della Fortezza e raggiungete la superficie, dove nessun mostro può seguirvi. A ogni turno Morcar può attivare una stanza anche chiusa (due con un 6): posatene il contenuto, aprite la porta e i mostri muovono subito.",
+ "wandering": "orc",
+ "exit": "15-21",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "surface",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "stairs",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "6-6",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "3-21",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "torturetable",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "rock",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "swingingblade",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "swingingblade",
+   "at": "9-8",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-3",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "deeppit",
+   "at": "1-9",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "deeppit",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chaoswarrior",
+   "at": "2-8",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "ogrewarrior",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "ogrewarrior",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "4-17",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "deeppit",
+   "at": "4-26",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "5-18",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "swingingaxe",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "fimir",
+   "at": "7-18",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "7-25",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "chaoswarrior",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "spear",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "ogrechampion",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "9-22",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "deeppit",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "pit",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block2",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "ogrewarrior",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "mummy",
+   "at": "11-21",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "zombie",
+   "at": "11-22",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "skeleton",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "skeleton",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "ogrethrone",
+   "at": "12-25",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "mummy",
+   "at": "13-21",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "skeleton",
+   "at": "13-22",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "fimir",
+   "at": "14-12",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "zombie",
+   "at": "14-22",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "skeleton",
+   "at": "14-24",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "block",
+   "at": "14-26",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "zombie",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "chest",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "fimir",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "swingingaxe",
+   "at": "16-1",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "ogrewarrior",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "block",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "pit",
+   "at": "18-14",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "gargoyle",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "deeppit",
+   "at": "19-5",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "goblin",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "block",
+   "at": "19-18",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-9",
+   "b": "11-9"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "17-14",
+   "b": "17-15"
+  },
+  {
+   "a": "18-2",
+   "b": "19-2"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "14-21",
+   "b": "15-21",
+   "stone": true
+  },
+  {
+   "secret": true,
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "secret": true,
+   "a": "2-17",
+   "b": "2-18"
+  },
+  {
+   "secret": true,
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "secret": true,
+   "a": "10-24",
+   "b": "11-24"
+  },
+  {
+   "secret": true,
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "secret": true,
+   "a": "15-1",
+   "b": "15-2"
+  },
+  {
+   "secret": true,
+   "a": "16-9",
+   "b": "16-10"
+  }
+ ],
+ "searches": [
+  "15-4"
+ ],
+ "events": {
+  "reveal@2-20": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@3-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@11-14": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@17-11": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@17-6": [
+   {
+    "type": "message",
+    "text": "A ogni turno Morcar può attivare una stanza anche chiusa (due con un 6): posatene il contenuto, aprite la porta e i mostri muovono subito."
+   },
+   {
+    "type": "message",
+    "text": "Da quando gli Eroi lasciano questa stanza, a ogni turno Morcar può mettere fino a 3 Orchi sulla scala: muovono subito."
+   }
+  ],
+  "reveal@18-2": [
+   {
+    "type": "message",
+    "text": "Il primo Eroe che apre questa porta fa cadere un Masso sulla casella segnata: il corridoio resta bloccato."
+   }
+  ],
+  "find@15-4": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto."
+   }
+  ],
+  "end@15-21": [
+   {
+    "type": "message",
+    "text": "Siete in superficie! Unitevi alle forze dell'Imperatore per spazzare via ciò che resta dell'Orda."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "7. Corsa verso la Superficie": "7. Race to the Surface",
+   "L'allarme è suonato. Fuggite dalle profondità della Fortezza e raggiungete la superficie, dove nessun mostro può seguirvi. A ogni turno Morcar può attivare una stanza anche chiusa (due con un 6): posatene il contenuto, aprite la porta e i mostri muovono subito.": "The alarm has sounded. Flee the depths of the Fortress and reach the surface, where no monster can follow you. Each turn Morcar may activate a room even if closed (two on a 6): place its contents, open the door and the monsters move at once.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢▢☠ ▢☠ ▢▢▢☠ ▢▢☠ ▢▢☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "A ogni turno Morcar può attivare una stanza anche chiusa (due con un 6): posatene il contenuto, aprite la porta e i mostri muovono subito.": "Each turn Morcar may activate a room even if closed (two on a 6): place its contents, open the door and the monsters move at once.",
+   "Da quando gli Eroi lasciano questa stanza, a ogni turno Morcar può mettere fino a 3 Orchi sulla scala: muovono subito.": "Once the Heroes have left this room, each turn Morcar may put up to 3 Orcs on the stairway: they move at once.",
+   "Il primo Eroe che apre questa porta fa cadere un Masso sulla casella segnata: il corridoio resta bloccato.": "The first Hero to open this door makes a Boulder fall on the marked square: the corridor stays blocked.",
+   "Il forziere è vuoto.": "The chest is empty.",
+   "Siete in superficie! Unitevi alle forze dell'Imperatore per spazzare via ciò che resta dell'Orda.": "You are on the surface! Join the Emperor's forces to sweep away what remains of the Horde."
+  }
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Lanciare il Guanto di Sfida (solo Mago)",
+ "description": "Naufrago e prigioniero dei Cabiri, il Mago deve scendere nel labirinto sotto la città, trovare la Bacchetta di Galimnatias e tornare alle scale.",
+ "wandering": "skeleton",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-19",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "torturetable",
+   "at": "12-4",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "alchemistsbench",
+   "at": "15-23",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "fimir",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fimir",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "5-9",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "mummy",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "spear",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "rock",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "gargoyle",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "pit",
+   "at": "19-10",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "munzuk",
+   "at": "12-3",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-12",
+   "b": "5-13"
+  },
+  {
+   "a": "9-9",
+   "b": "10-9"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "9-25",
+   "b": "10-25"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "11-1",
+   "b": "11-2"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "17-1",
+   "b": "17-2"
+  },
+  {
+   "a": "17-14",
+   "b": "17-15"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  },
+  {
+   "secret": true,
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "secret": true,
+   "a": "18-21",
+   "b": "18-22"
+  }
+ ],
+ "searches": [
+  "5-9",
+  "17-23"
+ ],
+ "events": {
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Tre porte con iscrizioni. Ovest: «VXU». Sud: «VJSII». Est: «UPI»."
+   }
+  ],
+  "reveal@9-18": [
+   {
+    "type": "message",
+    "text": "Due Goblin cucinano cuori umani mescolando con un manufatto coperto di rune: è una Bacchetta del Richiamo."
+   }
+  ],
+  "find@5-9": [
+   {
+    "type": "message",
+    "text": "Sconfitto il guerriero, nello scrigno ci sono 100 monete d'oro."
+   }
+  ],
+  "reveal@4-11": [
+   {
+    "type": "message",
+    "text": "I due Fimir giocano: perdono un turno prima di reagire. Sconfitti, lasciano 25 monete d'oro."
+   }
+  ],
+  "reveal@16-14": [
+   {
+    "type": "message",
+    "text": "Inciso sul pavimento: «PORTA PUX DRITTA MEVIS»."
+   }
+  ],
+  "reveal@14-6": [
+   {
+    "type": "message",
+    "text": "Uno stretto ponte su un pozzo senza fondo. Il Gargoyle non si muove né attacca finché non gli lanciate incantesimi o mettete piede sul ponte."
+   }
+  ],
+  "reveal@11-1": [
+   {
+    "type": "message",
+    "text": "La porta è bassa e stretta: Gargoyle e Guerrieri del Caos non passano."
+   }
+  ],
+  "reveal@12-3": [
+   {
+    "type": "message",
+    "text": "Un Orco tortura un Barbaro. Ucciso l'Orco potete liberarlo: è Munzuk, vi segue e combatte; dopo ogni scontro in cui perde Punti Corpo vuole 50 monete d'oro o se ne va."
+   }
+  ],
+  "find@17-23": [
+   {
+    "type": "message",
+    "text": "La Bacchetta di Galimnatias: recuperate tutti gli incantesimi usati e avete 2 Punti Mente in più."
+   }
+  ],
+  "end@8-15": [
+   {
+    "type": "message",
+    "text": "Consegnate la Bacchetta ai Cabiri. Se volete tenerla, dovrete combattere i quattro signori (M6 A1 D2 C4 M4), ognuno con tutti gli incantesimi di un elemento."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "munzuk": {
+   "kind": "npc",
+   "name": "Munzuk l'Unno",
+   "img": "NpcHun.png",
+   "boss": false,
+   "move": 8,
+   "atk": 3,
+   "def": 2,
+   "hp": 8,
+   "mp": 2
+  }
+ },
+ "translations": {
+  "en": {
+   "Lanciare il Guanto di Sfida (solo Mago)": "Throwing Down the Gauntlet (Wizard only)",
+   "Naufrago e prigioniero dei Cabiri, il Mago deve scendere nel labirinto sotto la città, trovare la Bacchetta di Galimnatias e tornare alle scale.": "Shipwrecked and held prisoner by the Cabiri, the Wizard must go down into the labyrinth beneath the city, find the Wand of Galimnatias and return to the stairway.",
+   "Tre porte con iscrizioni. Ovest: «VXU». Sud: «VJSII». Est: «UPI».": "Three doors with inscriptions. West: “VXU”. South: “VJSII”. East: “UPI”.",
+   "Due Goblin cucinano cuori umani mescolando con un manufatto coperto di rune: è una Bacchetta del Richiamo.": "Two Goblins are cooking human hearts, stirring with an artifact covered in runes: it is a Wand of Recall.",
+   "Sconfitto il guerriero, nello scrigno ci sono 100 monete d'oro.": "With the warrior defeated, the casket holds 100 gold coins.",
+   "I due Fimir giocano: perdono un turno prima di reagire. Sconfitti, lasciano 25 monete d'oro.": "The two Fimirs are gambling: they lose a turn before reacting. Once defeated, they leave 25 gold coins.",
+   "Inciso sul pavimento: «PORTA PUX DRITTA MEVIS».": "Carved on the floor: “PORTA PUX DRITTA MEVIS”.",
+   "Uno stretto ponte su un pozzo senza fondo. Il Gargoyle non si muove né attacca finché non gli lanciate incantesimi o mettete piede sul ponte.": "A narrow bridge over a bottomless pit. The Gargoyle neither moves nor attacks until you cast spells at it or set foot on the bridge.",
+   "La porta è bassa e stretta: Gargoyle e Guerrieri del Caos non passano.": "The door is low and narrow: Gargoyles and Chaos Warriors cannot pass.",
+   "Un Orco tortura un Barbaro. Ucciso l'Orco potete liberarlo: è Munzuk, vi segue e combatte; dopo ogni scontro in cui perde Punti Corpo vuole 50 monete d'oro o se ne va.": "An Orc is torturing a Barbarian. Once the Orc is killed you may free him: he is Munzuk, who follows you and fights; after every fight in which he loses Body Points he wants 50 gold coins or he leaves.",
+   "La Bacchetta di Galimnatias: recuperate tutti gli incantesimi usati e avete 2 Punti Mente in più.": "The Wand of Galimnatias: you recover all the spells used and have 2 extra Mind Points.",
+   "Consegnate la Bacchetta ai Cabiri. Se volete tenerla, dovrete combattere i quattro signori (M6 A1 D2 C4 M4), ognuno con tutti gli incantesimi di un elemento.": "Hand the Wand to the Cabiri. If you want to keep it, you will have to fight the four lords (M6 A1 D2 B4 M4), each with all the spells of one element.",
+   "Munzuk l'Unno": "Munzuk the Hun"
+  }
+ }
+}

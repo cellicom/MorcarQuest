@@ -1,0 +1,406 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "2. Le Sale dei Guerrieri",
+ "description": "Il cristallo di Mentor si illumina: oltre la porta ci sono le Sale dei Guerrieri, dove sono scolpite le gesta dei grandi nani. Furono costruite per mettere alla prova i più coraggiosi e astuti: attenzione a trappole e avversari magici. Trovate la porta che conduce alla salvezza.",
+ "wandering": "fimir",
+ "start": "1-14",
+ "exit": "19-14",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "weaponrack",
+   "at": "11-7",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "1-17",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "rock",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "rock",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "pit",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "pit",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "pit",
+   "at": "4-17",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "rock",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chaoswarrior",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "pit",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "pit",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "rock",
+   "at": "11-24",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "fimir",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "fimir",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "fimir",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "14-23",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "zombie",
+   "at": "15-5",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "mummy",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mummy",
+   "at": "15-25",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "skeleton",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "skeleton",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skeleton",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "skeleton",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "spear",
+   "at": "19-5",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "block",
+   "at": "19-24",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-24",
+   "b": "11-24"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  },
+  {
+   "secret": true,
+   "a": "12-5",
+   "b": "12-6"
+  }
+ ],
+ "searches": [
+  "12-6"
+ ],
+ "events": {
+  "reveal@8-11": [
+   {
+    "type": "message",
+    "text": "Quattro armature incantate, usate secoli fa per addestrare i guerrieri nani: combattono come Guerrieri del Caos."
+   }
+  ],
+  "find@12-6": [
+   {
+    "type": "message",
+    "text": "È l'armeria segreta dei Nani: trovate 2 pugnali da lancio magici (carta Artefatto), che possono essere divisi tra 2 Eroi."
+   }
+  ],
+  "end@19-14": [
+   {
+    "type": "message",
+    "text": "Avete superato le Sale dei Guerrieri."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "2. Le Sale dei Guerrieri": "2. The Halls of the Warriors",
+   "Il cristallo di Mentor si illumina: oltre la porta ci sono le Sale dei Guerrieri, dove sono scolpite le gesta dei grandi nani. Furono costruite per mettere alla prova i più coraggiosi e astuti: attenzione a trappole e avversari magici. Trovate la porta che conduce alla salvezza.": "Mentor's crystal glows: beyond the door lie the Halls of the Warriors, where the deeds of the great dwarves are carved. They were built to test the bravest and most cunning: beware of traps and magical foes. Find the door that leads to safety.",
+   "Quattro armature incantate, usate secoli fa per addestrare i guerrieri nani: combattono come Guerrieri del Caos.": "Four enchanted suits of armour, used centuries ago to train the dwarf warriors: they fight as Chaos Warriors.",
+   "È l'armeria segreta dei Nani: trovate 2 pugnali da lancio magici (carta Artefatto), che possono essere divisi tra 2 Eroi.": "This is the secret armoury of the Dwarves: you find 2 magic throwing daggers (Artifact card), which may be shared between 2 Heroes.",
+   "Avete superato le Sale dei Guerrieri.": "You have passed the Halls of the Warriors."
+  }
+ }
+}

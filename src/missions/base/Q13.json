@@ -1,0 +1,325 @@
+{
+ "version": 2,
+ "name": "13. La Ricerca della Lama dello Spirito",
+ "description": "Avete risvegliato il Signore dei Negromanti! Va distrutto prima che guidi i suoi non morti contro l'esercito del Re, e solo la Lama dello Spirito può ferirlo. Forgiata dai nani e temprata nella fonte elfica di Leben, giace in un antico tempio in rovina. Qui i massi cadenti non bloccano: chi ci passa tira 1 dado rosso e con 4, 5 o 6 perde 1 Punto Corpo (con l'elmo solo con 6). I mostri non ne risentono.",
+ "wandering": "chaoswarrior",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-15",
+   "rot": 180
+  },
+  {
+   "id": "p2",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "table",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "15-4",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "rock",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "rock",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "rock",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "rock",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "17-14",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "rock",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "chaoswarrior",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "fimir",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "16-25",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "skeleton",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "fimir",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "18-8",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "mummy",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "fimir",
+   "at": "19-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  }
+ ],
+ "searches": [
+  "16-24",
+  "13-7"
+ ],
+ "events": {
+  "find@16-24": [
+   {
+    "type": "message",
+    "text": "Trovate la Lama dello Spirito! (vedi la carta artefatto)"
+   }
+  ],
+  "find@13-7": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 200 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "lang": "it",
+ "translations": {
+  "en": {
+   "13. La Ricerca della Lama dello Spirito": "13. Quest for the Spirit Blade",
+   "Avete risvegliato il Signore dei Negromanti! Va distrutto prima che guidi i suoi non morti contro l'esercito del Re, e solo la Lama dello Spirito può ferirlo. Forgiata dai nani e temprata nella fonte elfica di Leben, giace in un antico tempio in rovina. Qui i massi cadenti non bloccano: chi ci passa tira 1 dado rosso e con 4, 5 o 6 perde 1 Punto Corpo (con l'elmo solo con 6). I mostri non ne risentono.": "You have awoken the Witch Lord! He must be destroyed before he leads his undead against the King's army, and only the Spirit Blade can harm him. Forged by dwarfs and tempered in the elven spring of Leben, it lies in an ancient ruined temple. Here falling rocks do not block the way: whoever passes rolls 1 red die and on a 4, 5 or 6 loses 1 Body Point (with the helmet only on a 6). Monsters are not affected.",
+   "Trovate la Lama dello Spirito! (vedi la carta artefatto)": "You find the Spirit Blade! (see the artifact card)",
+   "Il forziere contiene 200 monete d'oro.": "The chest holds 200 gold coins."
+  }
+ }
+}

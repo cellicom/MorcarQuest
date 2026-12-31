@@ -1,0 +1,406 @@
+{
+ "version": 2,
+ "name": "1. La Prova",
+ "description": "L'addestramento è finito: questa è la vostra prima vera prova. Scendete nelle catacombe della tomba di Fellmarg, trovate Verag, un immondo gargoyle, e distruggetelo. Non sarà facile: sopravvivrete solo restando uniti. In questa missione non ci sono né trappole né porte segrete.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "tomb",
+   "at": "2-11",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "sorcererstable",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "table",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "chest",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chest",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "fireplace",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "throne",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "table",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "torturetable",
+   "at": "11-4",
+   "rot": 90
+  },
+  {
+   "id": "p15",
+   "type": "bookcase",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "cupboard",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "alchemistsbench",
+   "at": "16-6",
+   "rot": 90
+  },
+  {
+   "id": "p18",
+   "type": "weaponrack",
+   "at": "16-12",
+   "rot": 90
+  },
+  {
+   "id": "p19",
+   "type": "chest",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "bookcase",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "guardian",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "zombie",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "6-5",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "verag",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chaoswarrior",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chaoswarrior",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chaoswarrior",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "fimir",
+   "at": "17-11",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-1",
+   "b": "12-2"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  }
+ ],
+ "searches": [
+  "15-12",
+  "16-18",
+  "6-12",
+  "8-11"
+ ],
+ "events": {
+  "find@15-12": [
+   {
+    "type": "message",
+    "text": "Le armi sulla rastrelliera sono scheggiate, arrugginite e rotte: non c'è niente da prendere."
+   }
+  ],
+  "find@16-18": [
+   {
+    "type": "message",
+    "text": "Il forziere è vuoto."
+   }
+  ],
+  "find@6-12": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 84 monete d'oro."
+   }
+  ],
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 120 monete d'oro."
+   }
+  ],
+  "reveal@3-7": [
+   {
+    "type": "message",
+    "text": "Questa mummia è il guardiano della tomba di Fellmarg, un tempo un possente guerriero: tira 4 dadi di attacco invece di 3."
+   }
+  ],
+  "defeated@9-13": [
+   {
+    "type": "message",
+    "text": "Verag è distrutto: la prova è superata!"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "verag": {
+   "kind": "monster",
+   "name": "Verag",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "hp": 3,
+   "mp": 4,
+   "def": 5
+  },
+  "guardian": {
+   "kind": "monster",
+   "name": "Guardiano di Fellmarg",
+   "img": "Mummy.png",
+   "boss": false,
+   "move": 4,
+   "atk": 4,
+   "hp": 3,
+   "mp": 3,
+   "def": 4
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "1. La Prova": "1. The Trial",
+   "L'addestramento è finito: questa è la vostra prima vera prova. Scendete nelle catacombe della tomba di Fellmarg, trovate Verag, un immondo gargoyle, e distruggetelo. Non sarà facile: sopravvivrete solo restando uniti. In questa missione non ci sono né trappole né porte segrete.": "Your training is over: this is your first true test. Go down into the catacombs of Fellmarg's tomb, find Verag, a foul gargoyle, and destroy him. It will not be easy: you will survive only if you stand together. There are no traps or secret doors in this quest.",
+   "Le armi sulla rastrelliera sono scheggiate, arrugginite e rotte: non c'è niente da prendere.": "The weapons on the rack are chipped, rusty and broken: there is nothing to take.",
+   "Il forziere è vuoto.": "The chest is empty.",
+   "Nel forziere ci sono 84 monete d'oro.": "There are 84 gold coins in the chest.",
+   "Nel forziere ci sono 120 monete d'oro.": "There are 120 gold coins in the chest.",
+   "Questa mummia è il guardiano della tomba di Fellmarg, un tempo un possente guerriero: tira 4 dadi di attacco invece di 3.": "This mummy is the guardian of Fellmarg's tomb, once a mighty warrior: it rolls 4 Attack dice instead of 3.",
+   "Verag è distrutto: la prova è superata!": "Verag is destroyed: you have passed the trial!",
+   "Verag": "Verag",
+   "Guardiano di Fellmarg": "Guardian of Fellmarg"
+  }
+ }
+}

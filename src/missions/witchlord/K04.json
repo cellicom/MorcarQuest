@@ -1,0 +1,322 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. I Saloni della Visione",
+ "description": "Re Agrain, grande guerriero prima dell'avvento del Caos, si dilettava di magia e creò le Sale della Visione, un labirinto di stanze incantate. Il loro segreto sta nelle Chiavi di Agrain: trovatele e raggiungete la porta d'uscita.",
+ "wandering": "mummy",
+ "start": "1-7",
+ "exit": "19-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "alchemistsbench",
+   "at": "7-24",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "mummy",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "mummy",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chest",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "mummy",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "mummy",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "10-19",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "mummy",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "mummy",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "block2",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-9",
+   "b": "10-9"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "10-9",
+   "b": "11-9"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "7-17"
+  },
+  {
+   "secret": true,
+   "a": "9-17",
+   "b": "9-18"
+  },
+  {
+   "secret": true,
+   "a": "13-9",
+   "b": "13-10"
+  }
+ ],
+ "searches": [
+  "7-23"
+ ],
+ "events": {
+  "defeated@4-15": [
+   {
+    "type": "message",
+    "text": "La mummia cade e la porta della sua stanza segnata con una freccia scompare: considerate quel passaggio murato finché non avrete le Chiavi di Agrain."
+   }
+  ],
+  "defeated@2-20": [
+   {
+    "type": "message",
+    "text": "La mummia cade e la porta della sua stanza segnata con una freccia scompare: considerate quel passaggio murato finché non avrete le Chiavi di Agrain."
+   }
+  ],
+  "defeated@7-19": [
+   {
+    "type": "message",
+    "text": "La mummia cade e la porta della sua stanza segnata con una freccia scompare: considerate quel passaggio murato finché non avrete le Chiavi di Agrain."
+   }
+  ],
+  "defeated@8-8": [
+   {
+    "type": "message",
+    "text": "La mummia cade e la porta della sua stanza segnata con una freccia scompare: considerate quel passaggio murato finché non avrete le Chiavi di Agrain."
+   }
+  ],
+  "find@7-23": [
+   {
+    "type": "message",
+    "text": "È il laboratorio di re Agrain: trovate le pergamene Fuoco d'Ira e Palla di Fuoco e, sul banco, le 4 Chiavi d'oro di Agrain (200 monete l'una, divisibili tra gli Eroi). Tutte le porte scomparse tornano al loro posto, e le mummie non attaccano chi porta una chiave."
+   }
+  ],
+  "end@19-1": [
+   {
+    "type": "message",
+    "text": "Uscite dai Saloni della Visione."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "4. I Saloni della Visione": "4. The Halls of Vision",
+   "Re Agrain, grande guerriero prima dell'avvento del Caos, si dilettava di magia e creò le Sale della Visione, un labirinto di stanze incantate. Il loro segreto sta nelle Chiavi di Agrain: trovatele e raggiungete la porta d'uscita.": "King Agrain, a great warrior before the coming of Chaos, dabbled in magic and created the Halls of Vision, a labyrinth of enchanted rooms. Their secret lies in the Keys of Agrain: find them and reach the exit door.",
+   "La mummia cade e la porta della sua stanza segnata con una freccia scompare: considerate quel passaggio murato finché non avrete le Chiavi di Agrain.": "The mummy falls and the door of its room marked with an arrow disappears: consider that passage walled up until you have the Keys of Agrain.",
+   "È il laboratorio di re Agrain: trovate le pergamene Fuoco d'Ira e Palla di Fuoco e, sul banco, le 4 Chiavi d'oro di Agrain (200 monete l'una, divisibili tra gli Eroi). Tutte le porte scomparse tornano al loro posto, e le mummie non attaccano chi porta una chiave.": "This is King Agrain's laboratory: you find the Fire of Wrath and Ball of Flame scrolls and, on the bench, the 4 golden Keys of Agrain (200 coins each, shared among the Heroes). All the vanished doors return to their places, and the mummies do not attack anyone carrying a key.",
+   "Uscite dai Saloni della Visione.": "You leave the Halls of Vision."
+  }
+ }
+}

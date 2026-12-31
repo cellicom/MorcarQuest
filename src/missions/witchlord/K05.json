@@ -1,0 +1,432 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Cancello di Bellthor",
+ "description": "Qui comincia il vero dominio del Signore degli Stregoni: in queste caverne ha costruito la fortezza da cui trama la distruzione dell'Impero. Sulla Porta veglia un guardiano terribile, Bellthor: per sconfiggerlo dovrete affrontarlo tutti insieme.",
+ "wandering": "skeleton",
+ "start": "10-1",
+ "exit": "10-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "bookcase",
+   "at": "11-2",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "skeleton",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "skeleton",
+   "at": "1-7",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chest",
+   "at": "3-6",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "chest",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "mummy",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "mummy",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "spear",
+   "at": "6-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "zombie",
+   "at": "7-6",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "9-6",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "zombie",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "spear",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "bellthor",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "spear",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "spear",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "skeleton",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "pit",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "spear",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "spear",
+   "at": "14-5",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "mummy",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skeleton",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mummy",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chaoswarrior",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "skeleton",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "spear",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "mummy",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "chaoswarrior",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "skeleton",
+   "at": "19-6",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "skeleton",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "block",
+   "at": "19-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "9-6",
+   "b": "10-6"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "9-19",
+   "b": "10-19"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "a": "14-9",
+   "b": "14-10"
+  },
+  {
+   "a": "13-18",
+   "b": "14-18"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "secret": true,
+   "a": "3-9",
+   "b": "3-10"
+  }
+ ],
+ "searches": [
+  "3-7"
+ ],
+ "events": {
+  "find@3-7": [
+   {
+    "type": "message",
+    "text": "In ogni forziere ci sono 500 monete d'oro."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "Bellthor, il guardiano! Non si muove, non attacca e non può essere ferito finché tutti gli Eroi non sono nella stanza: allora la porta scompare e non si può più uscire. Dopo aver attaccato soffia veleno su un Eroe della stanza, una volta per turno: 6 dadi da combattimento, ogni teschio toglie 1 Punto Mente; a 0 l'Eroe perde i sensi ed esce dal gioco fino alla prossima missione."
+   }
+  ],
+  "defeated@10-16": [
+   {
+    "type": "message",
+    "text": "Bellthor esplode e la stanza si riempie di gas: tutti perdono i sensi. Siete prigionieri del Signore degli Stregoni, e nemmeno un Anello del Ritorno vi salva. Completate la missione e passate alla successiva."
+   }
+  ],
+  "end@10-1": [
+   {
+    "type": "message",
+    "text": "Il vostro destino si compie nella prossima missione."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "bellthor": {
+   "kind": "monster",
+   "name": "Bellthor",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Cancello di Bellthor": "5. The Gate of Bellthor",
+   "Qui comincia il vero dominio del Signore degli Stregoni: in queste caverne ha costruito la fortezza da cui trama la distruzione dell'Impero. Sulla Porta veglia un guardiano terribile, Bellthor: per sconfiggerlo dovrete affrontarlo tutti insieme.": "Here begins the true domain of the Witch Lord: in these caverns he has built the fortress from which he plots the destruction of the Empire. A terrible guardian, Bellthor, watches over the Gate: to defeat him you must all face him together.",
+   "In ogni forziere ci sono 500 monete d'oro.": "There are 500 gold coins in each chest.",
+   "Bellthor, il guardiano! Non si muove, non attacca e non può essere ferito finché tutti gli Eroi non sono nella stanza: allora la porta scompare e non si può più uscire. Dopo aver attaccato soffia veleno su un Eroe della stanza, una volta per turno: 6 dadi da combattimento, ogni teschio toglie 1 Punto Mente; a 0 l'Eroe perde i sensi ed esce dal gioco fino alla prossima missione.": "Bellthor, the guardian! He does not move, does not attack and cannot be wounded until all the Heroes are in the room: then the door vanishes and there is no way out. After attacking he breathes poison on one Hero in the room, once per turn: 6 combat dice, each skull takes away 1 Mind Point; at 0 the Hero falls unconscious and is out of the game until the next quest.",
+   "Bellthor esplode e la stanza si riempie di gas: tutti perdono i sensi. Siete prigionieri del Signore degli Stregoni, e nemmeno un Anello del Ritorno vi salva. Completate la missione e passate alla successiva.": "Bellthor explodes and the room fills with gas: everyone falls unconscious. You are prisoners of the Witch Lord, and not even a Ring of Return can save you. Complete the quest and move on to the next.",
+   "Il vostro destino si compie nella prossima missione.": "Your fate unfolds in the next quest.",
+   "Bellthor": "Bellthor"
+  }
+ }
+}

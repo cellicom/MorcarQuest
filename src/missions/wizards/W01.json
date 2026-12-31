@@ -1,0 +1,695 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. La Torre dell'Alto Mago",
+ "description": "Zanwrath, Mago Supremo di Sarako, vive in una torre magica sul monte Tarak, difeso da una élite di Guerrieri del Caos. Sconfiggetelo.",
+ "wandering": "elite",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "sorcererstable",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fireplace",
+   "at": "11-5",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "zombie",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "rock",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "rock",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "2-5",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "zombie",
+   "at": "3-6",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "spear",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "zombie",
+   "at": "3-9",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "4-5",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "pit",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "mummy",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "pit",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "fireburst",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "elite",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "fimir",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "mummy",
+   "at": "6-12",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "elite",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "elite",
+   "at": "6-21",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "6-26",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "elite",
+   "at": "7-6",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fireburst",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "teleportb",
+   "at": "7-26",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "elite",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "fimir",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "gargoyle",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "elite",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "elite",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block2",
+   "at": "9-10",
+   "rot": 90
+  },
+  {
+   "id": "p45",
+   "type": "elite",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "pit",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "rock",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "highmage",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "ogrethrone",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chest",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "elite",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "fireburst",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "skeleton",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "elite",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "elite",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "teleporta",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "block",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "hurricane",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "block",
+   "at": "14-1",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "goblin",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "chest",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "chest",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "orc",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "goblin",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "orc",
+   "at": "15-5",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "orc",
+   "at": "15-6",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "orc",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "fimir",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "fimir",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "goblin",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "orc",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "goblin",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "orc",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "orc",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "orc",
+   "at": "18-2",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "orc",
+   "at": "18-5",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "goblin",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "goblin",
+   "at": "18-8",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "elite",
+   "at": "18-10",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "elite",
+   "at": "18-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "12-12",
+   "b": "13-12"
+  },
+  {
+   "secret": true,
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "secret": true,
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "secret": true,
+   "a": "13-12",
+   "b": "14-12"
+  }
+ ],
+ "searches": [
+  "11-8",
+  "14-10",
+  "10-15"
+ ],
+ "events": {
+  "reveal@4-16": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@7-23": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@12-3": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@13-8": [
+   {
+    "type": "message",
+    "text": "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto."
+   }
+  ],
+  "reveal@13-17": [
+   {
+    "type": "message",
+    "text": "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "La camera di Zanwrath, l'Alto Mago: ha tutti e 6 i suoi incantesimi."
+   }
+  ],
+  "find@11-8": [
+   {
+    "type": "message",
+    "text": "Questa cassa è vuota."
+   }
+  ],
+  "find@14-10": [
+   {
+    "type": "message",
+    "text": "La cassa a sinistra contiene 300 monete d'oro e una pozione che ridà 2 Punti Corpo. La seconda è vuota."
+   }
+  ],
+  "find@10-15": [
+   {
+    "type": "message",
+    "text": "In un cassetto segreto del tavolo ci sono 400 monete d'oro."
+   }
+  ],
+  "defeated@10-15": [
+   {
+    "type": "message",
+    "text": "Zanwrath è sconfitto!"
+   }
+  ],
+  "end@2-20": [
+   {
+    "type": "message",
+    "text": "Il primo dei Maghi di Morcar non è più un pericolo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "elite": {
+   "kind": "monster",
+   "name": "Guerriero del Caos d'élite",
+   "img": "ChaosWarrior.png",
+   "boss": false,
+   "move": 7,
+   "atk": 5,
+   "def": 5,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "1. La Torre dell'Alto Mago": "1. The Tower of the High Mage",
+   "Zanwrath, Mago Supremo di Sarako, vive in una torre magica sul monte Tarak, difeso da una élite di Guerrieri del Caos. Sconfiggetelo.": "Zanwrath, Supreme Mage of Sarako, lives in a magic tower on Mount Tarak, defended by an elite of Chaos Warriors. Defeat him.",
+   "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola.": "Explosive fire trap: when a Hero enters here, put the token in the centre. At the start of Morcar's turn it explodes and attacks everyone in the room with 3 dice. It can only be disarmed with the Tempest spell. It goes off only once.",
+   "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto.": "Teleport: whoever ends a move on square A goes at once to square B and their turn ends. Arriving on B has no effect.",
+   "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola.": "Hurricane trap: whoever passes the square marked with an X is struck by the wind coming from the far end of the corridor. All figures are pushed back 8 squares, or as far as a wall or a trap.",
+   "La camera di Zanwrath, l'Alto Mago: ha tutti e 6 i suoi incantesimi.": "The chamber of Zanwrath, the High Mage: he has all 6 of his spells.",
+   "Questa cassa è vuota.": "This chest is empty.",
+   "La cassa a sinistra contiene 300 monete d'oro e una pozione che ridà 2 Punti Corpo. La seconda è vuota.": "The chest on the left holds 300 gold coins and a potion that restores 2 Body Points. The second is empty.",
+   "In un cassetto segreto del tavolo ci sono 400 monete d'oro.": "In a secret drawer of the table there are 400 gold coins.",
+   "Zanwrath è sconfitto!": "Zanwrath is defeated!",
+   "Il primo dei Maghi di Morcar non è più un pericolo.": "The first of Morcar's Wizards is no longer a danger.",
+   "Guerriero del Caos d'élite": "Elite Chaos Warrior"
+  }
+ }
+}

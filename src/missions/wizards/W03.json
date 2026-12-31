@@ -1,0 +1,704 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. Il Nido del Signore della Tempesta",
+ "description": "Sulla vetta più alta delle montagne oscure c'è il nido di Boroush, il Signore delle Tempeste. Comanda le forze degli elementi: muovetevi in fretta.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "fireplace",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "12-3",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "15-5",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "tomb",
+   "at": "14-7",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "deeppit",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "deeppit",
+   "at": "1-20",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "deeppit",
+   "at": "1-22",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "hurricane",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fireburst",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "fireburst",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fireburst",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "chaoswarrior",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "mummy",
+   "at": "7-22",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "pit",
+   "at": "7-25",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "goblin",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "goblin",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "goblin",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "9-5",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chest",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "orc",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "chaoswarrior",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "skeleton",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "skeleton",
+   "at": "9-25",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "stormmaster",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "teleportb",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "rock",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "orc",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "orc",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "chaoswarrior",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "orc",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "chaoswarrior",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "chaoswarrior",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "goblin",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "goblin",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "goblin",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "orc",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "hurricane",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "deeppit",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "deeppit",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "zombie",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "spear",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "teleporta",
+   "at": "16-12",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "zombie",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "skeleton",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "skeleton",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "orc",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "orc",
+   "at": "17-14",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "gargoyle",
+   "at": "18-4",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "mummy",
+   "at": "18-6",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "mummy",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "chaoswarrior",
+   "at": "18-10",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "chaoswarrior",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p86",
+   "type": "block",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p87",
+   "type": "block",
+   "at": "19-10",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "2-5",
+   "b": "2-6"
+  },
+  {
+   "a": "4-1",
+   "b": "4-2"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "1-25",
+   "b": "2-25"
+  },
+  {
+   "a": "5-25",
+   "b": "5-26"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "9-22",
+   "b": "10-22"
+  },
+  {
+   "a": "14-1",
+   "b": "14-2"
+  },
+  {
+   "a": "14-9",
+   "b": "14-10"
+  },
+  {
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "a": "18-5",
+   "b": "19-5"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "secret": true,
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "secret": true,
+   "a": "5-25",
+   "b": "6-25"
+  },
+  {
+   "secret": true,
+   "a": "16-1",
+   "b": "16-2"
+  }
+ ],
+ "searches": [
+  "9-7",
+  "11-13"
+ ],
+ "events": {
+  "reveal@3-4": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@3-8": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@3-11": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@16-12": [
+   {
+    "type": "message",
+    "text": "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto."
+   }
+  ],
+  "reveal@1-26": [
+   {
+    "type": "message",
+    "text": "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola."
+   }
+  ],
+  "reveal@13-10": [
+   {
+    "type": "message",
+    "text": "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "La dimora di Boroush: ha tutti e 6 i suoi incantesimi."
+   }
+  ],
+  "find@9-7": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 250 monete d'oro."
+   }
+  ],
+  "find@11-13": [
+   {
+    "type": "message",
+    "text": "Nella stanza di Boroush ci sono tre enormi gemme da 150 monete d'oro ciascuna."
+   }
+  ],
+  "defeated@10-15": [
+   {
+    "type": "message",
+    "text": "Boroush è sconfitto e la tempesta si placa!"
+   }
+  ],
+  "end@2-20": [
+   {
+    "type": "message",
+    "text": "Lasciate la vetta."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "3. Il Nido del Signore della Tempesta": "3. The Eyrie of the Storm Master",
+   "Sulla vetta più alta delle montagne oscure c'è il nido di Boroush, il Signore delle Tempeste. Comanda le forze degli elementi: muovetevi in fretta.": "On the highest peak of the dark mountains is the eyrie of Boroush, the Storm Master. He commands the forces of the elements: move quickly.",
+   "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola.": "Explosive fire trap: when a Hero enters here, put the token in the centre. At the start of Morcar's turn it explodes and attacks everyone in the room with 3 dice. It can only be disarmed with the Tempest spell. It goes off only once.",
+   "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto.": "Teleport: whoever ends a move on square A goes at once to square B and their turn ends. Arriving on B has no effect.",
+   "Trappola dell'uragano: chi supera la casella segnata con la X è investito dal vento che arriva dal fondo del corridoio. Tutte le figure arretrano di 8 caselle, o fino a un muro o a una trappola.": "Hurricane trap: whoever passes the square marked with an X is struck by the wind coming from the far end of the corridor. All figures are pushed back 8 squares, or as far as a wall or a trap.",
+   "La dimora di Boroush: ha tutti e 6 i suoi incantesimi.": "The dwelling of Boroush: he has all 6 of his spells.",
+   "Il forziere contiene 250 monete d'oro.": "The chest holds 250 gold coins.",
+   "Nella stanza di Boroush ci sono tre enormi gemme da 150 monete d'oro ciascuna.": "In Boroush's room there are three huge gems worth 150 gold coins each.",
+   "Boroush è sconfitto e la tempesta si placa!": "Boroush is defeated and the storm dies down!",
+   "Lasciate la vetta.": "You leave the summit."
+  }
+ }
+}

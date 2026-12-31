@@ -1,0 +1,696 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. Il Covo dell'Orco Sciamano",
+ "description": "La buia caverna sul fianco della collina porta al covo di Grawshak, Orco Sciamano delle Tribù del Nord, circondato dalla sua guardia del corpo.",
+ "wandering": "elite",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "torturetable",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "15-16",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "bookcase",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "bookcase",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "2-21",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "elite",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "elite",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "elite",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "elite",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "rock",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "elite",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "elite",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "teleportb",
+   "at": "5-12",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block2",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chaoswarrior",
+   "at": "5-21",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "elite",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "pit",
+   "at": "5-26",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "mummy",
+   "at": "6-12",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "pit",
+   "at": "6-26",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "fireburst",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "elite",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "elite",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "elite",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "teleporta",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "elite",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orcshaman",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "elite",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "elite",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "elite",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "goblin",
+   "at": "11-5",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "spear",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "elite",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "chest",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "fimir",
+   "at": "11-21",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "spear",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "elite",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "elite",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "goblin",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "elite",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "fimir",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "goblin",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "goblin",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "block",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "elite",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "elite",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "goblin",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "chaoswarrior",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "chaoswarrior",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "fireburst",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "fimir",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "fimir",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "fimir",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "mummy",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "elite",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "goblin",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "goblin",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "goblin",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "gargoyle",
+   "at": "17-21",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "elite",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "goblin",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "elite",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "elite",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "mummy",
+   "at": "18-19",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "elite",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p86",
+   "type": "elite",
+   "at": "19-8",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "2-21",
+   "b": "2-22"
+  },
+  {
+   "a": "2-25",
+   "b": "2-26"
+  },
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "5-17",
+   "b": "5-18"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "10-18",
+   "b": "11-18"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "13-18",
+   "b": "14-18"
+  },
+  {
+   "a": "14-5",
+   "b": "15-5"
+  },
+  {
+   "a": "16-5",
+   "b": "16-6"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "secret": true,
+   "a": "6-14",
+   "b": "6-15"
+  }
+ ],
+ "searches": [
+  "5-11",
+  "11-16"
+ ],
+ "events": {
+  "reveal@10-11": [
+   {
+    "type": "message",
+    "text": "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto."
+   }
+  ],
+  "reveal@7-7": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@16-3": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola."
+   }
+  ],
+  "reveal@10-25": [
+   {
+    "type": "message",
+    "text": "Questi Orchi hanno gli archi: attaccano a distanza con 2 dadi. Vale per tutti gli Orchi in questi corridoi."
+   }
+  ],
+  "reveal@19-1": [
+   {
+    "type": "message",
+    "text": "Questi Orchi hanno gli archi: attaccano a distanza con 2 dadi. Vale per tutti gli Orchi in questi corridoi."
+   }
+  ],
+  "reveal@10-16": [
+   {
+    "type": "message",
+    "text": "La tana di Grawshak, l'Orco Sciamano: ha tutti e 6 i suoi incantesimi. Questi Orchi hanno gli archi: attaccano a distanza con 2 dadi."
+   }
+  ],
+  "find@5-11": [
+   {
+    "type": "message",
+    "text": "Sotto la tomba ci sono 2 corone d'oro da 200 monete ciascuna."
+   }
+  ],
+  "find@11-16": [
+   {
+    "type": "message",
+    "text": "La cassa nell'angolo contiene 400 monete d'oro."
+   }
+  ],
+  "defeated@10-16": [
+   {
+    "type": "message",
+    "text": "Grawshak è sconfitto!"
+   }
+  ],
+  "end@2-16": [
+   {
+    "type": "message",
+    "text": "Il covo è vostro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "elite": {
+   "kind": "monster",
+   "name": "Orco d'élite",
+   "img": "Orc.png",
+   "boss": false,
+   "move": 8,
+   "atk": 4,
+   "def": 3,
+   "hp": 1,
+   "mp": 2
+  }
+ },
+ "translations": {
+  "en": {
+   "4. Il Covo dell'Orco Sciamano": "4. The Lair of the Orc Shaman",
+   "La buia caverna sul fianco della collina porta al covo di Grawshak, Orco Sciamano delle Tribù del Nord, circondato dalla sua guardia del corpo.": "The dark cavern in the hillside leads to the lair of Grawshak, Orc Shaman of the Northern Tribes, surrounded by his bodyguard.",
+   "Teletrasporto: chi termina il movimento sulla casella A va subito sulla casella B e il suo turno finisce. Arrivare su B non ha effetto.": "Teleport: whoever ends a move on square A goes at once to square B and their turn ends. Arriving on B has no effect.",
+   "Trappola esplosiva di fuoco: quando un Eroe entra qui, mettete il gettone al centro. All'inizio del turno di Morcar esplode e attacca tutti nella stanza con 3 dadi. Si disarma solo con l'incantesimo Tempesta. Scatta una volta sola.": "Explosive fire trap: when a Hero enters here, put the token in the centre. At the start of Morcar's turn it explodes and attacks everyone in the room with 3 dice. It can only be disarmed with the Tempest spell. It goes off only once.",
+   "Questi Orchi hanno gli archi: attaccano a distanza con 2 dadi. Vale per tutti gli Orchi in questi corridoi.": "These Orcs have bows: they attack from a distance with 2 dice. This applies to all the Orcs in these corridors.",
+   "La tana di Grawshak, l'Orco Sciamano: ha tutti e 6 i suoi incantesimi. Questi Orchi hanno gli archi: attaccano a distanza con 2 dadi.": "The den of Grawshak, the Orc Shaman: he has all 6 of his spells. These Orcs have bows: they attack from a distance with 2 dice.",
+   "Sotto la tomba ci sono 2 corone d'oro da 200 monete ciascuna.": "Under the tomb there are 2 golden crowns worth 200 coins each.",
+   "La cassa nell'angolo contiene 400 monete d'oro.": "The chest in the corner holds 400 gold coins.",
+   "Grawshak è sconfitto!": "Grawshak is defeated!",
+   "Il covo è vostro.": "The lair is yours.",
+   "Orco d'élite": "Elite Orc"
+  }
+ }
+}

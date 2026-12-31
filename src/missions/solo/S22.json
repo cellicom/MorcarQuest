@@ -1,0 +1,374 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Lord Kerg 1: La Chiave",
+ "description": "Il comandante Chups ha rapito Lord Kerg. Entrate dalle fogne nella sua fortezza, trovate la chiave d'osso magica e tornate alle scale.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "torturetable",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "9-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "alchemistsbench",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "cupboard",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "rock",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fimir",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "spear",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "throne",
+   "at": "3-9",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "mummy",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "5-26",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "pit",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "gargoyle",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "fimir",
+   "at": "12-24",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "rock",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "priest",
+   "at": "7-4",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "8-1",
+   "b": "8-2"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "secret": true,
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "secret": true,
+   "a": "13-11",
+   "b": "14-11"
+  }
+ ],
+ "searches": [
+  "18-15",
+  "9-6",
+  "2-10",
+  "17-10"
+ ],
+ "events": {
+  "find@18-15": [
+   {
+    "type": "message",
+    "text": "Nell'armadio 50 monete d'oro e una pozione di guarigione."
+   }
+  ],
+  "find@9-6": [
+   {
+    "type": "message",
+    "text": "Un mostro errante esce dall'armadio e attacca chi cerca."
+   }
+  ],
+  "find@2-10": [
+   {
+    "type": "message",
+    "text": "Nella tomba una fiala bianco perlaceo: un elisir di lunga vita."
+   }
+  ],
+  "find@17-10": [
+   {
+    "type": "message",
+    "text": "Sul banco dell'alchimista c'è la chiave d'osso che apre la cella di Kerg."
+   }
+  ],
+  "reveal@7-4": [
+   {
+    "type": "message",
+    "text": "Il sacerdote nano sul tavolo di tortura grida aiuto e attira un mostro errante. Liberato, dice che non sa dove sia Kerg e se ne va."
+   }
+  ],
+  "end@17-2": [
+   {
+    "type": "message",
+    "text": "Uscite con la chiave d'osso."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "priest": {
+   "kind": "npc",
+   "name": "Sacerdote nano",
+   "img": "NpcDwarfPriest.png",
+   "boss": false,
+   "move": 5,
+   "atk": 2,
+   "def": 2,
+   "hp": 4,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "Lord Kerg 1: La Chiave": "Lord Kerg 1: The Key",
+   "Il comandante Chups ha rapito Lord Kerg. Entrate dalle fogne nella sua fortezza, trovate la chiave d'osso magica e tornate alle scale.": "Commander Chups has kidnapped Lord Kerg. Enter Chups's fortress through the sewers, find the magic bone key and return to the stairway.",
+   "Nell'armadio 50 monete d'oro e una pozione di guarigione.": "In the cupboard there are 50 gold coins and a potion of healing.",
+   "Un mostro errante esce dall'armadio e attacca chi cerca.": "A wandering monster comes out of the cupboard and attacks whoever searches.",
+   "Nella tomba una fiala bianco perlaceo: un elisir di lunga vita.": "In the tomb there is a pearly white phial: an elixir of long life.",
+   "Sul banco dell'alchimista c'è la chiave d'osso che apre la cella di Kerg.": "On the alchemist's bench is the bone key that opens Kerg's cell.",
+   "Il sacerdote nano sul tavolo di tortura grida aiuto e attira un mostro errante. Liberato, dice che non sa dove sia Kerg e se ne va.": "The dwarf priest on the torture table cries for help and draws a wandering monster. Once freed, he says he does not know where Kerg is and leaves.",
+   "Uscite con la chiave d'osso.": "Leave with the bone key.",
+   "Sacerdote nano": "Dwarf priest"
+  }
+ }
+}

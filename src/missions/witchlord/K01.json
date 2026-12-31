@@ -1,0 +1,589 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. La Porta del Destino",
+ "description": "Il Signore degli Stregoni non è morto: si è rifugiato sotto le rovine della città di Kalos. L'ingresso della sua fortezza è aperto e molte creature l'hanno varcato di recente. Attraversate i tunnel insidiosi e raggiungete la Porta del Destino. Il nemico ha avuto molti giorni per prepararvi il benvenuto.",
+ "wandering": "chaoswarrior",
+ "start": "10-1",
+ "exit": "10-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "cupboard",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-17",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "16-25",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "spear",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "spear",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "spear",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "skeleton",
+   "at": "6-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "6-5",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "7-1",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "pit",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "zombie",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "9-3",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "9-5",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "pit",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "11-5",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chest",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "spear",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chaoswarrior",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "skeleton",
+   "at": "14-1",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "mummy",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "skeleton",
+   "at": "15-1",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "mummy",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "zombie",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "spear",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "skeleton",
+   "at": "16-1",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "zombie",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "spear",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "mummy",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "mummy",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chaoswarrior",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "skeleton",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "mummy",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "mummy",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "chaoswarrior",
+   "at": "18-24",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "pit",
+   "at": "19-16",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "block",
+   "at": "19-22",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "a": "18-21",
+   "b": "19-21"
+  },
+  {
+   "a": "15-25",
+   "b": "15-26"
+  },
+  {
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "fake": true,
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "fake": true,
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "secret": true,
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "secret": true,
+   "a": "14-21",
+   "b": "15-21"
+  }
+ ],
+ "searches": [
+  "11-19",
+  "15-24"
+ ],
+ "events": {
+  "reveal@6-4": [
+   {
+    "type": "revealDoor",
+    "door": "7-5|7-6",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "7-9|7-10",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "9-4|10-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-4|11-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "14-5|14-6",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Un'imboscata! I mostri delle quattro stanze erano stati avvertiti: tutte le loro porte si spalancano insieme."
+   }
+  ],
+  "reveal@6-8": [
+   {
+    "type": "revealDoor",
+    "door": "7-5|7-6",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "7-9|7-10",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "9-4|10-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-4|11-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "14-5|14-6",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Un'imboscata! I mostri delle quattro stanze erano stati avvertiti: tutte le loro porte si spalancano insieme."
+   }
+  ],
+  "reveal@12-4": [
+   {
+    "type": "revealDoor",
+    "door": "7-5|7-6",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "7-9|7-10",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "9-4|10-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-4|11-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "14-5|14-6",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Un'imboscata! I mostri delle quattro stanze erano stati avvertiti: tutte le loro porte si spalancano insieme."
+   }
+  ],
+  "reveal@14-7": [
+   {
+    "type": "revealDoor",
+    "door": "7-5|7-6",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "7-9|7-10",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "9-4|10-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "10-4|11-4",
+    "open": true
+   },
+   {
+    "type": "revealDoor",
+    "door": "14-5|14-6",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "Un'imboscata! I mostri delle quattro stanze erano stati avvertiti: tutte le loro porte si spalancano insieme."
+   }
+  ],
+  "find@11-19": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 200 monete d'oro."
+   }
+  ],
+  "find@15-24": [
+   {
+    "type": "message",
+    "text": "Sulla mensola del camino ci sono 2 buste di Polvere della Scomparsa (carta Artefatto), che possono essere divise tra 2 Eroi."
+   }
+  ],
+  "end@10-26": [
+   {
+    "type": "message",
+    "text": "Avete varcato la Porta del Destino."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "1. La Porta del Destino": "1. The Gate of Doom",
+   "Il Signore degli Stregoni non è morto: si è rifugiato sotto le rovine della città di Kalos. L'ingresso della sua fortezza è aperto e molte creature l'hanno varcato di recente. Attraversate i tunnel insidiosi e raggiungete la Porta del Destino. Il nemico ha avuto molti giorni per prepararvi il benvenuto.": "The Witch Lord is not dead: he has taken refuge beneath the ruins of the city of Kalos. The entrance to his fortress is open and many creatures have passed through it recently. Cross the treacherous tunnels and reach the Gate of Doom. The enemy has had many days to prepare your welcome.",
+   "Un'imboscata! I mostri delle quattro stanze erano stati avvertiti: tutte le loro porte si spalancano insieme.": "An ambush! The monsters of the four rooms had been warned: all their doors burst open together.",
+   "Nel forziere ci sono 200 monete d'oro.": "The chest holds 200 gold coins.",
+   "Sulla mensola del camino ci sono 2 buste di Polvere della Scomparsa (carta Artefatto), che possono essere divise tra 2 Eroi.": "On the mantelpiece there are 2 packets of Dust of Disappearance (Artifact card), which may be shared between 2 Heroes.",
+   "Avete varcato la Porta del Destino.": "You have passed through the Gate of Doom."
+  }
+ }
+}

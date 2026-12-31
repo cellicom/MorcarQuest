@@ -1,0 +1,429 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Città degli Schiavi 5: Il Laboratorio Segreto",
+ "description": "Trovate il laboratorio dello Stregone Grinlam (serve la Chiave d'Oro), distruggetelo e tornate alle scale.",
+ "wandering": "chaoswarrior",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "cupboard",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "table",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "bookcase",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "1-7",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "zombie",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fimir",
+   "at": "3-15",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fimir",
+   "at": "3-17",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "gargoyle",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "zombie",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "grinlam",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "chest",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chaoswarrior",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "rock",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "gargoyle",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "gargoyle",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "gargoyle",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "rock",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "pit",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "rock",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "skeleton",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chaoswarrior",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "skeleton",
+   "at": "13-14",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "skeleton",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "throne",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "zombie",
+   "at": "10-5",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-5",
+   "b": "2-5"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-17",
+   "b": "2-17"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "12-1",
+   "b": "12-2"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-18",
+   "b": "18-19"
+  },
+  {
+   "a": "18-21",
+   "b": "19-21"
+  },
+  {
+   "secret": true,
+   "a": "5-23",
+   "b": "6-23"
+  }
+ ],
+ "searches": [
+  "5-11",
+  "14-16",
+  "14-19",
+  "5-19",
+  "15-2",
+  "14-2"
+ ],
+ "events": {
+  "find@5-11": [
+   {
+    "type": "message",
+    "text": "Chi apre lo scrigno è attaccato alle spalle da un mostro errante. Lo scrigno è vuoto."
+   }
+  ],
+  "find@14-16": [
+   {
+    "type": "message",
+    "text": "Vecchi libri e i resti di un pasto puzzolente: niente di utile."
+   }
+  ],
+  "find@14-19": [
+   {
+    "type": "message",
+    "text": "Carne secca per gli Orchi: chi la mangia perde 1 Punto Corpo, tranne il Nano."
+   }
+  ],
+  "find@5-19": [
+   {
+    "type": "message",
+    "text": "Un libro nero maledetto: chi lo apre resta a guardarlo per 10 turni, senza muovere né agire (si difende con 2 dadi)."
+   }
+  ],
+  "find@15-2": [
+   {
+    "type": "message",
+    "text": "Armi dell'esercito di Morcar: chi cerca ne sceglie una dalla scheda dell'Armeria."
+   }
+  ],
+  "find@14-2": [
+   {
+    "type": "message",
+    "text": "L'armadio è una trappola: chi lo apre è attaccato da un mostro errante."
+   }
+  ],
+  "reveal@6-23": [
+   {
+    "type": "message",
+    "text": "La porta segreta di questa stanza si apre solo con la Chiave d'Oro della missione 2."
+   }
+  ],
+  "reveal@4-24": [
+   {
+    "type": "message",
+    "text": "Grinlam lancia Palla di Fuoco, Tempesta di Fuoco, Sonno ed Evoca Pelleverde."
+   }
+  ],
+  "defeated@4-24": [
+   {
+    "type": "message",
+    "text": "Grinlam è sconfitto e il laboratorio distrutto."
+   }
+  ],
+  "end@2-2": [
+   {
+    "type": "message",
+    "text": "Festeggiate con i cittadini."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "grinlam": {
+   "kind": "monster",
+   "name": "Grinlam",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 9,
+   "atk": 3,
+   "def": 6,
+   "hp": 4,
+   "mp": 7
+  }
+ },
+ "translations": {
+  "en": {
+   "La Città degli Schiavi 5: Il Laboratorio Segreto": "The City of Slaves 5: The Secret Laboratory",
+   "Trovate il laboratorio dello Stregone Grinlam (serve la Chiave d'Oro), distruggetelo e tornate alle scale.": "Find the laboratory of the sorcerer Grinlam (the Golden Key is needed), destroy it and return to the stairway.",
+   "Chi apre lo scrigno è attaccato alle spalle da un mostro errante. Lo scrigno è vuoto.": "Whoever opens the casket is attacked from behind by a wandering monster. The casket is empty.",
+   "Vecchi libri e i resti di un pasto puzzolente: niente di utile.": "Old books and the remains of a stinking meal: nothing useful.",
+   "Carne secca per gli Orchi: chi la mangia perde 1 Punto Corpo, tranne il Nano.": "Dried meat for the Orcs: whoever eats it loses 1 Body Point, except the Dwarf.",
+   "Un libro nero maledetto: chi lo apre resta a guardarlo per 10 turni, senza muovere né agire (si difende con 2 dadi).": "A cursed black book: whoever opens it stays gazing at it for 10 turns, without moving or acting (defends with 2 dice).",
+   "Armi dell'esercito di Morcar: chi cerca ne sceglie una dalla scheda dell'Armeria.": "Weapons of Morcar's army: whoever searches chooses one from the Armoury sheet.",
+   "L'armadio è una trappola: chi lo apre è attaccato da un mostro errante.": "The cupboard is a trap: whoever opens it is attacked by a wandering monster.",
+   "La porta segreta di questa stanza si apre solo con la Chiave d'Oro della missione 2.": "The secret door of this room opens only with the Golden Key from quest 2.",
+   "Grinlam lancia Palla di Fuoco, Tempesta di Fuoco, Sonno ed Evoca Pelleverde.": "Grinlam casts Ball of Flame, Fire of Wrath, Sleep and Summon Greenskins.",
+   "Grinlam è sconfitto e il laboratorio distrutto.": "Grinlam is defeated and the laboratory destroyed.",
+   "Festeggiate con i cittadini.": "Celebrate with the townsfolk.",
+   "Grinlam": "Grinlam"
+  }
+ }
+}

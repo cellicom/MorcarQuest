@@ -1,0 +1,439 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. Il Labirinto di Terrellia (solo Elfo)",
+ "description": "Missione in solitaria per l'Elfo, che può scegliere 3 degli 8 incantesimi elfici. Prova finale: attraversate il labirinto, trovate un libro d'oro e tornate alla porta di ferro. In questa missione non si usano le carte tesoro e non ci sono mostri erranti.",
+ "wandering": "",
+ "start": "1-13",
+ "exit": "1-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "sorcererstable",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "11-7",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "11-9",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "zombie",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fimir",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chest",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "zombie",
+   "at": "7-18",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "zombie",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "trapdoor",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "giantwolf",
+   "at": "10-12",
+   "rot": 90
+  },
+  {
+   "id": "p24",
+   "type": "spear",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "10-19",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "fimir",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "mummy",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "throne",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "goblin",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block2",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "giantwolf",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chest",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "pit",
+   "at": "16-12",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "fimir",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block2",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "trapdoor",
+   "at": "7-11",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-14",
+   "b": "3-15"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "7-9",
+   "b": "7-10"
+  },
+  {
+   "a": "8-10",
+   "b": "8-11"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "secret": true,
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "secret": true,
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "secret": true,
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "secret": true,
+   "a": "13-15",
+   "b": "14-15"
+  },
+  {
+   "secret": true,
+   "a": "16-14",
+   "b": "16-15"
+  }
+ ],
+ "searches": [
+  "5-15",
+  "5-7",
+  "14-6",
+  "11-7",
+  "16-10"
+ ],
+ "events": {
+  "reveal@8-19": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@10-12": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@7-11": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "find@5-15": [
+   {
+    "type": "message",
+    "text": "Sul tavolo c'è un biglietto: «Non tutto è come sembra»."
+   }
+  ],
+  "find@5-7": [
+   {
+    "type": "message",
+    "text": "Ago avvelenato! Se non era disinnescato, l'Elfo perde 1 Punto Corpo. Nel forziere ci sono 200 monete d'oro."
+   }
+  ],
+  "find@14-6": [
+   {
+    "type": "message",
+    "text": "In uno scomparto segreto della libreria c'è una Pozione di Guarigione (fino a 4 Punti Corpo)."
+   }
+  ],
+  "find@11-7": [
+   {
+    "type": "message",
+    "text": "Nella libreria c'è il libro d'oro. Il libro si piega in avanti, la libreria si muove e rivela una porta segreta."
+   },
+   {
+    "type": "revealDoor",
+    "door": "12-7|12-8",
+    "open": false
+   }
+  ],
+  "reveal@11-9": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera una scritta dice «Scegli uno»: l'Elfo che vi si avvicina può prendere una qualsiasi arma dell'equipaggiamento base."
+   }
+  ],
+  "find@16-10": [
+   {
+    "type": "message",
+    "text": "Trappola esplosiva! Se non era disinnescata, l'Elfo perde 2 Punti Corpo. Nel forziere ci sono 300 monete d'oro."
+   }
+  ],
+  "end@1-13": [
+   {
+    "type": "message",
+    "text": "Se l'Elfo ha il libro d'oro, la prova è superata."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "3. Il Labirinto di Terrellia (solo Elfo)": "3. Terrellia's Labyrinth (Elf only)",
+   "Missione in solitaria per l'Elfo, che può scegliere 3 degli 8 incantesimi elfici. Prova finale: attraversate il labirinto, trovate un libro d'oro e tornate alla porta di ferro. In questa missione non si usano le carte tesoro e non ci sono mostri erranti.": "A solo quest for the Elf, who may choose 3 of the 8 elven spells. The final trial: cross the labyrinth, find a golden book and return to the iron door. No treasure cards are used in this quest and there are no wandering monsters.",
+   "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo.": "Pit traps linked by a tunnel: a Hero or monster that steps onto one passes at once to the other and their turn ends. The tunnel is dangerous: a Hero who goes through it rolls 1 die and on a skull loses 1 Body Point.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Sul tavolo c'è un biglietto: «Non tutto è come sembra».": "On the table there is a note: “Not everything is as it seems”.",
+   "Ago avvelenato! Se non era disinnescato, l'Elfo perde 1 Punto Corpo. Nel forziere ci sono 200 monete d'oro.": "Poisoned needle! If it was not disarmed, the Elf loses 1 Body Point. The chest holds 200 gold coins.",
+   "In uno scomparto segreto della libreria c'è una Pozione di Guarigione (fino a 4 Punti Corpo).": "In a secret compartment of the bookcase there is a Potion of Healing (up to 4 Body Points).",
+   "Nella libreria c'è il libro d'oro. Il libro si piega in avanti, la libreria si muove e rivela una porta segreta.": "The golden book is in the bookcase. The book tips forward, the bookcase moves and reveals a secret door.",
+   "Sulla rastrelliera una scritta dice «Scegli uno»: l'Elfo che vi si avvicina può prendere una qualsiasi arma dell'equipaggiamento base.": "Writing on the rack says “Choose one”: an Elf who comes near may take any weapon from the basic equipment.",
+   "Trappola esplosiva! Se non era disinnescata, l'Elfo perde 2 Punti Corpo. Nel forziere ci sono 300 monete d'oro.": "Explosive trap! If it was not disarmed, the Elf loses 2 Body Points. The chest holds 300 gold coins.",
+   "Se l'Elfo ha il libro d'oro, la prova è superata.": "If the Elf has the golden book, the trial is passed."
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "14. La Battaglia Finale",
+ "description": "Con le armi leggendarie tornate al Castello del Terrore e uccidete Grimdead prima che il suo potere cresca ancora.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-5",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "6-22",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "tomb",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fimir",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "zombie",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "gargoyle",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "mummy",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block2",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "throne",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block2",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "pit",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "grimdead",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "18-14",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "pit",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "locked": true,
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "secret": true,
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "secret": true,
+   "a": "6-12",
+   "b": "7-12"
+  },
+  {
+   "secret": true,
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "secret": true,
+   "a": "18-7",
+   "b": "19-7"
+  }
+ ],
+ "searches": [
+  "18-21"
+ ],
+ "events": {
+  "reveal@11-2": [
+   {
+    "type": "message",
+    "text": "La tomba del Dio del Caos è vuota."
+   }
+  ],
+  "reveal@16-18": [
+   {
+    "type": "message",
+    "text": "«Voi folli, credete che dei mortali possano danneggiare un dio?» Grimdead è immune a tutto, tranne agli Artefatti Leggendari usati in ordine (Ascia del Fuoco, Arco del Gelo, Spada d'Argento), con almeno 2 danni ciascuno; se la sequenza si interrompe resta immune. Dopo una sequenza riuscita usa Fuga: riappare nella sala centrale (casella E) e attacca due volte per turno. Dopo due sequenze è sconfitto."
+   }
+  ],
+  "find@18-21": [
+   {
+    "type": "message",
+    "text": "Nell'angolo c'è una chiave: apre la sala centrale."
+   }
+  ],
+  "reveal@10-10": [
+   {
+    "type": "message",
+    "text": "Questa porta si apre solo con la chiave della stanza C."
+   }
+  ],
+  "end@15-2": [
+   {
+    "type": "message",
+    "text": "Se Grimdead è svanito in uno sbuffo di fumo nero, avete salvato il mondo: 500 monete d'oro a testa dai signori dell'Oriente."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "grimdead": {
+   "kind": "monster",
+   "name": "Grimdead",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 4,
+   "hp": 6,
+   "mp": 5
+  }
+ },
+ "translations": {
+  "en": {
+   "14. La Battaglia Finale": "14. The Final Battle",
+   "Con le armi leggendarie tornate al Castello del Terrore e uccidete Grimdead prima che il suo potere cresca ancora.": "With the legendary weapons, return to the Castle of Terror and kill Grimdead before his power grows any further.",
+   "La tomba del Dio del Caos è vuota.": "The tomb of the God of Chaos is empty.",
+   "«Voi folli, credete che dei mortali possano danneggiare un dio?» Grimdead è immune a tutto, tranne agli Artefatti Leggendari usati in ordine (Ascia del Fuoco, Arco del Gelo, Spada d'Argento), con almeno 2 danni ciascuno; se la sequenza si interrompe resta immune. Dopo una sequenza riuscita usa Fuga: riappare nella sala centrale (casella E) e attacca due volte per turno. Dopo due sequenze è sconfitto.": "“Fools, do you believe mortals can harm a god?” Grimdead is immune to everything except the Legendary Artifacts used in order (Axe of Fire, Bow of Frost, Silver Sword), each dealing at least 2 damage; if the sequence is broken he remains immune. After a successful sequence he uses Escape: he reappears in the central room (square E) and attacks twice per turn. After two sequences he is defeated.",
+   "Nell'angolo c'è una chiave: apre la sala centrale.": "In the corner there is a key: it opens the central room.",
+   "Questa porta si apre solo con la chiave della stanza C.": "This door opens only with the key from room C.",
+   "Se Grimdead è svanito in uno sbuffo di fumo nero, avete salvato il mondo: 500 monete d'oro a testa dai signori dell'Oriente.": "If Grimdead has vanished in a puff of black smoke, you have saved the world: 500 gold coins each from the lords of the East.",
+   "Grimdead": "Grimdead"
+  }
+ }
+}

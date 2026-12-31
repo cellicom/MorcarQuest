@@ -1,0 +1,459 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. Passo Xanon (solo Barbaro)",
+ "description": "Prima di tre prove in solitaria per il Barbaro. I servitori dell'Orrore Ghiacciato hanno invaso la fortezza del passo Xanon. Entrate dalla porta di ferro e trovate la porta di legno che porta dall'altra parte.",
+ "wandering": "skeleton",
+ "start": "10-1",
+ "exit": "1-18",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "slipperyice6",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "6-7",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "alchemistsbench",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "tomb",
+   "at": "6-24",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "stalactite",
+   "at": "1-21",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "icegremlin",
+   "at": "1-22",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "mummy",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "pit",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "iceaxe",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "yeti",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "iceaxe",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "polarbear",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "stalactite",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "fimir",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "wmtrap",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "stalactite",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "stalactite",
+   "at": "8-21",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "wmtrap",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chest",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "zombie",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "13-12",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "14-5",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "14-9",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "crossbowman",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "icegremlin",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "11-7",
+   "b": "11-8"
+  },
+  {
+   "a": "13-5",
+   "b": "13-6"
+  },
+  {
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "17-12",
+   "b": "17-13"
+  },
+  {
+   "a": "18-5",
+   "b": "18-6"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "6-18"
+  }
+ ],
+ "searches": [
+  "12-2",
+  "6-24",
+  "2-15"
+ ],
+ "events": {
+  "reveal@3-11": [
+   {
+    "type": "message",
+    "text": "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti."
+   }
+  ],
+  "reveal@4-16": [
+   {
+    "type": "message",
+    "text": "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi."
+   }
+  ],
+  "reveal@1-22": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@18-26": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@8-10": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@10-26": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "traps@1-21": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@7-20": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@8-19": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@8-21": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@3-8": [
+   {
+    "type": "message",
+    "text": "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata."
+   }
+  ],
+  "traps@4-8": [
+   {
+    "type": "message",
+    "text": "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata."
+   }
+  ],
+  "reveal@14-11": [
+   {
+    "type": "message",
+    "text": "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono."
+   }
+  ],
+  "reveal@18-12": [
+   {
+    "type": "message",
+    "text": "Il Balestriere non si muove, ma tira al Barbaro a ogni turno di Morcar. Se il Barbaro lo raggiunge e lo attacca, si arrende, gli offre la balestra in cambio della vita e scappa: aggiungete la balestra alla scheda."
+   }
+  ],
+  "find@12-2": [
+   {
+    "type": "message",
+    "text": "Nella cassa ci sono 75 monete d'oro."
+   }
+  ],
+  "find@6-24": [
+   {
+    "type": "message",
+    "text": "Nella tomba c'è uno scudo."
+   }
+  ],
+  "find@2-15": [
+   {
+    "type": "message",
+    "text": "Nella rastrelliera c'è una Spada Lunga."
+   }
+  ],
+  "end@1-18": [
+   {
+    "type": "message",
+    "text": "Il Barbaro ha attraversato il passo Xanon."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "1. Passo Xanon (solo Barbaro)": "1. Xanon Pass (Barbarian only)",
+   "Prima di tre prove in solitaria per il Barbaro. I servitori dell'Orrore Ghiacciato hanno invaso la fortezza del passo Xanon. Entrate dalla porta di ferro e trovate la porta di legno che porta dall'altra parte.": "The first of three solo trials for the Barbarian. The servants of the Frozen Horror have overrun the fortress of Xanon Pass. Enter by the iron door and find the wooden door that leads to the other side.",
+   "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti.": "Yeti: if its attack takes at least 1 Body Point, it seizes the Hero in a bear hug. On each of Morcar's turns the Hero loses 1 Body Point unless they roll a white shield. Neither of them moves or attacks anything else until the Hero dies or their companions kill the Yeti.",
+   "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi.": "Polar war bear: attacks twice with 3 dice (paw and spiked mace), against the same Hero or two different ones.",
+   "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano.": "Ice Gremlin: on Morcar's turn it either attacks or steals an item from a Hero (not the armour, shield or weapon in use) and runs off. If at the start of Morcar's next turn no Hero can see it, it has escaped: cross off the item. If they kill it first, they get it back.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo.": "Icicle: unless disarmed, it falls on the first Hero to enter the square: 1 Body Point.",
+   "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata.": "Swinging axe: whoever enters the square rolls 2 dice and loses 1 Body Point for each skull, with no defence. It keeps striking until disarmed.",
+   "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono.": "Ice slab: for every square entered, the Hero rolls 1 die. On a white shield they fall and their turn ends: while down they neither act nor defend until their next turn. Monsters are not affected.",
+   "Il Balestriere non si muove, ma tira al Barbaro a ogni turno di Morcar. Se il Barbaro lo raggiunge e lo attacca, si arrende, gli offre la balestra in cambio della vita e scappa: aggiungete la balestra alla scheda.": "The Crossbowman does not move, but shoots at the Barbarian on each of Morcar's turns. If the Barbarian reaches and attacks him, he surrenders, offers his crossbow in exchange for his life and flees: add the crossbow to the character sheet.",
+   "Nella cassa ci sono 75 monete d'oro.": "The chest holds 75 gold coins.",
+   "Nella tomba c'è uno scudo.": "There is a shield in the tomb.",
+   "Nella rastrelliera c'è una Spada Lunga.": "There is a Longsword on the rack.",
+   "Il Barbaro ha attraversato il passo Xanon.": "The Barbarian has crossed Xanon Pass."
+  }
+ }
+}

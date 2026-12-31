@@ -1,0 +1,381 @@
+{
+ "version": 2,
+ "name": "4. L'Oro del Principe Magnus",
+ "description": "Tre forzieri destinati al Re sono stati rubati da una banda di orchi delle Montagne Oscure, guidata da Gulthor, un guerriero del terrore. Riportate i forzieri con tutto l'oro: la ricompensa è di 240 monete.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-20",
+   "rot": 180
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block2",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "cupboard",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "torturetable",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fireplace",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chest",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chest",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "table",
+   "at": "15-2",
+   "rot": 90
+  },
+  {
+   "id": "p20",
+   "type": "spear",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "spear",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "pit",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "18-5",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "8-9",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "9-22",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "gulthor",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "fimir",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "orc",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "goblin",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "orc",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "orc",
+   "at": "19-3",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-6",
+   "b": "5-6"
+  },
+  {
+   "a": "6-10",
+   "b": "7-10"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "9-6",
+   "b": "10-6"
+  },
+  {
+   "a": "9-22",
+   "b": "10-22"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "18-21",
+   "b": "18-22"
+  },
+  {
+   "a": "18-2",
+   "b": "19-2"
+  },
+  {
+   "a": "18-24",
+   "b": "19-24"
+  },
+  {
+   "secret": true,
+   "a": "3-12",
+   "b": "3-13"
+  }
+ ],
+ "searches": [
+  "12-11"
+ ],
+ "events": {
+  "find@12-11": [
+   {
+    "type": "message",
+    "text": "I tre forzieri col sigillo del principe: sono chiusi a chiave e contengono 250 monete e oggetti di valore, che non potete tenere. Ogni eroe può portarne uno solo e, finché lo porta, muove con 1 solo dado rosso."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "gulthor": {
+   "kind": "monster",
+   "name": "Gulthor",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 4,
+   "hp": 3,
+   "mp": 3,
+   "def": 4
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "4. L'Oro del Principe Magnus": "4. Prince Magnus' Gold",
+   "Tre forzieri destinati al Re sono stati rubati da una banda di orchi delle Montagne Oscure, guidata da Gulthor, un guerriero del terrore. Riportate i forzieri con tutto l'oro: la ricompensa è di 240 monete.": "Three chests meant for the King have been stolen by a band of orcs from the Black Mountains, led by Gulthor, a Chaos Warrior. Bring back the chests with all the gold: the reward is 240 coins.",
+   "I tre forzieri col sigillo del principe: sono chiusi a chiave e contengono 250 monete e oggetti di valore, che non potete tenere. Ogni eroe può portarne uno solo e, finché lo porta, muove con 1 solo dado rosso.": "The three chests bearing the prince's seal: they are locked and hold 250 coins and valuables, which you may not keep. Each hero may carry only one and, while carrying it, moves with only 1 red die.",
+   "Gulthor": "Gulthor"
+  }
+ }
+}

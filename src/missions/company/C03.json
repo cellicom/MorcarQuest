@@ -1,0 +1,741 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. La Compagnia della Morte - Mappa 4",
+ "description": "Entrate dalla porta a sinistra e raggiungete la porta in alto, che conduce alla mappa 3, il covo di Hinsgrim. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.",
+ "wandering": "doomguard",
+ "start": "13-1",
+ "entries": [
+  "1-1",
+  "1-4",
+  "1-8",
+  "1-14",
+  "1-20",
+  "1-26",
+  "7-1",
+  "13-1",
+  "17-1",
+  "19-1"
+ ],
+ "neighbours": {
+  "left": "2. La Compagnia della Morte - Mappa 2",
+  "up": "4. La Compagnia della Morte - Mappa 3"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "3-20",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "6-6",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "7-18",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "7-21",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "torturetable",
+   "at": "7-22",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "10-11",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "cupboard",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "cupboard",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "tomb",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "sorcererstable",
+   "at": "15-6",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "doomguard",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "doomguard",
+   "at": "1-16",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "1-17",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "fimir",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "throne",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "doomguard",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "gargoyle",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "gargoyle",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chest",
+   "at": "5-25",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "goblin",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "pit",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "fimir",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chest",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "doomguard",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chest",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "fimir",
+   "at": "13-5",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "chest",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "doomguard",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "zombie",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "mummy",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "orc",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "fimir",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "fimir",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "orc",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "mummy",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "orc",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "pit",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "pit",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "pit",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "doomguard",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "block",
+   "at": "18-1",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "zombie",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "block",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "orc",
+   "at": "19-14",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "deathsword",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "deathhalberd",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "deathscout",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "deathcrossbow",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "deathsword",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "deathhalberd",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "deathscout",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "deathcrossbow",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "deathsword",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "deathhalberd",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "deathscout",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "deathcrossbow",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "deathsword",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "deathhalberd",
+   "at": "14-22",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "deathcrossbow",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "deathcrossbow",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "deathcrossbow",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p86",
+   "type": "deathcrossbow",
+   "at": "18-17",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-11",
+   "b": "8-11"
+  },
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "16-25",
+   "b": "16-26"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "secret": true,
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "secret": true,
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "secret": true,
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "secret": true,
+   "a": "6-10",
+   "b": "7-10"
+  }
+ ],
+ "searches": [
+  "13-9",
+  "12-9",
+  "11-9",
+  "8-7",
+  "5-25"
+ ],
+ "events": {
+  "reveal@1-13": [
+   {
+    "type": "message",
+    "text": "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra)."
+   }
+  ],
+  "find@13-9": [
+   {
+    "type": "message",
+    "text": "Forziere con trappola (si scopre cercando trappole): chi lo apre perde 1 Punto Corpo."
+   }
+  ],
+  "find@12-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "find@11-9": [
+   {
+    "type": "message",
+    "text": "Forziere con una trappola che non si può scoprire: chi lo apre perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Tempio della Conoscenza: uccisi tutti i mostri, l'Elfo o il Mago può meditare (nel suo turno non fa altro). Tira 1d6: se è pari o inferiore ai suoi Punti Mente recupera tutti gli incantesimi, altrimenti perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@16-16": [
+   {
+    "type": "message",
+    "text": "Tutti i Guerrieri della Compagnia della Morte di questa stanza sono armati di balestra."
+   }
+  ],
+  "find@8-7": [
+   {
+    "type": "message",
+    "text": "Nella libreria c'è una Pozione di Guarigione (fino a 4 Punti Corpo)."
+   }
+  ],
+  "find@5-25": [
+   {
+    "type": "message",
+    "text": "Trappola! Dal coperchio scattano tre dardi: tirate 3 dadi da combattimento, 1 Punto Corpo per ogni teschio."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "3. La Compagnia della Morte - Mappa 4": "3. The Company of Death - Map 4",
+   "Entrate dalla porta a sinistra e raggiungete la porta in alto, che conduce alla mappa 3, il covo di Hinsgrim. Tra una mappa e l'altra gli Eroi non recuperano Punti Corpo e Mente né incantesimi, ma tengono pozioni e tesori. I mostri non attraversano mai la porta; tornando in una mappa già giocata sono di nuovo tutti al loro posto.": "Enter by the door on the left and reach the door at the top, which leads to map 3, Hinsgrim's lair. Between one map and another the Heroes do not recover Body and Mind Points or spells, but keep potions and treasures. Monsters never go through the door; on returning to a map already played they are all back in place.",
+   "Guerrieri della Compagnia della Morte e Guardie del Destino: se in difesa tirano anche un solo scudo nero, parano tutti i teschi. Quando Morcar piazza un guerriero può armarlo come vuole (spada, alabarda, esploratore, balestra).": "Warriors of the Company of Death and Guards of Doom: if they roll even a single black shield in defence, they block all the skulls. When Morcar places a warrior, it may be armed as Morcar wishes (sword, halberd, scout, crossbow).",
+   "Forziere con trappola (si scopre cercando trappole): chi lo apre perde 1 Punto Corpo.": "Trapped chest (found by searching for traps): whoever opens it loses 1 Body Point.",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Forziere con una trappola che non si può scoprire: chi lo apre perde 1 Punto Corpo.": "Chest with a trap that cannot be found: whoever opens it loses 1 Body Point.",
+   "Tempio della Conoscenza: uccisi tutti i mostri, l'Elfo o il Mago può meditare (nel suo turno non fa altro). Tira 1d6: se è pari o inferiore ai suoi Punti Mente recupera tutti gli incantesimi, altrimenti perde 1 Punto Corpo.": "Temple of Knowledge: once all monsters are dead, the Elf or the Wizard may meditate (doing nothing else that turn). Roll 1d6: if it is equal to or lower than their Mind Points they recover all their spells, otherwise they lose 1 Body Point.",
+   "Tutti i Guerrieri della Compagnia della Morte di questa stanza sono armati di balestra.": "All the Warriors of the Company of Death in this room are armed with crossbows.",
+   "Nella libreria c'è una Pozione di Guarigione (fino a 4 Punti Corpo).": "In the bookcase there is a Potion of Healing (up to 4 Body Points).",
+   "Trappola! Dal coperchio scattano tre dardi: tirate 3 dadi da combattimento, 1 Punto Corpo per ogni teschio.": "Trap! Three darts shoot from the lid: roll 3 combat dice, 1 Body Point for each skull."
+  }
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Città degli Schiavi 3: La Formula Segreta",
+ "description": "Trovate la formula per forgiare il Maktrom, distruggetela e tornate alle scale.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-24",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "torturetable",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "fireplace",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "gargoyle",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fimir",
+   "at": "1-20",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "3-14",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chest",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "4-26",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chaoswarrior",
+   "at": "5-25",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "6-23",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "fimir",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "9-3",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "spear",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "pit",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chest",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "spear",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "rock",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "throne",
+   "at": "16-21",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "rock",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "19-21",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  }
+ ],
+ "searches": [
+  "13-20",
+  "5-19",
+  "6-10",
+  "4-7",
+  "2-2"
+ ],
+ "events": {
+  "find@13-20": [
+   {
+    "type": "message",
+    "text": "Nello scrigno un anello maledetto: chi lo indossa attacca con 1 dado in meno e non può toglierlo (un mago in città lo rimuove per 200 monete)."
+   }
+  ],
+  "find@5-19": [
+   {
+    "type": "message",
+    "text": "Vecchie armi senza alcun valore."
+   }
+  ],
+  "find@6-10": [
+   {
+    "type": "message",
+    "text": "Cercando trappole o porte segrete si trova, nel doppio fondo dell'armadio, un passaggio che riporta alla scala di partenza."
+   }
+  ],
+  "find@4-7": [
+   {
+    "type": "message",
+    "text": "Libri sulla vita di Morcar: i primi due Eroi che cercano tesori trovano una pergamena magica a caso."
+   }
+  ],
+  "find@2-2": [
+   {
+    "type": "message",
+    "text": "Sul banco, arrotolate con un nastro nero, ci sono le parti della formula: distruggetele."
+   }
+  ],
+  "end@15-24": [
+   {
+    "type": "message",
+    "text": "La formula è distrutta."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "La Città degli Schiavi 3: La Formula Segreta": "The City of Slaves 3: The Secret Formula",
+   "Trovate la formula per forgiare il Maktrom, distruggetela e tornate alle scale.": "Find the formula for forging Maktrom, destroy it and return to the stairway.",
+   "Nello scrigno un anello maledetto: chi lo indossa attacca con 1 dado in meno e non può toglierlo (un mago in città lo rimuove per 200 monete).": "In the casket there is a cursed ring: whoever wears it attacks with 1 die fewer and cannot take it off (a wizard in the city removes it for 200 coins).",
+   "Vecchie armi senza alcun valore.": "Old weapons of no value at all.",
+   "Cercando trappole o porte segrete si trova, nel doppio fondo dell'armadio, un passaggio che riporta alla scala di partenza.": "When searching for traps or secret doors you find, in the false bottom of the cupboard, a passage that leads back to the starting stairway.",
+   "Libri sulla vita di Morcar: i primi due Eroi che cercano tesori trovano una pergamena magica a caso.": "Books on the life of Morcar: the first two Heroes to search for treasure find a random magic scroll.",
+   "Sul banco, arrotolate con un nastro nero, ci sono le parti della formula: distruggetele.": "On the bench, rolled up with a black ribbon, are the parts of the formula: destroy them.",
+   "La formula è distrutta.": "The formula is destroyed."
+  }
+ }
+}

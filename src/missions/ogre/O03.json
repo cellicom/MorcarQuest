@@ -1,0 +1,655 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. La Tana dell'Orda degli Orchi",
+ "description": "Per raggiungere il cuore della fortezza attraversate questo covo senza dare l'allarme, o dovrete sconfiggere un intero esercito.",
+ "wandering": "orc",
+ "start": "1-13",
+ "exit": "19-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "battleroom",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "cupboard",
+   "at": "7-9",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "torturetable",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "sorcererstable",
+   "at": "15-15",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "swingingblade",
+   "at": "15-5",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "swingingblade",
+   "at": "16-5",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "swingingblade",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "swingingblade",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "swingingaxe",
+   "at": "4-1",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "mummy",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "mummy",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "fimir",
+   "at": "6-9",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chest",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "ogrewarrior",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "fimir",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "ogrewarrior",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chaoswarrior",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chest",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "chest",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "ogrewarrior",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "11-20",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "tograk",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "14-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "goblin",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "goblin",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "chaoswarrior",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mummy",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "zombie",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "block",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "goblin",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "swingingaxe",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "deeppit",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "orc",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "deeppit",
+   "at": "16-12",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "nexrael",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "zombie",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "deeppit",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "spear",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "gargoyle",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "ogrewarrior",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "swingingaxe",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "chaoswarrior",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "mummy",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "rock",
+   "at": "17-25",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "spear",
+   "at": "18-4",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "chaoswarrior",
+   "at": "18-5",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "ogrechampion",
+   "at": "18-12",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "skeleton",
+   "at": "18-19",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "skeleton",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "skeleton",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "block",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "8-5",
+   "b": "8-6"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-21",
+   "b": "11-21"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "a": "14-12",
+   "b": "14-13"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-9",
+   "b": "18-10"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "secret": true,
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "secret": true,
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "secret": true,
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "secret": true,
+   "a": "17-25",
+   "b": "17-26"
+  }
+ ],
+ "searches": [
+  "6-11",
+  "11-8"
+ ],
+ "events": {
+  "reveal@7-4": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@8-13": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@11-11": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@17-4": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@18-12": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@7-14": [
+   {
+    "type": "message",
+    "text": "Ogni volta che ci sono Eroi in questi corridoi, nel turno di Morcar tirate 1 dado: con 1-2 i mostri della sala centrale si attivano e le porte si aprono."
+   }
+  ],
+  "reveal@12-10": [
+   {
+    "type": "message",
+    "text": "Ogni volta che ci sono Eroi in questi corridoi, nel turno di Morcar tirate 1 dado: con 1-2 i mostri della sala centrale si attivano e le porte si aprono."
+   }
+  ],
+  "reveal@12-21": [
+   {
+    "type": "message",
+    "text": "La camera di Tograk, comandante delle forze degli Ogre."
+   }
+  ],
+  "reveal@16-17": [
+   {
+    "type": "message",
+    "text": "La camera di Nexrael, apprendista Stregone del Caos: usa l'Attacco Mentale (4 gettoni)."
+   }
+  ],
+  "find@6-11": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 200 monete d'oro."
+   }
+  ],
+  "find@11-8": [
+   {
+    "type": "message",
+    "text": "Primo scrigno: 400 monete d'oro. Il secondo ha una trappola a lancia e contiene 500 monete d'oro."
+   }
+  ],
+  "end@19-13": [
+   {
+    "type": "message",
+    "text": "Avete attraversato la tana senza farvi travolgere."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "tograk": {
+   "kind": "monster",
+   "name": "Tograk",
+   "img": "OgreChieftain.png",
+   "boss": true,
+   "move": 4,
+   "atk": 6,
+   "def": 6,
+   "hp": 10,
+   "mp": 2
+  },
+  "nexrael": {
+   "kind": "monster",
+   "name": "Nexrael",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 3,
+   "def": 4,
+   "hp": 5,
+   "mp": 5
+  }
+ },
+ "translations": {
+  "en": {
+   "3. La Tana dell'Orda degli Orchi": "3. The Den of the Orc Horde",
+   "Per raggiungere il cuore della fortezza attraversate questo covo senza dare l'allarme, o dovrete sconfiggere un intero esercito.": "To reach the heart of the fortress, cross this den without raising the alarm, or you will have to defeat an entire army.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠ ▢▢▢☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "Ogni volta che ci sono Eroi in questi corridoi, nel turno di Morcar tirate 1 dado: con 1-2 i mostri della sala centrale si attivano e le porte si aprono.": "Whenever there are Heroes in these corridors, on Morcar's turn roll 1 die: on 1-2 the monsters of the central hall wake and the doors open.",
+   "La camera di Tograk, comandante delle forze degli Ogre.": "The chamber of Tograk, commander of the Ogre forces.",
+   "La camera di Nexrael, apprendista Stregone del Caos: usa l'Attacco Mentale (4 gettoni).": "The chamber of Nexrael, apprentice Chaos Sorcerer: uses Mind Attack (4 tokens).",
+   "Il forziere contiene 200 monete d'oro.": "The chest holds 200 gold coins.",
+   "Primo scrigno: 400 monete d'oro. Il secondo ha una trappola a lancia e contiene 500 monete d'oro.": "First casket: 400 gold coins. The second has a spear trap and holds 500 gold coins.",
+   "Avete attraversato la tana senza farvi travolgere.": "You have crossed the den without being overrun.",
+   "Tograk": "Tograk",
+   "Nexrael": "Nexrael"
+  }
+ }
+}

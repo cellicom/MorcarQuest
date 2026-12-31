@@ -1,0 +1,419 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Suono del Tuono (solo Barbaro)",
+ "description": "Gli Orchi di Stalac Tor hanno bruciato la sala della vostra tribù e rubato i tre tesori del Dio del Tuono. Vendicate vostro padre e riportateli all'ingresso del tumulo.",
+ "wandering": "orc",
+ "start": "1-13",
+ "exit": "1-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "weaponrack",
+   "at": "14-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "9-15",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "15-16",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "orc",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "spear",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chest",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "orc",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "rock",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "pit",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "9-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "rock",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chaoswarrior",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "balor",
+   "at": "16-15",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "spear",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chaoswarrior",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "grashlyg",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "balash",
+   "at": "6-20",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "6-25",
+   "b": "6-26"
+  },
+  {
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "9-21",
+   "b": "9-22"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "14-25",
+   "b": "14-26"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "secret": true,
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "secret": true,
+   "a": "6-12",
+   "b": "6-13"
+  },
+  {
+   "secret": true,
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "secret": true,
+   "a": "17-18",
+   "b": "17-19"
+  }
+ ],
+ "searches": [
+  "2-6",
+  "14-2"
+ ],
+ "events": {
+  "reveal@1-13": [
+   {
+    "type": "message",
+    "text": "Le due sentinelle conoscono la trappola della lancia accanto alla porta."
+   }
+  ],
+  "reveal@6-10": [
+   {
+    "type": "message",
+    "text": "Oltre la porta si sentono voci gutturali di Orchi e una voce profonda dall'eco metallica."
+   }
+  ],
+  "find@2-6": [
+   {
+    "type": "message",
+    "text": "Nella cassa c'è la Cintura del Dio del Tuono (carta artefatto), primo tesoro."
+   }
+  ],
+  "find@14-2": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera ci sono i Guanti del Dio del Tuono (carta artefatto), secondo tesoro."
+   }
+  ],
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "Aprire la porta risveglia Grashlyg, antico signore della guerra degli Orchi: attacca chiunque incontri, amico o nemico."
+   }
+  ],
+  "reveal@6-20": [
+   {
+    "type": "message",
+    "text": "Gli Orchi picchiano un mago prigioniero, Balash. Tenendoli occupati per 3 turni si riprende e si unisce a voi (ha ancora gli incantesimi di Acqua e Terra)."
+   }
+  ],
+  "reveal@16-8": [
+   {
+    "type": "message",
+    "text": "Orchi addormentati: ognuno si sveglia con un 6 a inizio turno, o subito se attaccato."
+   }
+  ],
+  "reveal@16-15": [
+   {
+    "type": "message",
+    "text": "Balor lo Stregone ha 3 incantesimi del Caos a caso. Sul tavolo c'è il Martello di Thor: lo solleva solo chi indossa i Guanti, e le sue folgori uccidono gli Orchi all'istante."
+   }
+  ],
+  "end@1-13": [
+   {
+    "type": "message",
+    "text": "Con Balor morto e i tre tesori, il Barbaro torna alla tribù ed è il nuovo capo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "grashlyg": {
+   "kind": "monster",
+   "name": "Grashlyg",
+   "img": "Mummy.png",
+   "boss": true,
+   "move": 4,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  },
+  "balor": {
+   "kind": "monster",
+   "name": "Balor",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 5,
+   "def": 4,
+   "hp": 4,
+   "mp": 4
+  },
+  "balash": {
+   "kind": "npc",
+   "name": "Balash, il Mago",
+   "img": "NpcMage.png",
+   "boss": false,
+   "move": 8,
+   "atk": 1,
+   "def": 2,
+   "hp": 4,
+   "mp": 6
+  }
+ },
+ "translations": {
+  "en": {
+   "Il Suono del Tuono (solo Barbaro)": "The Sound of Thunder (Barbarian only)",
+   "Gli Orchi di Stalac Tor hanno bruciato la sala della vostra tribù e rubato i tre tesori del Dio del Tuono. Vendicate vostro padre e riportateli all'ingresso del tumulo.": "The Orcs of Stalac Tor have burned your tribe's hall and stolen the three treasures of the Thunder God. Avenge your father and bring them back to the entrance of the barrow.",
+   "Le due sentinelle conoscono la trappola della lancia accanto alla porta.": "The two sentries know about the spear trap beside the door.",
+   "Oltre la porta si sentono voci gutturali di Orchi e una voce profonda dall'eco metallica.": "Beyond the door you hear guttural Orc voices and a deep voice with a metallic echo.",
+   "Nella cassa c'è la Cintura del Dio del Tuono (carta artefatto), primo tesoro.": "The chest holds the Belt of the Thunder God (artifact card), the first treasure.",
+   "Sulla rastrelliera ci sono i Guanti del Dio del Tuono (carta artefatto), secondo tesoro.": "On the rack are the Gauntlets of the Thunder God (artifact card), the second treasure.",
+   "Aprire la porta risveglia Grashlyg, antico signore della guerra degli Orchi: attacca chiunque incontri, amico o nemico.": "Opening the door wakes Grashlyg, an ancient Orc warlord: he attacks anyone he meets, friend or foe.",
+   "Gli Orchi picchiano un mago prigioniero, Balash. Tenendoli occupati per 3 turni si riprende e si unisce a voi (ha ancora gli incantesimi di Acqua e Terra).": "The Orcs are beating a captive wizard, Balash. Keep them busy for 3 turns and he recovers and joins you (he still has the spells of Water and Earth).",
+   "Orchi addormentati: ognuno si sveglia con un 6 a inizio turno, o subito se attaccato.": "Sleeping Orcs: each wakes on a 6 at the start of a turn, or at once if attacked.",
+   "Balor lo Stregone ha 3 incantesimi del Caos a caso. Sul tavolo c'è il Martello di Thor: lo solleva solo chi indossa i Guanti, e le sue folgori uccidono gli Orchi all'istante.": "Balor the Sorcerer has 3 random Chaos spells. On the table is Thor's Hammer: only the wearer of the Gauntlets can lift it, and its thunderbolts kill Orcs instantly.",
+   "Con Balor morto e i tre tesori, il Barbaro torna alla tribù ed è il nuovo capo.": "With Balor dead and the three treasures, the Barbarian returns to the tribe and is its new chief.",
+   "Grashlyg": "Grashlyg",
+   "Balor": "Balor",
+   "Balash, il Mago": "Balash, the Wizard"
+  }
+ }
+}

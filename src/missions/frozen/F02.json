@@ -1,0 +1,549 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "2. Addestramento su Ghiaccio (solo Barbaro)",
+ "description": "Il passo conduce a un avamposto dei servitori dell'Orrore Ghiacciato. Eliminate il loro luogotenente, il Guerriero del Caos Krag. La missione inizia e finisce all'ingresso della cava di ghiaccio.",
+ "wandering": "goblin",
+ "start": "16-3",
+ "exit": "16-3",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "icecave",
+   "at": "14-1",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "icevault3x4",
+   "at": "2-6",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "slipperyice3",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "icyriver8",
+   "at": "13-10",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "sorcererstable",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "fireplace",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "table",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "bookcase",
+   "at": "12-22",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "bookcase",
+   "at": "16-6",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "torturetable",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "wmtrap",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "spear",
+   "at": "2-23",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "2-25",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "mummy",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "yeti",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "3-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "iceaxe",
+   "at": "3-18",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "iceaxe",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "spear",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "spear",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "spear",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "krag",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "polarbear",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "icegremlin",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "icegremlin",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "stalactite",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "stalactite",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "fimir",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chest",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "icetunnela",
+   "at": "14-12",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "icetunnela",
+   "at": "14-25",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "goblin",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "wmtrap",
+   "at": "19-25",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "2-17",
+   "b": "2-18"
+  },
+  {
+   "a": "2-21",
+   "b": "2-22"
+  },
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "5-25",
+   "b": "6-25"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "8-17",
+   "b": "8-18"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "11-7",
+   "b": "11-8"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "secret": true,
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "secret": true,
+   "a": "16-9",
+   "b": "16-10"
+  }
+ ],
+ "searches": [
+  "13-9",
+  "8-7",
+  "2-25"
+ ],
+ "events": {
+  "reveal@3-11": [
+   {
+    "type": "message",
+    "text": "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti."
+   }
+  ],
+  "reveal@7-3": [
+   {
+    "type": "message",
+    "text": "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi."
+   }
+  ],
+  "reveal@7-20": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@8-19": [
+   {
+    "type": "message",
+    "text": "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano."
+   }
+  ],
+  "reveal@1-11": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@19-25": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@14-12": [
+   {
+    "type": "message",
+    "text": "Tunnel di ghiaccio: Eroe o mostro che mette piede su un ingresso passa subito sull'ingresso gemello (stessa lettera sulla mappa) e il suo turno finisce."
+   }
+  ],
+  "reveal@14-25": [
+   {
+    "type": "message",
+    "text": "Tunnel di ghiaccio: Eroe o mostro che mette piede su un ingresso passa subito sull'ingresso gemello (stessa lettera sulla mappa) e il suo turno finisce."
+   }
+  ],
+  "traps@11-7": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@12-6": [
+   {
+    "type": "message",
+    "text": "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo."
+   }
+  ],
+  "traps@3-18": [
+   {
+    "type": "message",
+    "text": "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata."
+   }
+  ],
+  "traps@3-19": [
+   {
+    "type": "message",
+    "text": "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata."
+   }
+  ],
+  "reveal@2-6": [
+   {
+    "type": "message",
+    "text": "Stanza ghiacciata: a ogni turno in cui un Eroe entra o resta qui tira 1 dado; con un teschio perde 1 Punto Corpo. I mostri non ne risentono."
+   }
+  ],
+  "reveal@4-10": [
+   {
+    "type": "message",
+    "text": "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono."
+   }
+  ],
+  "reveal@13-10": [
+   {
+    "type": "message",
+    "text": "Fiume ghiacciato: ogni casella conta doppio nel movimento. Entrando in una casella si tira 1 dado: con uno scudo bianco si perde 1 Punto Corpo. I mostri non ne risentono."
+   }
+  ],
+  "reveal@6-11": [
+   {
+    "type": "message",
+    "text": "Qui c'è Krag, il Guerriero del Caos."
+   }
+  ],
+  "find@13-9": [
+   {
+    "type": "message",
+    "text": "Questo scrigno è vuoto."
+   }
+  ],
+  "find@8-7": [
+   {
+    "type": "message",
+    "text": "Sul tavolo dell'alchimista c'è una Pozione di Calore."
+   }
+  ],
+  "find@2-25": [
+   {
+    "type": "message",
+    "text": "Nella cassa ci sono 120 monete d'oro."
+   }
+  ],
+  "defeated@6-11": [
+   {
+    "type": "message",
+    "text": "Krag è sconfitto! Tornate all'ingresso della cava."
+   }
+  ],
+  "end@16-3": [
+   {
+    "type": "message",
+    "text": "Il Barbaro lascia l'avamposto."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "krag": {
+   "kind": "monster",
+   "name": "Krag",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 5,
+   "def": 5,
+   "hp": 4,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "2. Addestramento su Ghiaccio (solo Barbaro)": "2. Training on Ice (Barbarian only)",
+   "Il passo conduce a un avamposto dei servitori dell'Orrore Ghiacciato. Eliminate il loro luogotenente, il Guerriero del Caos Krag. La missione inizia e finisce all'ingresso della cava di ghiaccio.": "The pass leads to an outpost of the servants of the Frozen Horror. Slay their lieutenant, the Chaos Warrior Krag. The quest begins and ends at the entrance to the ice cave.",
+   "Yeti: se il suo attacco toglie almeno 1 Punto Corpo, stringe l'Eroe in un abbraccio. A ogni turno di Morcar l'Eroe perde 1 Punto Corpo, se non tira uno scudo bianco. Nessuno dei due si muove o attacca altro, finché l'Eroe muore o i compagni uccidono lo Yeti.": "Yeti: if its attack takes at least 1 Body Point, it seizes the Hero in a bear hug. On each of Morcar's turns the Hero loses 1 Body Point unless they roll a white shield. Neither of them moves or attacks anything else until the Hero dies or their companions kill the Yeti.",
+   "Orso da guerra polare: attacca due volte con 3 dadi (zampa e mazza chiodata), contro lo stesso Eroe o contro due diversi.": "Polar war bear: attacks twice with 3 dice (paw and spiked mace), against the same Hero or two different ones.",
+   "Gremlin del Ghiaccio: nel turno di Morcar attacca oppure ruba a un Eroe un oggetto (non l'armatura, lo scudo o l'arma in uso) e scappa. Se all'inizio del turno successivo di Morcar nessun Eroe lo vede, è fuggito: cancellate l'oggetto. Se lo uccidono prima, lo recuperano.": "Ice Gremlin: on Morcar's turn it either attacks or steals an item from a Hero (not the armour, shield or weapon in use) and runs off. If at the start of Morcar's next turn no Hero can see it, it has escaped: cross off the item. If they kill it first, they get it back.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Tunnel di ghiaccio: Eroe o mostro che mette piede su un ingresso passa subito sull'ingresso gemello (stessa lettera sulla mappa) e il suo turno finisce.": "Ice tunnel: a Hero or monster that steps onto an entrance passes at once to its twin entrance (same letter on the map) and their turn ends.",
+   "Stalattite: se non viene disinnescata, cade sul primo Eroe che entra nella casella: 1 Punto Corpo.": "Icicle: unless disarmed, it falls on the first Hero to enter the square: 1 Body Point.",
+   "Ascia oscillante: chi entra nella casella tira 2 dadi e perde 1 Punto Corpo per ogni teschio, senza difesa. Continua a colpire finché non viene disinnescata.": "Swinging axe: whoever enters the square rolls 2 dice and loses 1 Body Point for each skull, with no defence. It keeps striking until disarmed.",
+   "Stanza ghiacciata: a ogni turno in cui un Eroe entra o resta qui tira 1 dado; con un teschio perde 1 Punto Corpo. I mostri non ne risentono.": "Frozen room: on every turn in which a Hero enters or stays here, they roll 1 die; on a skull they lose 1 Body Point. Monsters are not affected.",
+   "Lastra di ghiaccio: per ogni casella in cui entra, l'Eroe tira 1 dado. Con uno scudo bianco cade e il suo turno finisce: a terra non agisce né si difende fino al suo prossimo turno. I mostri non ne risentono.": "Ice slab: for every square entered, the Hero rolls 1 die. On a white shield they fall and their turn ends: while down they neither act nor defend until their next turn. Monsters are not affected.",
+   "Fiume ghiacciato: ogni casella conta doppio nel movimento. Entrando in una casella si tira 1 dado: con uno scudo bianco si perde 1 Punto Corpo. I mostri non ne risentono.": "Frozen river: every square counts double for movement. On entering a square roll 1 die: on a white shield you lose 1 Body Point. Monsters are not affected.",
+   "Qui c'è Krag, il Guerriero del Caos.": "Krag, the Chaos Warrior, is here.",
+   "Questo scrigno è vuoto.": "This casket is empty.",
+   "Sul tavolo dell'alchimista c'è una Pozione di Calore.": "On the alchemist's table there is a Potion of Warmth.",
+   "Nella cassa ci sono 120 monete d'oro.": "The chest holds 120 gold coins.",
+   "Krag è sconfitto! Tornate all'ingresso della cava.": "Krag is defeated! Return to the entrance of the cave.",
+   "Il Barbaro lascia l'avamposto.": "The Barbarian leaves the outpost.",
+   "Krag": "Krag"
+  }
+ }
+}

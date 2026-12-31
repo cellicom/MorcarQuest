@@ -1,0 +1,532 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "6. La Grande Cittadella",
+ "description": "Nel centro delle Sale di Belorn si ammassa l'esercito degli Orchi, pronto ad attaccare l'Impero sotto la guida di Gragor, un mago malvagio. Preparatevi bene. La terza parte della mappa di Grin è nascosta nella Cittadella: trovatela e scappate dalla porta di legno.",
+ "wandering": "fimir",
+ "start": "19-14",
+ "exit": "1-13",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "tomb",
+   "at": "2-23",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "4-15",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "6-4",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "alchemistsbench",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "11-5",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "torturetable",
+   "at": "15-6",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "table",
+   "at": "15-16",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "weaponrack",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "fimir",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "3-14",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "4-14",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "4-18",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "mummy",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "fimir",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "fimir",
+   "at": "6-14",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "gragor",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "skeleton",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "chaoswarrior",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "fimir",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "orc",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "orc",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "13-14",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "goblin",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "goblin",
+   "at": "14-1",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "goblin",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "15-1",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "goblin",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "16-1",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "goblin",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "orc",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "fimir",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "goblin",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "goblin",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "goblin",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "chest",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "block",
+   "at": "19-24",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-21",
+   "b": "3-22"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "locked": true,
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "13-1",
+   "b": "13-2"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "15-18",
+   "b": "15-19"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  },
+  {
+   "secret": true,
+   "a": "6-17",
+   "b": "6-18"
+  }
+ ],
+ "searches": [
+  "2-16",
+  "17-20",
+  "2-25",
+  "7-2"
+ ],
+ "events": {
+  "reveal@7-17": [
+   {
+    "type": "message",
+    "text": "La porta davanti a voi è chiusa da molti anni. Per aprirla l'Eroe tira 2 dadi: deve ottenere MENO dei suoi Punti Corpo iniziali, altrimenti il suo turno finisce."
+   }
+  ],
+  "find@2-16": [
+   {
+    "type": "message",
+    "text": "Trovate 2 pozioni di Guarigione: ognuna ripristina fino a 4 Punti Corpo."
+   }
+  ],
+  "find@17-20": [
+   {
+    "type": "message",
+    "text": "La terza parte della mappa di Grin! Prendete un segnalino mappa; trovate anche una pergamena degli incantesimi (pescatela a caso) e un Pugnale da lancio magico (carta Artefatto)."
+   }
+  ],
+  "find@2-25": [
+   {
+    "type": "message",
+    "text": "Fra le ossa del grande Eroe sepolto qui c'è una robusta balestra (scheda Equipaggiamento)."
+   }
+  ],
+  "reveal@7-3": [
+   {
+    "type": "message",
+    "text": "Gragor! Conosce gli incantesimi Evoca Orchi, Paura, Ruggine, Palla di fuoco e Fulmine."
+   }
+  ],
+  "find@7-2": [
+   {
+    "type": "message",
+    "text": "Sul tavolo di Gragor ci sono 2 pergamene degli incantesimi: pescatele a caso."
+   }
+  ],
+  "defeated@7-3": [
+   {
+    "type": "message",
+    "text": "Gragor è caduto: l'esercito degli Orchi ha perso il suo capo."
+   }
+  ],
+  "end@1-13": [
+   {
+    "type": "message",
+    "text": "Lasciate la Grande Cittadella."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "gragor": {
+   "kind": "monster",
+   "name": "Gragor",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 6,
+   "atk": 3,
+   "def": 4,
+   "hp": 5,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "6. La Grande Cittadella": "6. The Great Citadel",
+   "Nel centro delle Sale di Belorn si ammassa l'esercito degli Orchi, pronto ad attaccare l'Impero sotto la guida di Gragor, un mago malvagio. Preparatevi bene. La terza parte della mappa di Grin è nascosta nella Cittadella: trovatela e scappate dalla porta di legno.": "In the centre of the Halls of Belorn the Orc army is massing, ready to attack the Empire under the leadership of Gragor, an evil sorcerer. Prepare yourselves well. The third part of Grin's map is hidden in the Citadel: find it and escape by the wooden door.",
+   "La porta davanti a voi è chiusa da molti anni. Per aprirla l'Eroe tira 2 dadi: deve ottenere MENO dei suoi Punti Corpo iniziali, altrimenti il suo turno finisce.": "The door in front of you has been shut for many years. To open it a Hero rolls 2 dice: they must score LESS than their starting Body Points, otherwise their turn ends.",
+   "Trovate 2 pozioni di Guarigione: ognuna ripristina fino a 4 Punti Corpo.": "You find 2 potions of Healing: each restores up to 4 Body Points.",
+   "La terza parte della mappa di Grin! Prendete un segnalino mappa; trovate anche una pergamena degli incantesimi (pescatela a caso) e un Pugnale da lancio magico (carta Artefatto).": "The third part of Grin's map! Take a map token; you also find a spell scroll (draw it at random) and a magic throwing Dagger (Artifact card).",
+   "Fra le ossa del grande Eroe sepolto qui c'è una robusta balestra (scheda Equipaggiamento).": "Among the bones of the great Hero buried here there is a sturdy crossbow (Equipment card).",
+   "Gragor! Conosce gli incantesimi Evoca Orchi, Paura, Ruggine, Palla di fuoco e Fulmine.": "Gragor! He knows the spells Summon Orcs, Fear, Rust, Ball of Flame and Lightning Bolt.",
+   "Sul tavolo di Gragor ci sono 2 pergamene degli incantesimi: pescatele a caso.": "On Gragor's table there are 2 spell scrolls: draw them at random.",
+   "Gragor è caduto: l'esercito degli Orchi ha perso il suo capo.": "Gragor has fallen: the Orc army has lost its leader.",
+   "Lasciate la Grande Cittadella.": "You leave the Great Citadel.",
+   "Gragor": "Gragor"
+  }
+ }
+}

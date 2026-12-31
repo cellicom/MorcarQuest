@@ -1,0 +1,677 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "2. Il Covo dell'Orda degli Ogre",
+ "description": "Attraversate il covo della potente Orda degli Ogre senza allertarla. Per completare l'impresa uccidete tutti i mostri del quartier generale e restateci da soli per un intero turno, poi raggiungete l'uscita.",
+ "wandering": "chaoswarrior",
+ "start": "10-26",
+ "exit": "19-7",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "battleroom",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "7-3",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "9-15",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "bookcase",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fireplace",
+   "at": "14-18",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "torturetable",
+   "at": "15-6",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "swingingblade",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "19-23",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "ogrewarrior",
+   "at": "1-8",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "3-5",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "3-20",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "4-3",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "pit",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "ogrewarrior",
+   "at": "4-15",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "orc",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "spear",
+   "at": "4-26",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "mummy",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "ogrechampion",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "6-12",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "ogrewarrior",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "deeppit",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "rock",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chest",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chest",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chaoswarrior",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "spear",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chaoswarrior",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block2",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "fimir",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "fimir",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "fimir",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "goblin",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "spear",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "block",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "goblin",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "goblin",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "zombie",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "chest",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "zombie",
+   "at": "15-21",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "orc",
+   "at": "15-25",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "goblin",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "gargoyle",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "ogrewarrior",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "orc",
+   "at": "16-25",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "goblin",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "rock",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "orc",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "orc",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "fimir",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "fimir",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "goblin",
+   "at": "18-6",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "rock",
+   "at": "18-14",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "orc",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "spear",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "orc",
+   "at": "19-14",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "swingingaxe",
+   "at": "19-21",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "3-25",
+   "b": "3-26"
+  },
+  {
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "a": "6-11",
+   "b": "7-11"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-17",
+   "b": "19-17"
+  },
+  {
+   "a": "17-25",
+   "b": "17-26"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11",
+   "stone": true
+  },
+  {
+   "a": "12-12",
+   "b": "13-12",
+   "stone": true
+  },
+  {
+   "secret": true,
+   "a": "1-21",
+   "b": "2-21"
+  },
+  {
+   "secret": true,
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "secret": true,
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "secret": true,
+   "a": "9-25",
+   "b": "9-26"
+  },
+  {
+   "secret": true,
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "secret": true,
+   "a": "18-18",
+   "b": "18-19"
+  },
+  {
+   "stone": true,
+   "a": "9-26",
+   "b": "10-26"
+  },
+  {
+   "stone": true,
+   "a": "11-26",
+   "b": "12-26"
+  }
+ ],
+ "searches": [
+  "15-20",
+  "8-11"
+ ],
+ "events": {
+  "reveal@1-8": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@4-15": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@6-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@16-16": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@6-10": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@10-26": [
+   {
+    "type": "message",
+    "text": "Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta."
+   }
+  ],
+  "reveal@6-11": [
+   {
+    "type": "message",
+    "text": "Gli Orchi di questa stanza hanno le balestre: tirano mentre l'Ogre impedisce di saltare i pozzi."
+   }
+  ],
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Quartier generale delle squadre d'incursione. Uccidete tutti i mostri e restate i soli occupanti per un intero turno."
+   }
+  ],
+  "reveal@1-21": [
+   {
+    "type": "message",
+    "text": "Il primo Eroe che passa o si ferma sulla casella davanti alla porta segreta (la X) apre la porta e risveglia gli occupanti della stanza."
+   }
+  ],
+  "find@15-20": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene smeraldi per 300 monete d'oro."
+   }
+  ],
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Nei due scrigni c'è il bottino degli Ogre: 600 monete d'oro e una Pozione extra-rigenerante (fino a 6 Punti Corpo)."
+   }
+  ],
+  "end@19-7": [
+   {
+    "type": "message",
+    "text": "Siete usciti dal covo dell'Orda."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "2. Il Covo dell'Orda degli Ogre": "2. The Lair of the Ogre Horde",
+   "Attraversate il covo della potente Orda degli Ogre senza allertarla. Per completare l'impresa uccidete tutti i mostri del quartier generale e restateci da soli per un intero turno, poi raggiungete l'uscita.": "Cross the lair of the mighty Ogre Horde without alerting it. To complete the task, kill all the monsters of the headquarters and remain there alone for a whole turn, then reach the exit.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢▢☠ ▢▢▢▢☠ ▢▢☠ ▢☠ ▢▢☠ ☠ ☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta.": "Stone Doors: at least 2 skulls are needed to open one (Barbarian 3 dice, Dwarf and Elf 2; the Wizard cannot). Once open, it stays open.",
+   "Gli Orchi di questa stanza hanno le balestre: tirano mentre l'Ogre impedisce di saltare i pozzi.": "The Orcs in this room have crossbows: they shoot while the Ogre stops you from jumping the pits.",
+   "Quartier generale delle squadre d'incursione. Uccidete tutti i mostri e restate i soli occupanti per un intero turno.": "Headquarters of the raiding parties. Kill all the monsters and remain the only occupants for a whole turn.",
+   "Il primo Eroe che passa o si ferma sulla casella davanti alla porta segreta (la X) apre la porta e risveglia gli occupanti della stanza.": "The first Hero to pass or stop on the square in front of the secret door (the X) opens the door and wakes the occupants of the room.",
+   "Il forziere contiene smeraldi per 300 monete d'oro.": "The chest holds emeralds worth 300 gold coins.",
+   "Nei due scrigni c'è il bottino degli Ogre: 600 monete d'oro e una Pozione extra-rigenerante (fino a 6 Punti Corpo).": "The two caskets hold the Ogres' loot: 600 gold coins and an extra-restorative Potion (up to 6 Body Points).",
+   "Siete usciti dal covo dell'Orda.": "You have left the lair of the Horde."
+  }
+ }
+}

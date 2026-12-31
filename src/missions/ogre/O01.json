@@ -1,0 +1,582 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. La Ricerca della Fortezza degli Ogre",
+ "description": "Trovate la porta della Fortezza degli Ogre, nascosta oltre un intrico di caverne. Guardiani e trappole proteggono il loro dominio. Si parte dalla superficie.",
+ "wandering": "goblin",
+ "start": "15-20",
+ "exit": "1-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "surface",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-7",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "10-16",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "tomb",
+   "at": "16-16",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "swingingblade",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "swingingblade",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "swingingblade",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "swingingblade",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "swingingblade",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "swingingblade",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "swingingblade",
+   "at": "18-4",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chaoswarrior",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "ogrewarrior",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "5-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "5-8",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "deeppit",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chaoswarrior",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "ogrethrone",
+   "at": "7-2",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "fimir",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "swingingaxe",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "zombie",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "guardian",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "9-8",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "9-21",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "rock",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "deeppit",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "pit",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "goblin",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "goblin",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "swingingaxe",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "mummy",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "skeleton",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "goblin",
+   "at": "14-21",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "spear",
+   "at": "14-26",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "skeleton",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "chest",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "mummy",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "skeleton",
+   "at": "15-18",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "orc",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "skeleton",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "block",
+   "at": "17-1",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "skeleton",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "orc",
+   "at": "17-9",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "block",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "rock",
+   "at": "17-14",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "statue",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "deeppit",
+   "at": "19-8",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "deeppit",
+   "at": "19-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-5",
+   "b": "5-6"
+  },
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "a": "11-9",
+   "b": "11-10"
+  },
+  {
+   "a": "11-17",
+   "b": "11-18"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20",
+   "stone": true
+  },
+  {
+   "secret": true,
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "secret": true,
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "secret": true,
+   "a": "9-19",
+   "b": "10-19"
+  },
+  {
+   "secret": true,
+   "a": "14-18",
+   "b": "14-19"
+  },
+  {
+   "secret": true,
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "stone": true,
+   "a": "14-26",
+   "b": "15-26"
+  }
+ ],
+ "searches": [
+  "15-4"
+ ],
+ "events": {
+  "reveal@3-11": [
+   {
+    "type": "message",
+    "text": "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso."
+   }
+  ],
+  "reveal@15-20": [
+   {
+    "type": "message",
+    "text": "Dalla superficie si entra da una porta di pietra. Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta."
+   }
+  ],
+  "reveal@5-7": [
+   {
+    "type": "message",
+    "text": "Tutti gli Orchi di questa stanza hanno la lancia: possono attaccare in diagonale."
+   }
+  ],
+  "reveal@19-1": [
+   {
+    "type": "message",
+    "text": "La Statua Magica non si muove ed è immune agli incantesimi. A ogni turno lancia una Palla di Fuoco (3 dadi). Si passa solo dopo averla distrutta."
+   }
+  ],
+  "find@15-4": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 50 monete d'oro. La Lama Oscillante davanti scatta se lo aprite, o se fallite il tentativo di disattivarla."
+   }
+  ],
+  "end@1-1": [
+   {
+    "type": "message",
+    "text": "Avete trovato la porta della Fortezza degli Ogre."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "guardian": {
+   "kind": "monster",
+   "name": "Gargoyle",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 3,
+   "mp": 4
+  },
+  "statue": {
+   "kind": "monster",
+   "name": "Statua Magica",
+   "img": "Orc.png",
+   "boss": true,
+   "move": 0,
+   "atk": 3,
+   "def": 5,
+   "hp": 2,
+   "mp": 0
+  }
+ },
+ "translations": {
+  "en": {
+   "1. La Ricerca della Fortezza degli Ogre": "1. The Search for the Ogre Fortress",
+   "Trovate la porta della Fortezza degli Ogre, nascosta oltre un intrico di caverne. Guardiani e trappole proteggono il loro dominio. Si parte dalla superficie.": "Find the door of the Ogre Fortress, hidden beyond a maze of caves. Guardians and traps protect their domain. You start from the surface.",
+   "Ogre! I loro Punti Corpo si segnano tutti su un'unica fila: ▢▢▢☠. Cancellate una casella per ogni Punto Corpo perso; quando cancellate un ☠ muore l'Ogre appena colpito, e il resto del danno va perso.": "Ogres! Their Body Points are all marked on a single row: ▢▢▢☠. Cross off one box for each Body Point lost; when you cross off a ☠ the Ogre just hit dies, and the rest of the damage is lost.",
+   "Dalla superficie si entra da una porta di pietra. Porte di Pietra: per aprirne una servono almeno 2 teschi (Barbaro 3 dadi, Nano ed Elfo 2; il Mago non può). Aperta, resta aperta.": "From the surface you enter through a stone door. Stone Doors: at least 2 skulls are needed to open one (Barbarian 3 dice, Dwarf and Elf 2; the Wizard cannot). Once open, it stays open.",
+   "Tutti gli Orchi di questa stanza hanno la lancia: possono attaccare in diagonale.": "All the Orcs in this room have spears: they can attack diagonally.",
+   "La Statua Magica non si muove ed è immune agli incantesimi. A ogni turno lancia una Palla di Fuoco (3 dadi). Si passa solo dopo averla distrutta.": "The Magic Statue does not move and is immune to spells. Each turn it casts a Ball of Flame (3 dice). You can pass only after destroying it.",
+   "Il forziere contiene 50 monete d'oro. La Lama Oscillante davanti scatta se lo aprite, o se fallite il tentativo di disattivarla.": "The chest holds 50 gold coins. The Swinging Blade in front goes off if you open it, or if you fail the attempt to disarm it.",
+   "Avete trovato la porta della Fortezza degli Ogre.": "You have found the door of the Ogre Fortress.",
+   "Gargoyle": "Gargoyle",
+   "Statua Magica": "Magic Statue"
+  }
+ }
+}

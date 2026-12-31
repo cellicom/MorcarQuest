@@ -1,0 +1,272 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "12. Il Mistero del Lago di Stella",
+ "description": "Sotto il lago a forma di stella, stregato dal mago Ollar, c'è un tesoro leggendario. Ogni porta teletrasporta: chi la attraversa si ferma, tira 2 dadi e finisce sulla casella con quel numero; toccate una porta sulla plancia per tirare.",
+ "wandering": "mummy",
+ "teleports": {
+  "2": "15-5",
+  "3": "12-7",
+  "4": "7-5",
+  "5": "3-10",
+  "6": "16-10",
+  "7": "10-16",
+  "8": "3-17",
+  "9": "17-18",
+  "10": "14-23",
+  "11": "5-24",
+  "12": "15-5"
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-3",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "fireplace",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "alchemistsbench",
+   "at": "16-15",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "2-22",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "skeleton",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "mummy",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "chaoswarrior",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "mummy",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chest",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fimir",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "11-24",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chest",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "13-25",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "fimir",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "17-11",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "14-5",
+   "b": "15-5"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "17-18",
+   "b": "17-19"
+  }
+ ],
+ "searches": [
+  "8-11",
+  "12-6",
+  "16-15",
+  "2-22"
+ ],
+ "events": {
+  "reveal@17-2": [
+   {
+    "type": "message",
+    "text": "Se la casella di arrivo è occupata, chi c'era perde 1 Punto Corpo e, se vive, tira di nuovo per spostarsi. Si attraversa una sola porta per turno."
+   }
+  ],
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 200 monete d'oro."
+   }
+  ],
+  "find@12-6": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 300 monete d'oro."
+   }
+  ],
+  "find@16-15": [
+   {
+    "type": "message",
+    "text": "In un cassetto del banco dell'alchimista c'è una gemma da 500 monete d'oro."
+   }
+  ],
+  "find@2-22": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera c'è la Lama d'Argento, arma leggendaria: consegnate la carta artefatto."
+   }
+  ],
+  "end@17-2": [
+   {
+    "type": "message",
+    "text": "Risalite dal lago."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "12. Il Mistero del Lago di Stella": "12. The Mystery of the Star Lake",
+   "Sotto il lago a forma di stella, stregato dal mago Ollar, c'è un tesoro leggendario. Ogni porta teletrasporta: chi la attraversa si ferma, tira 2 dadi e finisce sulla casella con quel numero; toccate una porta sulla plancia per tirare.": "Beneath the star-shaped lake, bewitched by the sorcerer Ollar, lies a legendary treasure. Every door teleports: whoever goes through stops, rolls 2 dice and lands on the square with that number; tap a door on the board to roll.",
+   "Se la casella di arrivo è occupata, chi c'era perde 1 Punto Corpo e, se vive, tira di nuovo per spostarsi. Si attraversa una sola porta per turno.": "If the arrival square is occupied, whoever was there loses 1 Body Point and, if still alive, rolls again to move. Only one door may be crossed per turn.",
+   "Nel forziere ci sono 200 monete d'oro.": "The chest holds 200 gold coins.",
+   "Nel forziere ci sono 300 monete d'oro.": "The chest holds 300 gold coins.",
+   "In un cassetto del banco dell'alchimista c'è una gemma da 500 monete d'oro.": "In a drawer of the alchemist's bench there is a gem worth 500 gold coins.",
+   "Sulla rastrelliera c'è la Lama d'Argento, arma leggendaria: consegnate la carta artefatto.": "On the rack is the Silver Blade, a legendary weapon: hand over the artifact card.",
+   "Risalite dal lago.": "Climb back out of the lake."
+  }
+ }
+}

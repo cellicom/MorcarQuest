@@ -1,0 +1,507 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Caccia alle Creature 2: L'Ascia della Distruzione",
+ "description": "Trovate l'Ascia della Distruzione, anch'essa toccata dai Poteri Oscuri, e tornate alle scale.",
+ "wandering": "zombie",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "2-24",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "torturetable",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "alchemistsbench",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fireplace",
+   "at": "18-23",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block2",
+   "at": "1-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "goblin",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "rock",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chaoswarrior",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "rock",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "goblin",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "6-14",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "pit",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "goblin",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chest",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "gargoyle",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "fimir",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "pit",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "orc",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "rock",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "orc",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "12-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "throne",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chest",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "mummy",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "chest",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "orc",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mummy",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "gargoyle",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "fimir",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "orc",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "skeleton",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "rock",
+   "at": "19-8",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "pit",
+   "at": "19-14",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-22",
+   "b": "2-22"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "5-22",
+   "b": "6-22"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "10-24",
+   "b": "11-24"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "14-23",
+   "b": "15-23"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "secret": true,
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "secret": true,
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "secret": true,
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "secret": true,
+   "a": "13-11",
+   "b": "14-11"
+  }
+ ],
+ "searches": [
+  "15-11",
+  "8-19",
+  "8-6",
+  "17-7",
+  "6-15",
+  "6-10",
+  "11-12",
+  "13-8"
+ ],
+ "events": {
+  "find@15-11": [
+   {
+    "type": "message",
+    "text": "La cassa contiene 20 monete d'oro."
+   }
+  ],
+  "find@8-19": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è la Bacchetta del Richiamo (carta artefatto)."
+   }
+  ],
+  "find@8-6": [
+   {
+    "type": "message",
+    "text": "Cassa vuota e stregata: senza disattivare la trappola perdi un oggetto magico (non la Spada né l'Ascia)."
+   }
+  ],
+  "find@17-7": [
+   {
+    "type": "message",
+    "text": "Sul banco dell'alchimista ci sono 2 Pozioni di Guarigione."
+   }
+  ],
+  "find@6-15": [
+   {
+    "type": "message",
+    "text": "Armi arrugginite e rotte."
+   }
+  ],
+  "find@6-10": [
+   {
+    "type": "message",
+    "text": "Nell'armadio una Pozione di Forza e una di Difesa."
+   }
+  ],
+  "find@11-12": [
+   {
+    "type": "message",
+    "text": "L'Ascia della Distruzione: un colpo da 10 dadi, poi è un'ascia normale finché non la ricarichi toccandola con un artefatto, che perde il potere. Il Mago non può usarla."
+   }
+  ],
+  "find@13-8": [
+   {
+    "type": "message",
+    "text": "Forziere vuoto: il primo che lo apre è attaccato da un mostro errante."
+   }
+  ],
+  "end@2-24": [
+   {
+    "type": "message",
+    "text": "Uscite con l'Ascia."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "La Caccia alle Creature 2: L'Ascia della Distruzione": "The Hunt for the Creatures 2: The Axe of Destruction",
+   "Trovate l'Ascia della Distruzione, anch'essa toccata dai Poteri Oscuri, e tornate alle scale.": "Find the Axe of Destruction, also touched by the Dark Powers, and return to the stairway.",
+   "La cassa contiene 20 monete d'oro.": "The chest holds 20 gold coins.",
+   "Nel forziere c'è la Bacchetta del Richiamo (carta artefatto).": "The chest holds the Wand of Recall (artifact card).",
+   "Cassa vuota e stregata: senza disattivare la trappola perdi un oggetto magico (non la Spada né l'Ascia).": "Empty, bewitched chest: without disarming the trap you lose a magic item (not the Sword or the Axe).",
+   "Sul banco dell'alchimista ci sono 2 Pozioni di Guarigione.": "On the alchemist's bench there are 2 Potions of Healing.",
+   "Armi arrugginite e rotte.": "Rusty and broken weapons.",
+   "Nell'armadio una Pozione di Forza e una di Difesa.": "In the cupboard there is a Potion of Strength and one of Defence.",
+   "L'Ascia della Distruzione: un colpo da 10 dadi, poi è un'ascia normale finché non la ricarichi toccandola con un artefatto, che perde il potere. Il Mago non può usarla.": "The Axe of Destruction: one 10-dice blow, then it is an ordinary axe until you recharge it by touching it with an artifact, which loses its power. The Wizard cannot use it.",
+   "Forziere vuoto: il primo che lo apre è attaccato da un mostro errante.": "Empty chest: the first to open it is attacked by a wandering monster.",
+   "Uscite con l'Ascia.": "Leave with the Axe."
+  }
+ }
+}

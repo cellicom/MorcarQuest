@@ -1,0 +1,419 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "7. La Legione Dimenticata",
+ "description": "Siete sfuggiti al Signore degli Stregoni, ma presto vi inseguirà. Queste sale sono presidiate dalla Legione Dimenticata, l'élite del suo esercito, guidata da Skulmar: veterani di mille battaglie. Partite dalla scala a chiocciola e sarete salvi solo alla porta d'uscita.",
+ "wandering": "chaoswarrior",
+ "exit": "10-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-16",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "spear",
+   "at": "1-17",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "spear",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "spear",
+   "at": "5-20",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "8-1",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "mummy",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "zombie",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "chaoswarrior",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "8-15",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "mummy",
+   "at": "8-16",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "11-14",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "pit",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "mummy",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "chaoswarrior",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "chaoswarrior",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "mummy",
+   "at": "12-16",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "13-15",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "spear",
+   "at": "16-1",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "spear",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "pit",
+   "at": "18-14",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "spear",
+   "at": "19-23",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skulmar",
+   "at": "8-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-20",
+   "b": "2-20"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "9-9",
+   "b": "10-9"
+  },
+  {
+   "a": "9-19",
+   "b": "10-19"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "10-23",
+   "b": "11-23"
+  },
+  {
+   "a": "13-9",
+   "b": "13-10"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-22",
+   "b": "15-22"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-22",
+   "b": "19-22"
+  },
+  {
+   "secret": true,
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "secret": true,
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "secret": true,
+   "a": "13-7",
+   "b": "13-8"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "reveal@10-11": [
+   {
+    "type": "message",
+    "text": "La Legione Dimenticata! Se avete aperto la porta di sinistra, è chiusa in un ghiaccio magico che nessuna arma può rompere. Se avete aperto quella di destra, il ghiaccio si frantuma e la Legione attacca dal prossimo turno di Morcar."
+   }
+  ],
+  "reveal@8-13": [
+   {
+    "type": "message",
+    "text": "Skulmar, il capitano dell'Ostia Morta! Se la Legione comincia a perdere, cerca di raggiungere la scala a chiocciola: se ci arriva, toglietelo dalla plancia."
+   }
+  ],
+  "defeated@8-13": [
+   {
+    "type": "message",
+    "text": "Fra i tesori di Skulmar trovate gli Stivali del Coniglio (carta Artefatto) e la pergamena Passa Attraverso la Roccia."
+   }
+  ],
+  "end@10-1": [
+   {
+    "type": "message",
+    "text": "Lasciate le sale della Legione Dimenticata."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "skulmar": {
+   "kind": "monster",
+   "name": "Skulmar",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 5,
+   "def": 6,
+   "hp": 5,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "7. La Legione Dimenticata": "7. The Forgotten Legion",
+   "Siete sfuggiti al Signore degli Stregoni, ma presto vi inseguirà. Queste sale sono presidiate dalla Legione Dimenticata, l'élite del suo esercito, guidata da Skulmar: veterani di mille battaglie. Partite dalla scala a chiocciola e sarete salvi solo alla porta d'uscita.": "You have escaped the Witch Lord, but he will soon pursue you. These halls are garrisoned by the Forgotten Legion, the elite of his army, led by Skulmar: veterans of a thousand battles. Start from the spiral stairway; you will be safe only at the exit door.",
+   "La Legione Dimenticata! Se avete aperto la porta di sinistra, è chiusa in un ghiaccio magico che nessuna arma può rompere. Se avete aperto quella di destra, il ghiaccio si frantuma e la Legione attacca dal prossimo turno di Morcar.": "The Forgotten Legion! If you opened the left door, it is locked in a magic ice that no weapon can break. If you opened the right one, the ice shatters and the Legion attacks from Morcar's next turn.",
+   "Skulmar, il capitano dell'Ostia Morta! Se la Legione comincia a perdere, cerca di raggiungere la scala a chiocciola: se ci arriva, toglietelo dalla plancia.": "Skulmar, captain of the Dead Host! If the Legion starts to lose, he tries to reach the spiral stairway: if he gets there, remove him from the board.",
+   "Fra i tesori di Skulmar trovate gli Stivali del Coniglio (carta Artefatto) e la pergamena Passa Attraverso la Roccia.": "Among Skulmar's treasures you find the Rabbit Boots (Artifact card) and the Pass Through Rock scroll.",
+   "Lasciate le sale della Legione Dimenticata.": "You leave the halls of the Forgotten Legion.",
+   "Skulmar": "Skulmar"
+  }
+ }
+}

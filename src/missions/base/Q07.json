@@ -1,0 +1,329 @@
+{
+ "version": 2,
+ "name": "7. Il Mago Scomparso",
+ "description": "Wardoz, il mago personale del Re, è scomparso: forse assassinato, forse caduto preda della magia del terrore. Scoprite cosa gli è successo. Ognuno di voi riceverà 100 monete d'oro al ritorno alle scale.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "5-8",
+   "rot": 180
+  },
+  {
+   "id": "p2",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "10-21",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "19-10",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "fireplace",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "table",
+   "at": "11-20",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "alchemistsbench",
+   "at": "14-15",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "weaponrack",
+   "at": "15-25",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "chest",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chest",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "pit",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "pit",
+   "at": "18-8",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chaoswarrior",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "skeleton",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chaoswarrior",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "wardoz",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "15-23",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "gargoyle",
+   "at": "18-20",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "13-5",
+   "b": "13-6"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  }
+ ],
+ "searches": [
+  "18-25",
+  "14-9",
+  "18-16"
+ ],
+ "events": {
+  "find@18-25": [
+   {
+    "type": "message",
+    "text": "La sala delle armi: trovate l'Armatura di Borin (vedi la carta artefatto)."
+   }
+  ],
+  "find@14-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è un'ampolla di liquido viola. Se la trappola non era stata disinnescata, l'ago avvelenato fa perdere 2 Punti Corpo. Chi beve diventa una statua per 5 turni: non può muoversi ma non può essere ferito."
+   }
+  ],
+  "find@18-16": [
+   {
+    "type": "message",
+    "text": "Se Wardoz è stato distrutto: il suo forziere contiene 144 monete, e le carte sul banco provano che la magia del terrore lo ha consumato, trasformandolo in uno zombi."
+   }
+  ],
+  "reveal@7-10": [
+   {
+    "type": "message",
+    "text": "I guerrieri del terrore di questa missione sono di pietra: tirano 1 dado di difesa in più."
+   }
+  ],
+  "reveal@15-17": [
+   {
+    "type": "message",
+    "text": "Questo zombi indossa vesti da mago: è Wardoz."
+   }
+  ],
+  "traps@14-8": [
+   {
+    "type": "message",
+    "text": "Il forziere nasconde un ago avvelenato: chi lo cerca senza averlo disinnescato perde 2 Punti Corpo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "chaoswarrior": {
+   "kind": "monster",
+   "name": "Guerriero di pietra",
+   "img": "ChaosWarrior.png",
+   "boss": false,
+   "move": 7,
+   "atk": 4,
+   "hp": 3,
+   "mp": 3,
+   "def": 5
+  },
+  "wardoz": {
+   "kind": "monster",
+   "name": "Wardoz",
+   "img": "Zombie.png",
+   "boss": true,
+   "move": 5,
+   "atk": 2,
+   "hp": 1,
+   "mp": 0,
+   "def": 3
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "7. Il Mago Scomparso": "7. The Lost Wizard",
+   "Wardoz, il mago personale del Re, è scomparso: forse assassinato, forse caduto preda della magia del terrore. Scoprite cosa gli è successo. Ognuno di voi riceverà 100 monete d'oro al ritorno alle scale.": "Wardoz, the King's personal wizard, has disappeared: perhaps murdered, perhaps a victim of Chaos magic. Find out what happened to him. Each of you will receive 100 gold coins on returning to the stairway.",
+   "La sala delle armi: trovate l'Armatura di Borin (vedi la carta artefatto).": "The hall of arms: you find Borin's Armour (see the artifact card).",
+   "Nel forziere c'è un'ampolla di liquido viola. Se la trappola non era stata disinnescata, l'ago avvelenato fa perdere 2 Punti Corpo. Chi beve diventa una statua per 5 turni: non può muoversi ma non può essere ferito.": "There is a flask of purple liquid in the chest. If the trap had not been disarmed, the poisoned needle costs 2 Body Points. Whoever drinks becomes a statue for 5 turns: they cannot move but cannot be harmed.",
+   "Se Wardoz è stato distrutto: il suo forziere contiene 144 monete, e le carte sul banco provano che la magia del terrore lo ha consumato, trasformandolo in uno zombi.": "If Wardoz has been destroyed: his chest holds 144 coins, and the papers on the bench prove that Chaos magic consumed him, turning him into a zombie.",
+   "I guerrieri del terrore di questa missione sono di pietra: tirano 1 dado di difesa in più.": "The Chaos Warriors in this quest are made of stone: they roll 1 extra Defence die.",
+   "Questo zombi indossa vesti da mago: è Wardoz.": "This zombie wears a wizard's robes: it is Wardoz.",
+   "Il forziere nasconde un ago avvelenato: chi lo cerca senza averlo disinnescato perde 2 Punti Corpo.": "The chest hides a poisoned needle: whoever searches it without disarming it loses 2 Body Points.",
+   "Guerriero di pietra": "Stone Warrior",
+   "Wardoz": "Wardoz"
+  }
+ }
+}

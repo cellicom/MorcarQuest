@@ -1,0 +1,391 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. I Passaggi Silenziosi",
+ "description": "Questi passaggi tacciono da più di mille anni, da quando re Agrain e i suoi sudditi corsero a difendere la città. Qui è all'opera una magia antica e terribile: cercate con attenzione la porta d'uscita. Nel corridoio esterno, in alto a sinistra, ristagna la Nebbia della Morte: a ogni turno di Morcar si muove fino a 6 caselle, solo nel corridoio esterno, senza passare due volte sulla stessa casella né fermarsi su un Eroe. Ogni Eroe che attraversa perde 1 Punto Corpo; i mostri non ne risentono e le armi non la colpiscono.",
+ "wandering": "skeleton",
+ "start": "1-21",
+ "exit": "1-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "7-3",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "gravestone",
+   "at": "11-6",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "gravestone",
+   "at": "11-8",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "tomb",
+   "at": "15-7",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "1-22",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "zombie",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "skeleton",
+   "at": "2-8",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "zombie",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "skeleton",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "zombie",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "skeleton",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "4-9",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chest",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chest",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "skeleton",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "6-25",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "7-22",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "8-25",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "mummy",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "mummy",
+   "at": "9-5",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "9-24",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "block",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "mummy",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "pit",
+   "at": "13-22",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "spear",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "spear",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "15-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "mummy",
+   "at": "15-19",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "mummy",
+   "at": "15-21",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block",
+   "at": "15-26",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "spear",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "18-6",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skeleton",
+   "at": "18-9",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "spear",
+   "at": "19-2",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-25",
+   "b": "3-26"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "5-1",
+   "b": "5-2"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "13-7",
+   "b": "14-7"
+  },
+  {
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "secret": true,
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "secret": true,
+   "a": "18-20",
+   "b": "19-20"
+  }
+ ],
+ "searches": [
+  "6-18",
+  "5-22"
+ ],
+ "events": {
+  "traps@6-18": [
+   {
+    "type": "message",
+    "text": "Il forziere è una trappola: un dardo esce dal muro."
+   }
+  ],
+  "find@6-18": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 2 pugnali da lancio magici (carta Artefatto), che possono essere divisi tra 2 Eroi. Se la trappola non era stata disattivata, l'Eroe perde 1 Punto Corpo."
+   }
+  ],
+  "find@5-22": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro e una Pozione di Guarigione che ridà fino a 4 Punti Corpo."
+   }
+  ],
+  "end@1-26": [
+   {
+    "type": "message",
+    "text": "Lasciate i Passaggi Silenziosi."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "3. I Passaggi Silenziosi": "3. The Silent Passages",
+   "Questi passaggi tacciono da più di mille anni, da quando re Agrain e i suoi sudditi corsero a difendere la città. Qui è all'opera una magia antica e terribile: cercate con attenzione la porta d'uscita. Nel corridoio esterno, in alto a sinistra, ristagna la Nebbia della Morte: a ogni turno di Morcar si muove fino a 6 caselle, solo nel corridoio esterno, senza passare due volte sulla stessa casella né fermarsi su un Eroe. Ogni Eroe che attraversa perde 1 Punto Corpo; i mostri non ne risentono e le armi non la colpiscono.": "These passages have been silent for more than a thousand years, since King Agrain and his subjects rushed to defend the city. An ancient and terrible magic is at work here: search carefully for the exit door. In the outer corridor, at the top left, lingers the Mist of Death: on each of Morcar's turns it moves up to 6 squares, only in the outer corridor, without passing twice over the same square or stopping on a Hero. Every Hero it crosses loses 1 Body Point; monsters are not affected and weapons cannot strike it.",
+   "Il forziere è una trappola: un dardo esce dal muro.": "The chest is a trap: a dart shoots out of the wall.",
+   "Il forziere contiene 2 pugnali da lancio magici (carta Artefatto), che possono essere divisi tra 2 Eroi. Se la trappola non era stata disattivata, l'Eroe perde 1 Punto Corpo.": "The chest holds 2 magic throwing daggers (Artifact card), which may be shared between 2 Heroes. If the trap had not been disarmed, the Hero loses 1 Body Point.",
+   "Nel forziere ci sono 100 monete d'oro e una Pozione di Guarigione che ridà fino a 4 Punti Corpo.": "The chest holds 100 gold coins and a Potion of Healing that restores up to 4 Body Points.",
+   "Lasciate i Passaggi Silenziosi.": "You leave the Silent Passages."
+  }
+ }
+}

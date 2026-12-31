@@ -1,0 +1,467 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. La Fucina dei Nani",
+ "description": "La più grande arte dei Nani è la lavorazione dei metalli. Si dice che gli Orchi, pur vivendo da tempo nelle Sale di Belorn, non abbiano ancora trovato la loro Forgia. Lì vicino è nascosta una parte della mappa di pietra di Grin: trovatela e uscite dalla porta di legno.",
+ "wandering": "fimir",
+ "start": "1-1",
+ "exit": "1-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "bookcase",
+   "at": "2-15",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "6-15",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "5-4",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "alchemistsbench",
+   "at": "16-10",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "cupboard",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fireplace",
+   "at": "6-25",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-21",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "2-12",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "fimir",
+   "at": "2-26",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chest",
+   "at": "3-1",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "3-10",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block2",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chest",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "fimir",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block2",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "6-1",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "6-24",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "block",
+   "at": "10-20",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "pit",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chest",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "fimir",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "fimir",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "fimir",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "block2",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block2",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "17-15",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "fimir",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "orc",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "orc",
+   "at": "18-18",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-11",
+   "b": "2-11"
+  },
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "a": "6-10",
+   "b": "7-10"
+  },
+  {
+   "a": "1-22",
+   "b": "2-22"
+  },
+  {
+   "a": "5-22",
+   "b": "6-22"
+  },
+  {
+   "a": "9-5",
+   "b": "10-5"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "9-23",
+   "b": "10-23"
+  },
+  {
+   "a": "10-21",
+   "b": "11-21"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "13-10",
+   "b": "14-10"
+  },
+  {
+   "a": "13-18",
+   "b": "14-18"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "secret": true,
+   "a": "5-1",
+   "b": "5-2"
+  },
+  {
+   "secret": true,
+   "a": "13-7",
+   "b": "13-8"
+  }
+ ],
+ "searches": [
+  "15-16",
+  "11-8",
+  "5-2",
+  "3-1"
+ ],
+ "events": {
+  "defeated@1-10": [
+   {
+    "type": "revealDoor",
+    "door": "1-11|2-11",
+    "open": true
+   },
+   {
+    "type": "message",
+    "text": "L'Orco di guardia lancia un urlo mentre muore e la porta si spalanca: tutti i mostri nella stanza entrano in gioco."
+   }
+  ],
+  "find@15-16": [
+   {
+    "type": "message",
+    "text": "Il Fimir conosceva l'incantesimo del Caos Ruggine (può lanciarlo in 3 turni diversi). Sotto il tavolo trovate un bellissimo opale di fuoco da 100 monete d'oro."
+   }
+  ],
+  "reveal@15-16": [
+   {
+    "type": "message",
+    "text": "Il Fimir di questa stanza conosce l'incantesimo del Caos Ruggine e può lanciarlo in 3 turni diversi."
+   }
+  ],
+  "find@11-8": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è un potente Anello di Fuoco (carta Artefatto)."
+   }
+  ],
+  "reveal@7-3": [
+   {
+    "type": "message",
+    "text": "È la Forgia dei Nani: braci magiche esplodono dalla fucina. Ogni Eroe, tranne il Nano, che termina il movimento in questa stanza tira 1 dado da combattimento: con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "traps@5-2": [
+   {
+    "type": "message",
+    "text": "Il forziere nella Forgia ha una trappola a dardo avvelenato."
+   }
+  ],
+  "find@5-2": [
+   {
+    "type": "message",
+    "text": "Dentro c'è un pezzo della mappa di pietra di Grin: prendete un segnalino mappa. Se la trappola non era stata disattivata, l'Eroe perde 2 Punti Corpo."
+   }
+  ],
+  "find@3-1": [
+   {
+    "type": "message",
+    "text": "In questa stanza speciale trovate 300 monete d'oro."
+   }
+  ],
+  "end@1-26": [
+   {
+    "type": "message",
+    "text": "Lasciate la Fucina dei Nani con un pezzo della mappa."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "4. La Fucina dei Nani": "4. The Forge of the Dwarves",
+   "La più grande arte dei Nani è la lavorazione dei metalli. Si dice che gli Orchi, pur vivendo da tempo nelle Sale di Belorn, non abbiano ancora trovato la loro Forgia. Lì vicino è nascosta una parte della mappa di pietra di Grin: trovatela e uscite dalla porta di legno.": "The greatest art of the Dwarves is metalworking. It is said that the Orcs, though they have long lived in the Halls of Belorn, have still not found their Forge. Part of Grin's stone map is hidden nearby: find it and leave by the wooden door.",
+   "L'Orco di guardia lancia un urlo mentre muore e la porta si spalanca: tutti i mostri nella stanza entrano in gioco.": "The Orc on guard screams as it dies and the door flies open: all the monsters in the room come into play.",
+   "Il Fimir conosceva l'incantesimo del Caos Ruggine (può lanciarlo in 3 turni diversi). Sotto il tavolo trovate un bellissimo opale di fuoco da 100 monete d'oro.": "The Fimir knew the Chaos spell Rust (it can cast it on 3 different turns). Under the table you find a beautiful fire opal worth 100 gold coins.",
+   "Il Fimir di questa stanza conosce l'incantesimo del Caos Ruggine e può lanciarlo in 3 turni diversi.": "The Fimir in this room knows the Chaos spell Rust and can cast it on 3 different turns.",
+   "Nel forziere c'è un potente Anello di Fuoco (carta Artefatto).": "The chest holds a powerful Ring of Fire (Artifact card).",
+   "È la Forgia dei Nani: braci magiche esplodono dalla fucina. Ogni Eroe, tranne il Nano, che termina il movimento in questa stanza tira 1 dado da combattimento: con un teschio perde 1 Punto Corpo.": "This is the Forge of the Dwarves: magic embers burst from the furnace. Every Hero except the Dwarf who ends a move in this room rolls 1 combat die: on a skull they lose 1 Body Point.",
+   "Il forziere nella Forgia ha una trappola a dardo avvelenato.": "The chest in the Forge has a poisoned dart trap.",
+   "Dentro c'è un pezzo della mappa di pietra di Grin: prendete un segnalino mappa. Se la trappola non era stata disattivata, l'Eroe perde 2 Punti Corpo.": "Inside is a piece of Grin's stone map: take a map token. If the trap had not been disarmed, the Hero loses 2 Body Points.",
+   "In questa stanza speciale trovate 300 monete d'oro.": "In this special room you find 300 gold coins.",
+   "Lasciate la Fucina dei Nani con un pezzo della mappa.": "You leave the Forge of the Dwarves with a piece of the map."
+  }
+ }
+}

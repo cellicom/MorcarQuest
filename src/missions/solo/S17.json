@@ -1,0 +1,409 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Città degli Schiavi 1: La Ricerca degli Elementi",
+ "description": "Morcar ha schiavizzato una città per forgiare armi di Maktrom. Trovate e distruggete i forzieri con gli elementi magici, poi tornate alle scale.",
+ "wandering": "goblin",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "14-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "5-3",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "torturetable",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "cupboard",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "9-3",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "14-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "pit",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "fimir",
+   "at": "3-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "skeleton",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "4-3",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chest",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "5-15",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "5-17",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "throne",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "7-1",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "chaoswarrior",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "10-6",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chest",
+   "at": "11-22",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "rock",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "orc",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "12-5",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "rock",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "rock",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chest",
+   "at": "14-9",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "pit",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "chest",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "orc",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chest",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chest",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "spear",
+   "at": "18-17",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "rock",
+   "at": "18-21",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skeleton",
+   "at": "19-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "8-1",
+   "b": "8-2"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "15-5",
+   "b": "15-6"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "a": "18-17",
+   "b": "19-17"
+  },
+  {
+   "a": "18-21",
+   "b": "19-21"
+  },
+  {
+   "secret": true,
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "secret": true,
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "secret": true,
+   "a": "4-5",
+   "b": "5-5"
+  }
+ ],
+ "searches": [
+  "14-9",
+  "14-23",
+  "11-22",
+  "4-6",
+  "4-16"
+ ],
+ "events": {
+  "find@14-9": [
+   {
+    "type": "message",
+    "text": "Nei forzieri di questa stanza ci sono i quattro elementi per creare il Maktrom: distruggeteli."
+   }
+  ],
+  "find@14-23": [
+   {
+    "type": "message",
+    "text": "Tra le armi inutili c'è una spada magica: 1 dado di attacco in più, ma impegna la mano libera (niente scudi)."
+   }
+  ],
+  "find@11-22": [
+   {
+    "type": "message",
+    "text": "Lo scrigno contiene 100 monete d'oro."
+   }
+  ],
+  "find@4-6": [
+   {
+    "type": "message",
+    "text": "Nell'armadio una pozione di guarigione: fino a 3 Punti Corpo."
+   }
+  ],
+  "find@4-16": [
+   {
+    "type": "message",
+    "text": "Lo scrigno contiene una gemma da 600 monete d'oro."
+   }
+  ],
+  "end@14-11": [
+   {
+    "type": "message",
+    "text": "Gli ingredienti del Maktrom sono perduti."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "La Città degli Schiavi 1: La Ricerca degli Elementi": "The City of Slaves 1: The Search for the Elements",
+   "Morcar ha schiavizzato una città per forgiare armi di Maktrom. Trovate e distruggete i forzieri con gli elementi magici, poi tornate alle scale.": "Morcar has enslaved a city to forge weapons of Maktrom. Find and destroy the chests with the magic elements, then return to the stairway.",
+   "Nei forzieri di questa stanza ci sono i quattro elementi per creare il Maktrom: distruggeteli.": "The chests in this room hold the four elements for making Maktrom: destroy them.",
+   "Tra le armi inutili c'è una spada magica: 1 dado di attacco in più, ma impegna la mano libera (niente scudi).": "Among the useless weapons there is a magic sword: 1 extra attack die, but it takes up the free hand (no shields).",
+   "Lo scrigno contiene 100 monete d'oro.": "The casket holds 100 gold coins.",
+   "Nell'armadio una pozione di guarigione: fino a 3 Punti Corpo.": "In the cupboard a potion of healing: up to 3 Body Points.",
+   "Lo scrigno contiene una gemma da 600 monete d'oro.": "The casket holds a gem worth 600 gold coins.",
+   "Gli ingredienti del Maktrom sono perduti.": "The ingredients of Maktrom are lost."
+  }
+ }
+}

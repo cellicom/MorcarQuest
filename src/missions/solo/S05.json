@@ -1,0 +1,408 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "La Vendetta del Mago del Tempo",
+ "description": "Lo stregone Erongil ha ucciso il mago del tempo Gwynt e ne ha preso la Fortezza. Liberatela perché l'anima di Gwynt riposi in pace.",
+ "wandering": "reaper",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "magiccircle",
+   "at": "9-14",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "stairs",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "4-10",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "6-6",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "skeleton",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "pit",
+   "at": "1-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "skeleton",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "reaper",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "reaper",
+   "at": "2-9",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "reaper",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "reaper",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "pit",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "zombie",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "erongil",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chest",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "pit",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "goblin",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "fimir",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "icegargoyle",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "pit",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "fimir",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "rock",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "13-6",
+   "b": "14-6"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "15-9",
+   "b": "15-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "secret": true,
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "secret": true,
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "secret": true,
+   "a": "17-18",
+   "b": "17-19"
+  }
+ ],
+ "searches": [
+  "6-12",
+  "11-9"
+ ],
+ "events": {
+  "reveal@17-11": [
+   {
+    "type": "message",
+    "text": "Bufera di neve incantata: chi inizia il turno qui perde 1 Punto Corpo, e non si può cercare."
+   }
+  ],
+  "reveal@16-7": [
+   {
+    "type": "message",
+    "text": "Gargoyle di Ghiaccio: gli incantesimi di fuoco gli fanno danni doppi."
+   }
+  ],
+  "reveal@5-8": [
+   {
+    "type": "message",
+    "text": "Porta infuocata: chi la attraversa perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@2-6": [
+   {
+    "type": "message",
+    "text": "Mietitori di Morte: chi è colpito tira 1 dado; con uno scudo nero è congelato finché, a inizio turno, non tira uno scudo bianco."
+   }
+  ],
+  "reveal@6-12": [
+   {
+    "type": "message",
+    "text": "La tomba di Gwynt. Finché Erongil vive il suo fantasma avverte: «Nessuna magia attraversa il Cerchio del Potere»."
+   }
+  ],
+  "find@6-12": [
+   {
+    "type": "message",
+    "text": "Se Erongil è morto il fantasma dice: «Guarda sotto la tomba»: 500 monete d'oro."
+   }
+  ],
+  "find@11-9": [
+   {
+    "type": "message",
+    "text": "Nella cassa ci sono 100 monete d'oro."
+   }
+  ],
+  "reveal@10-20": [
+   {
+    "type": "message",
+    "text": "Abisso infuocato: per attraversarlo si tira 1 dado; con un teschio si cade, aggrappati (1 Punto Corpo, e 1 a ogni turno) finché un compagno accanto non vi soccorre."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "Erongil: nel Cerchio del Potere è immune alla magia e nessun oggetto magico vi entra. Ogni turno evoca un non morto (1d6: 1-2 Zombi, 3-4 Scheletro, 5-6 Mummia)."
+   }
+  ],
+  "defeated@10-15": [
+   {
+    "type": "message",
+    "text": "L'armatura di Erongil si sbriciola."
+   }
+  ],
+  "end@17-24": [
+   {
+    "type": "message",
+    "text": "La Fortezza è libera."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "icegargoyle": {
+   "kind": "monster",
+   "name": "Gargoyle di Ghiaccio",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 6,
+   "def": 5,
+   "hp": 6,
+   "mp": 4
+  },
+  "erongil": {
+   "kind": "monster",
+   "name": "Erongil",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 4,
+   "atk": 2,
+   "def": 6,
+   "hp": 5,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "La Vendetta del Mago del Tempo": "The Vengeance of the Weather Wizard",
+   "Lo stregone Erongil ha ucciso il mago del tempo Gwynt e ne ha preso la Fortezza. Liberatela perché l'anima di Gwynt riposi in pace.": "The sorcerer Erongil has killed the weather wizard Gwynt and taken his Fortress. Free it so that Gwynt's soul may rest in peace.",
+   "Bufera di neve incantata: chi inizia il turno qui perde 1 Punto Corpo, e non si può cercare.": "Enchanted blizzard: whoever starts their turn here loses 1 Body Point, and no searching is possible.",
+   "Gargoyle di Ghiaccio: gli incantesimi di fuoco gli fanno danni doppi.": "Ice Gargoyle: fire spells do double damage to it.",
+   "Porta infuocata: chi la attraversa perde 1 Punto Corpo.": "Flaming door: whoever goes through it loses 1 Body Point.",
+   "Mietitori di Morte: chi è colpito tira 1 dado; con uno scudo nero è congelato finché, a inizio turno, non tira uno scudo bianco.": "Death Reapers: whoever is hit rolls 1 die; on a black shield they are frozen until, at the start of a turn, they roll a white shield.",
+   "La tomba di Gwynt. Finché Erongil vive il suo fantasma avverte: «Nessuna magia attraversa il Cerchio del Potere».": "Gwynt's tomb. While Erongil lives his ghost warns: “No magic crosses the Circle of Power”.",
+   "Se Erongil è morto il fantasma dice: «Guarda sotto la tomba»: 500 monete d'oro.": "If Erongil is dead the ghost says: “Look under the tomb”: 500 gold coins.",
+   "Nella cassa ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Abisso infuocato: per attraversarlo si tira 1 dado; con un teschio si cade, aggrappati (1 Punto Corpo, e 1 a ogni turno) finché un compagno accanto non vi soccorre.": "Flaming chasm: to cross it roll 1 die; on a skull you fall and hang on (1 Body Point, and 1 every turn) until an adjacent companion rescues you.",
+   "Erongil: nel Cerchio del Potere è immune alla magia e nessun oggetto magico vi entra. Ogni turno evoca un non morto (1d6: 1-2 Zombi, 3-4 Scheletro, 5-6 Mummia).": "Erongil: in the Circle of Power he is immune to magic and no magic item can enter. Each turn he summons an undead (1d6: 1-2 Zombie, 3-4 Skeleton, 5-6 Mummy).",
+   "L'armatura di Erongil si sbriciola.": "Erongil's armour crumbles.",
+   "La Fortezza è libera.": "The Fortress is free.",
+   "Gargoyle di Ghiaccio": "Ice Gargoyle",
+   "Erongil": "Erongil"
+  }
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Castello del Terrore",
+ "description": "Borough ha scoperto l'Incantesimo Proibito e sta per resuscitare Grimdead, il Dio del Caos, sepolto nel Castello del Terrore. Fermate il rituale!",
+ "wandering": "skeleton",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "2-5",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "weaponrack",
+   "at": "3-12",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "tomb",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "pit",
+   "at": "1-23",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "goblin",
+   "at": "2-2",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "2-9",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "goblin",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "goblin",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "mummy",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "pit",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "zombie",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "pit",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "rock",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "gargoyle",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chest",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "deadgod",
+   "at": "13-4",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "fake": true,
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "fake": true,
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "fake": true,
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "secret": true,
+   "a": "6-12",
+   "b": "7-12"
+  },
+  {
+   "secret": true,
+   "a": "12-5",
+   "b": "12-6"
+  }
+ ],
+ "searches": [
+  "16-18"
+ ],
+ "events": {
+  "reveal@1-19": [
+   {
+    "type": "message",
+    "text": "La porta è chiusa da una forza magica: non si apre in nessun modo. Dall'altra parte si percepisce una presenza sinistra."
+   }
+  ],
+  "reveal@1-24": [
+   {
+    "type": "message",
+    "text": "La porta è chiusa da una forza magica: non si apre in nessun modo. Dall'altra parte si percepisce una presenza sinistra."
+   }
+  ],
+  "reveal@10-10": [
+   {
+    "type": "message",
+    "text": "La porta è chiusa da una forza magica: non si apre in nessun modo. Dall'altra parte si percepisce una presenza sinistra."
+   }
+  ],
+  "reveal@13-4": [
+   {
+    "type": "message",
+    "text": "«Clang»: la testa del cadavere si gira. «Finalmente! Sono rinato! Le vostre armi sono inutili contro un dio. Scappate, sciocchi mortali!» Grimdead non è toccato da armi né incantesimi, muove di 1 casella e attacca con 2 dadi."
+   }
+  ],
+  "find@16-18": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è una pietra rossa, l'Occhio di Drago: consegnate la carta artefatto."
+   }
+  ],
+  "end@15-2": [
+   {
+    "type": "message",
+    "text": "Siete fuggiti dal castello: Grimdead è risorto."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "deadgod": {
+   "kind": "monster",
+   "name": "Grimdead",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 1,
+   "atk": 2,
+   "def": 6,
+   "hp": 9,
+   "mp": 9
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Castello del Terrore": "5. The Castle of Terror",
+   "Borough ha scoperto l'Incantesimo Proibito e sta per resuscitare Grimdead, il Dio del Caos, sepolto nel Castello del Terrore. Fermate il rituale!": "Borough has discovered the Forbidden Spell and is about to raise Grimdead, the God of Chaos, buried in the Castle of Terror. Stop the ritual!",
+   "La porta è chiusa da una forza magica: non si apre in nessun modo. Dall'altra parte si percepisce una presenza sinistra.": "The door is sealed by a magic force: there is no way to open it. You sense a sinister presence on the other side.",
+   "«Clang»: la testa del cadavere si gira. «Finalmente! Sono rinato! Le vostre armi sono inutili contro un dio. Scappate, sciocchi mortali!» Grimdead non è toccato da armi né incantesimi, muove di 1 casella e attacca con 2 dadi.": "“Clang”: the corpse's head turns. “At last! I am reborn! Your weapons are useless against a god. Run, foolish mortals!” Grimdead is not harmed by weapons or spells, moves 1 square and attacks with 2 dice.",
+   "Nel forziere c'è una pietra rossa, l'Occhio di Drago: consegnate la carta artefatto.": "The chest holds a red stone, the Dragon's Eye: hand over the artifact card.",
+   "Siete fuggiti dal castello: Grimdead è risorto.": "You have fled the castle: Grimdead has risen.",
+   "Grimdead": "Grimdead"
+  }
+ }
+}

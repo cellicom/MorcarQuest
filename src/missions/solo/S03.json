@@ -1,0 +1,435 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Gli Occhi del Caos 1: Le Tombe Esterne",
+ "description": "Gli Ogre hanno colpito durante la commemorazione alle Tombe della Falange. Pierre Chancier vi guida all'ingresso: entrate in fila dalla porta sul bordo sinistro e trovate le scale per le catacombe profonde. Gli Occhi del Caos possono rubare un incantesimo (dado: 1-3 il Mago perde una carta, 4 l'Elfo, 5-6 nulla).",
+ "wandering": "goblin",
+ "start": "10-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "tomb",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "tomb",
+   "at": "12-2",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chaoseye",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "chaoseye",
+   "at": "2-19",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "chest",
+   "at": "2-20",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "zombie",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "ogre",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "zombie",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "zombie",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "ogre",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "zombie",
+   "at": "5-11",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "ogre",
+   "at": "5-18",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "pit",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "6-14",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "6-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "zombie",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chest",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "zombie",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "zombie",
+   "at": "9-3",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "9-6",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "ogre",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoseye",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chest",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "ogre",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block2",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "skeleton",
+   "at": "11-3",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "skeleton",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "zombie",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "skeleton",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "ogre",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "zombie",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "14-1",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "pit",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "rock",
+   "at": "14-14",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "goblin",
+   "at": "14-15",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "orc",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "orc",
+   "at": "14-17",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "ogre",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "goblin",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "ogre",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "pierre",
+   "at": "10-2",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  }
+ ],
+ "searches": [
+  "2-20"
+ ],
+ "events": {
+  "reveal@8-16": [
+   {
+    "type": "message",
+    "text": "L'Occhio del Caos rende gli Ogre di questa stanza più forti: 1 dado di attacco in più."
+   }
+  ],
+  "reveal@14-18": [
+   {
+    "type": "message",
+    "text": "I Goblin qui hanno balestre scadenti: tirano 3 dadi. Gli Eroi non possono usarle."
+   }
+  ],
+  "reveal@6-9": [
+   {
+    "type": "message",
+    "text": "La Maledizione: chi apre una tomba per derubarla perde 1 Punto Corpo fino alla fine della missione; se li perde tutti così, diventa uno Zombi."
+   }
+  ],
+  "find@2-20": [
+   {
+    "type": "message",
+    "text": "Pescate due carte Tesoro. Il gas riempie la stanza: ogni Eroe tira 1 dado, senza scudo perde 1 Punto Corpo; poi un Troll (M6 A3 D4 C4) vi attacca. Scendendo, ogni Eroe tira due volte 2d6: con 6 o meno lo colpisce un masso. I gradini restano bloccati."
+   }
+  ],
+  "end@4-20": [
+   {
+    "type": "message",
+    "text": "Scendete nelle catacombe profonde."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "ogre": {
+   "kind": "monster",
+   "name": "Ogre",
+   "img": "OgreWarrior.png",
+   "boss": false,
+   "move": 6,
+   "atk": 5,
+   "def": 5,
+   "hp": 2,
+   "mp": 1
+  },
+  "pierre": {
+   "kind": "npc",
+   "name": "Pierre Chancier",
+   "img": "NpcNoble.png",
+   "boss": false,
+   "move": 8,
+   "atk": 2,
+   "def": 2,
+   "hp": 5,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "Gli Occhi del Caos 1: Le Tombe Esterne": "Eyes of Chaos 1: The Outer Tombs",
+   "Gli Ogre hanno colpito durante la commemorazione alle Tombe della Falange. Pierre Chancier vi guida all'ingresso: entrate in fila dalla porta sul bordo sinistro e trovate le scale per le catacombe profonde. Gli Occhi del Caos possono rubare un incantesimo (dado: 1-3 il Mago perde una carta, 4 l'Elfo, 5-6 nulla).": "The Ogres struck during the remembrance at the Tombs of the Phalanx. Pierre Chancier guides you to the entrance: come in single file through the door on the left edge and find the stairway to the deep catacombs. The Eyes of Chaos can steal a spell (die: 1-3 the Wizard loses a card, 4 the Elf, 5-6 nothing).",
+   "L'Occhio del Caos rende gli Ogre di questa stanza più forti: 1 dado di attacco in più.": "The Eye of Chaos makes the Ogres of this room stronger: 1 extra attack die.",
+   "I Goblin qui hanno balestre scadenti: tirano 3 dadi. Gli Eroi non possono usarle.": "The Goblins here have shoddy crossbows: they shoot 3 dice. The Heroes cannot use them.",
+   "La Maledizione: chi apre una tomba per derubarla perde 1 Punto Corpo fino alla fine della missione; se li perde tutti così, diventa uno Zombi.": "The Curse: whoever opens a tomb to rob it loses 1 Body Point until the end of the quest; if they lose them all this way, they become a Zombie.",
+   "Pescate due carte Tesoro. Il gas riempie la stanza: ogni Eroe tira 1 dado, senza scudo perde 1 Punto Corpo; poi un Troll (M6 A3 D4 C4) vi attacca. Scendendo, ogni Eroe tira due volte 2d6: con 6 o meno lo colpisce un masso. I gradini restano bloccati.": "Draw two Treasure cards. Gas fills the room: each Hero rolls 1 die, without a shield they lose 1 Body Point; then a Troll (M6 A3 D4 B4) attacks you. On the way down each Hero rolls 2d6 twice: on 6 or less a boulder hits them. The steps stay blocked.",
+   "Scendete nelle catacombe profonde.": "Go down into the deep catacombs.",
+   "Ogre": "Ogre",
+   "Pierre Chancier": "Pierre Chancier"
+  }
+ }
+}

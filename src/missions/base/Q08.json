@@ -1,0 +1,432 @@
+{
+ "version": 2,
+ "name": "8. Il Mago del Fuoco",
+ "description": "Gli orchi delle Montagne Oscure usano la magia del fuoco nelle loro scorrerie, con l'aiuto di Balur, il mago del fuoco: il fuoco non può ferirlo e i maghi del Re non riescono a contrastarlo. Entrate nel suo covo sotto la Rupe di Fuoco Oscuro e distruggetelo: 100 monete d'oro a testa.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block2",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "10-9",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "19-10",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "bookcase",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "sorcererstable",
+   "at": "9-11",
+   "rot": 90
+  },
+  {
+   "id": "p13",
+   "type": "bookcase",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "chest",
+   "at": "12-22",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "table",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "pit",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "6-1",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "spear",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "spear",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "pit",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "spear",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "19-8",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "zombie",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "1-25",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "3-5",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "balur",
+   "at": "4-3",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "zombie",
+   "at": "9-16",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "11-5",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "mummy",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "zombie",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "12-23",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "skeleton",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skeleton",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "orc",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "skeleton",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "orc",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "skeleton",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "orc",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "17-21",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "skeleton",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "skeleton",
+   "at": "19-6",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "7-25",
+   "b": "7-26"
+  },
+  {
+   "a": "9-3",
+   "b": "10-3"
+  },
+  {
+   "a": "10-5",
+   "b": "11-5"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "12-25",
+   "b": "12-26"
+  },
+  {
+   "a": "14-4",
+   "b": "15-4"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-6",
+   "b": "19-6"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "secret": true,
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "secret": true,
+   "a": "13-9",
+   "b": "13-10"
+  }
+ ],
+ "searches": [
+  "11-22"
+ ],
+ "events": {
+  "find@11-22": [
+   {
+    "type": "message",
+    "text": "Il forziere contiene 150 monete d'oro e la Bacchetta Magica (vedi la carta artefatto)."
+   }
+  ],
+  "reveal@4-3": [
+   {
+    "type": "message",
+    "text": "Balur, il mago del fuoco! Gli incantesimi di fuoco non lo toccano. Lancia una volta ciascuno: palla di fuoco, tempesta di fuoco, tempesta, evoca orchi, paura e fuga. Con la fuga sparisce e ricompare nella stanza centrale (casella 10-13) quando ne aprite la porta: spostate lì il suo segnalino."
+   }
+  ],
+  "defeated@4-3": [
+   {
+    "type": "message",
+    "text": "Balur è distrutto: 100 monete d'oro a testa."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "balur": {
+   "kind": "monster",
+   "name": "Balur",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 2,
+   "hp": 3,
+   "mp": 7,
+   "def": 5
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "8. Il Mago del Fuoco": "8. The Fire Mage",
+   "Gli orchi delle Montagne Oscure usano la magia del fuoco nelle loro scorrerie, con l'aiuto di Balur, il mago del fuoco: il fuoco non può ferirlo e i maghi del Re non riescono a contrastarlo. Entrate nel suo covo sotto la Rupe di Fuoco Oscuro e distruggetelo: 100 monete d'oro a testa.": "The orcs of the Black Mountains use fire magic in their raids, with the help of Balur, the Fire Mage: fire cannot hurt him and the King's wizards cannot counter him. Enter his lair beneath Black Fire Crag and destroy him: 100 gold coins each.",
+   "Il forziere contiene 150 monete d'oro e la Bacchetta Magica (vedi la carta artefatto).": "The chest holds 150 gold coins and the Wand of Magic (see the artifact card).",
+   "Balur, il mago del fuoco! Gli incantesimi di fuoco non lo toccano. Lancia una volta ciascuno: palla di fuoco, tempesta di fuoco, tempesta, evoca orchi, paura e fuga. Con la fuga sparisce e ricompare nella stanza centrale (casella 10-13) quando ne aprite la porta: spostate lì il suo segnalino.": "Balur, the Fire Mage! Fire spells do not affect him. He casts each of these once: Ball of Flame, Firestorm, Tempest, Summon Orcs, Fear and Escape. With Escape he vanishes and reappears in the central room (square 10-13) when you open its door: move his marker there.",
+   "Balur è distrutto: 100 monete d'oro a testa.": "Balur is destroyed: 100 gold coins each.",
+   "Balur": "Balur"
+  }
+ }
+}

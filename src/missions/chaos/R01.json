@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "1. Evocazione della Forza",
+ "description": "Berag, un temibile Fimir, ha rubato i tre tesori magici dell'isola di Nifon. Trovate il suo nascondiglio sotto il monte Fyuji, sconfiggetelo e riportate i tre forzieri alle scale: 100 monete d'oro a testa.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "torturetable",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "sorcererstable",
+   "at": "15-6",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "16-12",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "zombie",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "chest",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "skeleton",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "throne",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "berag",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "11-7",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "chest",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "goblin",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chest",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "12-7",
+   "b": "12-8"
+  },
+  {
+   "a": "12-9",
+   "b": "12-10"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "reveal@14-6": [
+   {
+    "type": "message",
+    "text": "In questa missione i tre forzieri (A, B, C) contengono i tesori di Nifon. Un Eroe ne porta uno solo per volta e, finché lo porta, muove con un solo dado."
+   }
+  ],
+  "defeated@10-12": [
+   {
+    "type": "message",
+    "text": "Berag è sconfitto."
+   }
+  ],
+  "end@15-2": [
+   {
+    "type": "message",
+    "text": "Se avete con voi i tre forzieri, il Signore di Nifon vi dà 100 monete d'oro a testa."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "berag": {
+   "kind": "monster",
+   "name": "Berag",
+   "img": "Fimir.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 3,
+   "hp": 3,
+   "mp": 1
+  }
+ },
+ "translations": {
+  "en": {
+   "1. Evocazione della Forza": "1. Summoning the Strength",
+   "Berag, un temibile Fimir, ha rubato i tre tesori magici dell'isola di Nifon. Trovate il suo nascondiglio sotto il monte Fyuji, sconfiggetelo e riportate i tre forzieri alle scale: 100 monete d'oro a testa.": "Berag, a fearsome Fimir, has stolen the three magic treasures of the island of Nifon. Find his hideout beneath Mount Fyuji, defeat him and bring the three chests back to the stairway: 100 gold coins each.",
+   "In questa missione i tre forzieri (A, B, C) contengono i tesori di Nifon. Un Eroe ne porta uno solo per volta e, finché lo porta, muove con un solo dado.": "In this quest the three chests (A, B, C) hold the treasures of Nifon. A Hero carries only one at a time and, while carrying it, moves with a single die.",
+   "Berag è sconfitto.": "Berag is defeated.",
+   "Se avete con voi i tre forzieri, il Signore di Nifon vi dà 100 monete d'oro a testa.": "If you have all three chests with you, the Lord of Nifon gives you 100 gold coins each.",
+   "Berag": "Berag"
+  }
+ }
+}

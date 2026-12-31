@@ -1,0 +1,1220 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "9-10. Regni Nascosti",
+ "description": "Le profondità della fortezza di Sinestra. Uno specchio grande porta al Regno della Riflessione, dove è prigioniera Millandriell: strofinatelo con l'Argento Lunare. Sconfiggete Sinestra, trovate l'Arco della Vendetta e salvate la principessa. Partite dalla scala a chiocciola. La metà destra del tabellone è la fortezza, la sinistra il Regno della Riflessione; tra le due i Punti Corpo e Mente non si ripristinano.",
+ "wandering": "chaoswarrior",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "innersanctum",
+   "at": "8-11",
+   "rot": 270
+  },
+  {
+   "id": "p2",
+   "type": "stairs",
+   "at": "2-24",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "mirror",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "mirror",
+   "at": "11-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "weaponrack",
+   "at": "2-18",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "bookcase",
+   "at": "3-15",
+   "rot": 90
+  },
+  {
+   "id": "p7",
+   "type": "alchemistsbench",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "table",
+   "at": "14-17",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "bookcase",
+   "at": "15-23",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "torturetable",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "table",
+   "at": "15-8",
+   "rot": 90
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "mirrorogre",
+   "at": "1-24",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "giantwolf",
+   "at": "2-17",
+   "rot": 90
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "3-16",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "chaoswarrior",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "3-21",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "3-22",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "skeleton",
+   "at": "4-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "4-24",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "elvenarcher",
+   "at": "5-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "elvenarcher",
+   "at": "5-14",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "orc",
+   "at": "5-16",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "fimir",
+   "at": "5-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "5-23",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "5-25",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "giantwolf",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "elvenwarrior",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block2",
+   "at": "7-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "elvenarcher",
+   "at": "7-18",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mirrorogre",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "skeleton",
+   "at": "7-23",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "zombie",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "zombie",
+   "at": "7-25",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "elvenarcher",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "giantwolf",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "spear",
+   "at": "8-17",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "elvenarcher",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skeleton",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "skeleton",
+   "at": "8-25",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "spear",
+   "at": "9-17",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "9-20",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "mirrorogre",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "pit",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "spear",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "zombie",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "zombie",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "skeleton",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "spear",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "pit",
+   "at": "11-19",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "rock",
+   "at": "11-21",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "elvenarcher",
+   "at": "12-11",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "giantwolf",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "spear",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "goblin",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "rock",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "fimir",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "block2",
+   "at": "13-13",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "rock",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "goblin",
+   "at": "13-20",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "orc",
+   "at": "13-22",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "orc",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "orc",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "orc",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "zombie",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "chaoswarrior",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "mirrorogre",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "chaoswarrior",
+   "at": "15-20",
+   "rot": 0
+  },
+  {
+   "id": "p73",
+   "type": "fimir",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p74",
+   "type": "orc",
+   "at": "16-15",
+   "rot": 0
+  },
+  {
+   "id": "p75",
+   "type": "trapdoor",
+   "at": "16-19",
+   "rot": 0
+  },
+  {
+   "id": "p76",
+   "type": "elvenwarrior",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p77",
+   "type": "spear",
+   "at": "16-22",
+   "rot": 0
+  },
+  {
+   "id": "p78",
+   "type": "spear",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p79",
+   "type": "spear",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p80",
+   "type": "goblin",
+   "at": "16-25",
+   "rot": 0
+  },
+  {
+   "id": "p81",
+   "type": "fimir",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p82",
+   "type": "fimir",
+   "at": "17-14",
+   "rot": 0
+  },
+  {
+   "id": "p83",
+   "type": "mirrorogre",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p84",
+   "type": "chaoswarrior",
+   "at": "17-20",
+   "rot": 0
+  },
+  {
+   "id": "p85",
+   "type": "pit",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p86",
+   "type": "rock",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p87",
+   "type": "rock",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p88",
+   "type": "goblin",
+   "at": "17-25",
+   "rot": 0
+  },
+  {
+   "id": "p89",
+   "type": "elvenwarrior",
+   "at": "18-20",
+   "rot": 0
+  },
+  {
+   "id": "p90",
+   "type": "goblin",
+   "at": "18-22",
+   "rot": 0
+  },
+  {
+   "id": "p91",
+   "type": "goblin",
+   "at": "18-23",
+   "rot": 0
+  },
+  {
+   "id": "p92",
+   "type": "block",
+   "at": "19-12",
+   "rot": 0
+  },
+  {
+   "id": "p93",
+   "type": "goblin",
+   "at": "19-16",
+   "rot": 0
+  },
+  {
+   "id": "p94",
+   "type": "goblin",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p95",
+   "type": "goblin",
+   "at": "19-18",
+   "rot": 0
+  },
+  {
+   "id": "p96",
+   "type": "wmtrap",
+   "at": "19-26",
+   "rot": 0
+  },
+  {
+   "id": "p97",
+   "type": "chaoswarrior",
+   "at": "1-2",
+   "rot": 0
+  },
+  {
+   "id": "p98",
+   "type": "chaoswarrior",
+   "at": "1-4",
+   "rot": 0
+  },
+  {
+   "id": "p99",
+   "type": "chaoswarrior",
+   "at": "1-6",
+   "rot": 0
+  },
+  {
+   "id": "p100",
+   "type": "rock",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p101",
+   "type": "elvenwarrior",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p102",
+   "type": "giantwolf",
+   "at": "2-8",
+   "rot": 0
+  },
+  {
+   "id": "p103",
+   "type": "giantwolf",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p104",
+   "type": "mirrorogre",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p105",
+   "type": "chest",
+   "at": "4-4",
+   "rot": 0
+  },
+  {
+   "id": "p106",
+   "type": "elvenwarrior",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p107",
+   "type": "chaoswarrior",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p108",
+   "type": "block",
+   "at": "4-12",
+   "rot": 0
+  },
+  {
+   "id": "p109",
+   "type": "skeleton",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p110",
+   "type": "skeleton",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p111",
+   "type": "block",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p112",
+   "type": "skeleton",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p113",
+   "type": "goblin",
+   "at": "6-6",
+   "rot": 0
+  },
+  {
+   "id": "p114",
+   "type": "gargoyle",
+   "at": "6-8",
+   "rot": 0
+  },
+  {
+   "id": "p115",
+   "type": "zombie",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p116",
+   "type": "mummy",
+   "at": "7-5",
+   "rot": 0
+  },
+  {
+   "id": "p117",
+   "type": "mirrorogre",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p118",
+   "type": "goblin",
+   "at": "7-9",
+   "rot": 0
+  },
+  {
+   "id": "p119",
+   "type": "giantwolf",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p120",
+   "type": "zombie",
+   "at": "8-5",
+   "rot": 0
+  },
+  {
+   "id": "p121",
+   "type": "orc",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p122",
+   "type": "chest",
+   "at": "9-7",
+   "rot": 0
+  },
+  {
+   "id": "p123",
+   "type": "orc",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p124",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p125",
+   "type": "skeleton",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p126",
+   "type": "zombie",
+   "at": "10-4",
+   "rot": 0
+  },
+  {
+   "id": "p127",
+   "type": "fimir",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p128",
+   "type": "orc",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p129",
+   "type": "orc",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p130",
+   "type": "mirrorogre",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p131",
+   "type": "orc",
+   "at": "12-7",
+   "rot": 0
+  },
+  {
+   "id": "p132",
+   "type": "goblin",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p133",
+   "type": "goblin",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p134",
+   "type": "wmtrap",
+   "at": "13-1",
+   "rot": 0
+  },
+  {
+   "id": "p135",
+   "type": "orc",
+   "at": "13-7",
+   "rot": 0
+  },
+  {
+   "id": "p136",
+   "type": "pit",
+   "at": "13-8",
+   "rot": 0
+  },
+  {
+   "id": "p137",
+   "type": "spear",
+   "at": "13-9",
+   "rot": 0
+  },
+  {
+   "id": "p138",
+   "type": "giantwolf",
+   "at": "13-11",
+   "rot": 0
+  },
+  {
+   "id": "p139",
+   "type": "orc",
+   "at": "14-8",
+   "rot": 0
+  },
+  {
+   "id": "p140",
+   "type": "skeleton",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p141",
+   "type": "elvenwarrior",
+   "at": "15-5",
+   "rot": 0
+  },
+  {
+   "id": "p142",
+   "type": "fimir",
+   "at": "15-7",
+   "rot": 0
+  },
+  {
+   "id": "p143",
+   "type": "chaoswarrior",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p144",
+   "type": "fimir",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p145",
+   "type": "chaoswarrior",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p146",
+   "type": "elvenwarrior",
+   "at": "17-4",
+   "rot": 0
+  },
+  {
+   "id": "p147",
+   "type": "trapdoor",
+   "at": "17-5",
+   "rot": 0
+  },
+  {
+   "id": "p148",
+   "type": "skeleton",
+   "at": "17-6",
+   "rot": 0
+  },
+  {
+   "id": "p149",
+   "type": "chaoswarrior",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p150",
+   "type": "block",
+   "at": "19-3",
+   "rot": 0
+  },
+  {
+   "id": "p151",
+   "type": "sinestra",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p152",
+   "type": "millandriell",
+   "at": "5-12",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-21",
+   "b": "5-22"
+  },
+  {
+   "a": "8-25",
+   "b": "8-26"
+  },
+  {
+   "a": "9-20",
+   "b": "10-20"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-8",
+   "b": "5-8"
+  },
+  {
+   "a": "9-5",
+   "b": "10-5"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "15-1",
+   "b": "15-2"
+  },
+  {
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "secret": true,
+   "a": "5-17",
+   "b": "5-18"
+  },
+  {
+   "secret": true,
+   "a": "6-16",
+   "b": "7-16"
+  },
+  {
+   "secret": true,
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "secret": true,
+   "a": "14-22",
+   "b": "15-22"
+  },
+  {
+   "secret": true,
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "secret": true,
+   "a": "13-9",
+   "b": "14-9"
+  },
+  {
+   "portcullis": true,
+   "locked": true,
+   "a": "4-11",
+   "b": "5-11"
+  }
+ ],
+ "searches": [
+  "2-16",
+  "2-18",
+  "11-23",
+  "15-23",
+  "9-7",
+  "4-4",
+  "11-6"
+ ],
+ "events": {
+  "reveal@16-19": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@6-16": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@8-14": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@12-14": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@2-17": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@19-26": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@17-5": [
+   {
+    "type": "message",
+    "text": "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo."
+   }
+  ],
+  "reveal@2-8": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@3-7": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@7-11": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@13-11": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@13-1": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@2-16": [
+   {
+    "type": "message",
+    "text": "Nello specchio si vede Millandriell. Quando l'Eroe con l'Argento Lunare si avvicina diventa nero: cercate il tesoro in questa stanza per aprire il passaggio."
+   }
+  ],
+  "find@2-16": [
+   {
+    "type": "message",
+    "text": "Il passaggio è aperto. Chi entra nello specchio va posto nella casella G (riga 6, colonna 11, accanto alla principessa) e può continuare a muoversi. Non si torna indietro dallo specchio."
+   },
+   {
+    "type": "revealDoor",
+    "door": "3-9|3-10",
+    "open": true
+   }
+  ],
+  "find@2-18": [
+   {
+    "type": "message",
+    "text": "Tra le armi della rastrelliera c'è una chiave d'ottone."
+   }
+  ],
+  "find@11-23": [
+   {
+    "type": "message",
+    "text": "Sulla panca c'è una Pozione Elfica di Velocità: 12 caselle di movimento e 2 attacchi per turno, finché l'Elfo non perde almeno 1 Punto Corpo."
+   }
+  ],
+  "find@15-23": [
+   {
+    "type": "message",
+    "text": "Nella libreria c'è una Pozione Elfica della Visione: l'Eroe vede porte segrete e trappole in linea di vista, finché l'Elfo non perde almeno 1 Punto Corpo."
+   }
+  ],
+  "reveal@10-11": [
+   {
+    "type": "message",
+    "text": "Il santuario di Sinestra. Conosce Contro Incantesimo, Tempesta di Fuoco, Colpo Mentale, Specchio Magico, Rianimazione, Rigenerare il Caos, Evocare i Lupi e Licantropia."
+   }
+  ],
+  "defeated@10-11": [
+   {
+    "type": "message",
+    "text": "Sinestra è morta. Se avete trovato Millandriell, la missione è finita."
+   }
+  ],
+  "reveal@5-12": [
+   {
+    "type": "message",
+    "text": "Millandriell è felicissima di vedervi. La saracinesca si apre con la chiave d'ottone; senza, un Eroe per turno può forzarla tirando con 2 dadi meno dei suoi Punti Corpo."
+   }
+  ],
+  "find@9-7": [
+   {
+    "type": "message",
+    "text": "Nel forziere c'è un grande rubino da 800 monete d'oro."
+   }
+  ],
+  "find@4-4": [
+   {
+    "type": "message",
+    "text": "Ago avvelenato! Se non era disinnescato, l'Eroe perde 3 Punti Corpo. Nel forziere c'è una Pozione Elfica di Velocità."
+   }
+  ],
+  "find@11-6": [
+   {
+    "type": "message",
+    "text": "Nello specchio c'è l'immagine dell'Arco della Vendetta: l'Eroe con l'Argento Lunare può aprire il passaggio e prenderlo. A fine missione la Regina lo riprende."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "sinestra": {
+   "kind": "monster",
+   "name": "Sinestra",
+   "img": "Archmage.png",
+   "boss": true,
+   "move": 8,
+   "atk": 4,
+   "def": 4,
+   "hp": 4,
+   "mp": 9
+  },
+  "millandriell": {
+   "kind": "npc",
+   "name": "Principessa Millandriell",
+   "img": "Millandriell.png",
+   "boss": false,
+   "move": 6,
+   "atk": 1,
+   "def": 2,
+   "hp": 2,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "9-10. Regni Nascosti": "9-10. Hidden Realms",
+   "Le profondità della fortezza di Sinestra. Uno specchio grande porta al Regno della Riflessione, dove è prigioniera Millandriell: strofinatelo con l'Argento Lunare. Sconfiggete Sinestra, trovate l'Arco della Vendetta e salvate la principessa. Partite dalla scala a chiocciola. La metà destra del tabellone è la fortezza, la sinistra il Regno della Riflessione; tra le due i Punti Corpo e Mente non si ripristinano.": "The depths of Sinestra's fortress. A large mirror leads to the Realm of Reflection, where Millandriell is held prisoner: rub it with the Lunar Silver. Defeat Sinestra, find the Bow of Vengeance and save the princess. Start from the spiral stairway. The right half of the board is the fortress, the left the Realm of Reflection; Body and Mind Points are not restored between the two.",
+   "Botole collegate da un tunnel: Eroe o mostro che mette piede su una passa subito sull'altra e il suo turno finisce. Il tunnel è pericoloso: l'Eroe che lo attraversa tira 1 dado e con un teschio perde 1 Punto Corpo.": "Pit traps linked by a tunnel: a Hero or monster that steps onto one passes at once to the other and their turn ends. The tunnel is dangerous: a Hero who goes through it rolls 1 die and on a skull loses 1 Body Point.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Nello specchio si vede Millandriell. Quando l'Eroe con l'Argento Lunare si avvicina diventa nero: cercate il tesoro in questa stanza per aprire il passaggio.": "Millandriell can be seen in the mirror. When the Hero with the Lunar Silver comes near, it turns black: search for treasure in this room to open the passage.",
+   "Il passaggio è aperto. Chi entra nello specchio va posto nella casella G (riga 6, colonna 11, accanto alla principessa) e può continuare a muoversi. Non si torna indietro dallo specchio.": "The passage is open. Whoever enters the mirror is placed on square G (row 6, column 11, next to the princess) and may continue to move. There is no going back through the mirror.",
+   "Tra le armi della rastrelliera c'è una chiave d'ottone.": "Among the weapons on the rack there is a brass key.",
+   "Sulla panca c'è una Pozione Elfica di Velocità: 12 caselle di movimento e 2 attacchi per turno, finché l'Elfo non perde almeno 1 Punto Corpo.": "On the bench there is an Elven Potion of Speed: 12 squares of movement and 2 attacks per turn, until the Elf loses at least 1 Body Point.",
+   "Nella libreria c'è una Pozione Elfica della Visione: l'Eroe vede porte segrete e trappole in linea di vista, finché l'Elfo non perde almeno 1 Punto Corpo.": "In the bookcase there is an Elven Potion of Vision: the Hero sees secret doors and traps in line of sight, until the Elf loses at least 1 Body Point.",
+   "Il santuario di Sinestra. Conosce Contro Incantesimo, Tempesta di Fuoco, Colpo Mentale, Specchio Magico, Rianimazione, Rigenerare il Caos, Evocare i Lupi e Licantropia.": "Sinestra's sanctuary. She knows Counter Spell, Fire of Wrath, Mind Blow, Magic Mirror, Reanimation, Restore Chaos, Summon Wolves and Lycanthropy.",
+   "Sinestra è morta. Se avete trovato Millandriell, la missione è finita.": "Sinestra is dead. If you have found Millandriell, the quest is over.",
+   "Millandriell è felicissima di vedervi. La saracinesca si apre con la chiave d'ottone; senza, un Eroe per turno può forzarla tirando con 2 dadi meno dei suoi Punti Corpo.": "Millandriell is overjoyed to see you. The portcullis opens with the brass key; without it, one Hero per turn may force it by rolling, with 2 dice, less than their Body Points.",
+   "Nel forziere c'è un grande rubino da 800 monete d'oro.": "The chest holds a large ruby worth 800 gold coins.",
+   "Ago avvelenato! Se non era disinnescato, l'Eroe perde 3 Punti Corpo. Nel forziere c'è una Pozione Elfica di Velocità.": "Poisoned needle! If it was not disarmed, the Hero loses 3 Body Points. The chest holds an Elven Potion of Speed.",
+   "Nello specchio c'è l'immagine dell'Arco della Vendetta: l'Eroe con l'Argento Lunare può aprire il passaggio e prenderlo. A fine missione la Regina lo riprende.": "In the mirror is the image of the Bow of Vengeance: the Hero with the Lunar Silver may open the passage and take it. At the end of the quest the Queen takes it back.",
+   "Sinestra": "Sinestra",
+   "Principessa Millandriell": "Princess Millandriell"
+  }
+ }
+}

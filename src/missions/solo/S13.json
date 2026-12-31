@@ -1,0 +1,321 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Salvataggio della Principessa",
+ "description": "La principessa Guendalina sta per essere sacrificata nel tempio di Anders, servitore del Caos. Salvatela e distruggete Anders: l'Imperatore offre 500 monete d'oro.",
+ "wandering": "orc",
+ "start": "19-1",
+ "exit": "19-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "table",
+   "at": "10-11",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "rock",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "spear",
+   "at": "1-14",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "spear",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "spear",
+   "at": "2-5",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "3-9",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "fimir",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "rock",
+   "at": "7-14",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "anders",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "pit",
+   "at": "11-1",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "chaoswarrior",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "11-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "skeleton",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "skeleton",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "gargoyle",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "fimir",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "chaoswarrior",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block",
+   "at": "19-2",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "guendalina",
+   "at": "15-4",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "3-12",
+   "b": "3-13"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "reveal@15-4": [
+   {
+    "type": "message",
+    "text": "La principessa Guendalina: una volta liberata combatte al vostro fianco."
+   }
+  ],
+  "reveal@9-12": [
+   {
+    "type": "message",
+    "text": "Anders prepara la cerimonia. Lancia Evoca Pelleverde, Paura, Fuga, Palla di Fuoco (2 volte) e Tempesta di Fuoco; nessuna magia del fuoco può ferirlo."
+   }
+  ],
+  "defeated@9-12": [
+   {
+    "type": "message",
+    "text": "Anders è distrutto."
+   }
+  ],
+  "end@19-1": [
+   {
+    "type": "message",
+    "text": "Riportate Guendalina all'Imperatore: 500 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "guendalina": {
+   "kind": "npc",
+   "name": "Principessa Guendalina",
+   "img": "NpcPrincess.png",
+   "boss": false,
+   "move": 10,
+   "atk": 4,
+   "def": 4,
+   "hp": 7,
+   "mp": 9
+  },
+  "anders": {
+   "kind": "monster",
+   "name": "Anders",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 3,
+   "def": 6,
+   "hp": 5,
+   "mp": 9
+  }
+ },
+ "translations": {
+  "en": {
+   "Il Salvataggio della Principessa": "The Rescue of the Princess",
+   "La principessa Guendalina sta per essere sacrificata nel tempio di Anders, servitore del Caos. Salvatela e distruggete Anders: l'Imperatore offre 500 monete d'oro.": "Princess Guendalina is about to be sacrificed in the temple of Anders, a servant of Chaos. Save her and destroy Anders: the Emperor offers 500 gold coins.",
+   "La principessa Guendalina: una volta liberata combatte al vostro fianco.": "Princess Guendalina: once freed she fights at your side.",
+   "Anders prepara la cerimonia. Lancia Evoca Pelleverde, Paura, Fuga, Palla di Fuoco (2 volte) e Tempesta di Fuoco; nessuna magia del fuoco può ferirlo.": "Anders prepares the ceremony. He casts Summon Greenskins, Fear, Escape, Ball of Flame (twice) and Fire of Wrath; no fire magic can harm him.",
+   "Anders è distrutto.": "Anders is destroyed.",
+   "Riportate Guendalina all'Imperatore: 500 monete d'oro.": "Bring Guendalina back to the Emperor: 500 gold coins.",
+   "Principessa Guendalina": "Princess Guendalina",
+   "Anders": "Anders"
+  }
+ }
+}

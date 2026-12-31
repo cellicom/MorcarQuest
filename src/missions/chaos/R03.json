@@ -1,0 +1,241 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "3. La Fortezza del Dolore",
+ "description": "La principessa Miku è rinchiusa nella Fortezza del Dolore. Trovatela e riportatela sana e salva alle scale: 150 monete d'oro a testa, più 100 a chi la trova e la scorta. Se muore, nessuna ricompensa.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "sorcererstable",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "8-6",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "1-4",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "1-9",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "goblin",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "2-14",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "3-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "zombie",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "chest",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fimir",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "goblin",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "skeleton",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "miku",
+   "at": "3-3",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "a": "1-7",
+   "b": "2-7"
+  },
+  {
+   "a": "1-12",
+   "b": "2-12"
+  },
+  {
+   "a": "1-15",
+   "b": "2-15"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "7-14",
+   "b": "8-14"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  }
+ ],
+ "searches": [
+  "6-18"
+ ],
+ "events": {
+  "find@6-18": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 100 monete d'oro."
+   }
+  ],
+  "reveal@3-3": [
+   {
+    "type": "message",
+    "text": "Scatta l'allarme! Tutti i mostri, le porte e i mobili compaiono. Miku segue l'Eroe che ha aperto la sua cella: muove con 1 dado rosso (e così il suo accompagnatore), non attacca, si difende con 1 dado."
+   },
+   {
+    "type": "revealAll"
+   }
+  ],
+  "end@8-11": [
+   {
+    "type": "message",
+    "text": "Se Miku è con voi, è salva."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "miku": {
+   "kind": "npc",
+   "name": "Principessa Miku",
+   "img": "NpcPrincess.png",
+   "boss": false,
+   "move": 6,
+   "atk": 0,
+   "def": 1,
+   "hp": 3,
+   "mp": 0
+  }
+ },
+ "translations": {
+  "en": {
+   "3. La Fortezza del Dolore": "3. The Fortress of Pain",
+   "La principessa Miku è rinchiusa nella Fortezza del Dolore. Trovatela e riportatela sana e salva alle scale: 150 monete d'oro a testa, più 100 a chi la trova e la scorta. Se muore, nessuna ricompensa.": "Princess Miku is locked in the Fortress of Pain. Find her and bring her safe and sound to the stairway: 150 gold coins each, plus 100 to whoever finds and escorts her. If she dies, there is no reward.",
+   "Nel forziere ci sono 100 monete d'oro.": "The chest holds 100 gold coins.",
+   "Scatta l'allarme! Tutti i mostri, le porte e i mobili compaiono. Miku segue l'Eroe che ha aperto la sua cella: muove con 1 dado rosso (e così il suo accompagnatore), non attacca, si difende con 1 dado.": "The alarm sounds! All monsters, doors and furniture appear. Miku follows the Hero who opened her cell: she moves with 1 red die (and so does her escort), does not attack and defends with 1 die.",
+   "Se Miku è con voi, è salva.": "If Miku is with you, she is safe.",
+   "Principessa Miku": "Princess Miku"
+  }
+ }
+}

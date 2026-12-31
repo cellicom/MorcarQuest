@@ -1,0 +1,609 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "5. Il Laboratorio dell'Alchimista",
+ "description": "Nel laboratorio del perfido Mastro Alchimista c'è l'unica scorta conosciuta di Argento Lunare, che apre la via al Regno della Riflessione. Portatevi l'Esploratore, entrate dalla porta di ferro e uscite da quella di legno con la fiaschetta.",
+ "wandering": "zombie",
+ "start": "10-26",
+ "exit": "8-1",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "bookcase",
+   "at": "6-18",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "9-18",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "9-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "alchemistsbench",
+   "at": "8-11",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "cupboard",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "sorcererstable",
+   "at": "10-15",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "weaponrack",
+   "at": "11-18",
+   "rot": 90
+  },
+  {
+   "id": "p9",
+   "type": "gravestone",
+   "at": "12-1",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "table",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chaoswarrior",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "block",
+   "at": "1-15",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "1-26",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "elvenwarrior",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block2",
+   "at": "2-8",
+   "rot": 90
+  },
+  {
+   "id": "p19",
+   "type": "orc",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "giantwolf",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "mirrorogre",
+   "at": "3-12",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "elvenwarrior",
+   "at": "4-2",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chaoswarrior",
+   "at": "4-6",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "wmtrap",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "giantwolf",
+   "at": "5-10",
+   "rot": 90
+  },
+  {
+   "id": "p27",
+   "type": "chest",
+   "at": "5-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chest",
+   "at": "6-21",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "chaoswarrior",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "block",
+   "at": "7-12",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "elvenwarrior",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "fimir",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "elvenwarrior",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mirrorogre",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "chaoswarrior",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "chaoswarrior",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "chaoswarrior",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chaoswarrior",
+   "at": "10-3",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "10-11",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "alchemist",
+   "at": "10-13",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "pit",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "pit",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "chaoswarrior",
+   "at": "11-11",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "chaoswarrior",
+   "at": "11-13",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "giantwolf",
+   "at": "11-21",
+   "rot": 90
+  },
+  {
+   "id": "p50",
+   "type": "goblin",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "elvenwarrior",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "chaoswarrior",
+   "at": "12-26",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "goblin",
+   "at": "13-10",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "elvenwarrior",
+   "at": "13-19",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "fimir",
+   "at": "14-20",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "mirrorogre",
+   "at": "15-15",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "chaoswarrior",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "elvenwarrior",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "giantwolf",
+   "at": "17-17",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "chaoswarrior",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "block",
+   "at": "18-26",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "spear",
+   "at": "19-5",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "spear",
+   "at": "19-6",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "spear",
+   "at": "19-7",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "spear",
+   "at": "19-8",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "giantwolf",
+   "at": "19-11",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "elvenwarrior",
+   "at": "19-14",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "elvenwarrior",
+   "at": "19-17",
+   "rot": 0
+  },
+  {
+   "id": "p69",
+   "type": "spear",
+   "at": "19-19",
+   "rot": 0
+  },
+  {
+   "id": "p70",
+   "type": "spear",
+   "at": "19-20",
+   "rot": 0
+  },
+  {
+   "id": "p71",
+   "type": "spear",
+   "at": "19-21",
+   "rot": 0
+  },
+  {
+   "id": "p72",
+   "type": "spear",
+   "at": "19-22",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-1",
+   "b": "3-2"
+  },
+  {
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "10-20",
+   "b": "11-20"
+  },
+  {
+   "a": "12-13",
+   "b": "13-13"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "18-16",
+   "b": "19-16"
+  },
+  {
+   "secret": true,
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "secret": true,
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "secret": true,
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "portcullis": true,
+   "locked": true,
+   "a": "3-8",
+   "b": "4-8"
+  }
+ ],
+ "searches": [
+  "8-11",
+  "6-21",
+  "5-12"
+ ],
+ "events": {
+  "reveal@3-3": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@17-17": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@19-11": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@5-10": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@11-21": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@5-1": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@10-13": [
+   {
+    "type": "message",
+    "text": "Il Mastro Alchimista conosce gli incantesimi del Caos Colpo Mentale, Rigenerare il Caos, Evocare i Lupi e Licantropia."
+   }
+  ],
+  "reveal@4-8": [
+   {
+    "type": "message",
+    "text": "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone."
+   }
+  ],
+  "find@8-11": [
+   {
+    "type": "message",
+    "text": "Centinaia di bottiglie di liquido argentato: solo l'Esploratore sa quale è il vero Argento Lunare. Se è con voi, l'Eroe prende la fiaschetta."
+   }
+  ],
+  "find@6-21": [
+   {
+    "type": "message",
+    "text": "Dardo avvelenato! Se non era disinnescato, l'Eroe perde 2 Punti Corpo. Nel forziere ci sono la chiave d'ottone e gli Stivali Elfici."
+   }
+  ],
+  "find@5-12": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 2 Pozioni curative (4 Punti Corpo ciascuna) e 750 monete d'oro."
+   }
+  ],
+  "reveal@4-9": [
+   {
+    "type": "message",
+    "text": "Se l'Eroe che ha l'Esploratore muore, i mostri lo imprigionano qui: serve la chiave d'ottone per aprire la saracinesca, e ci saranno ogni volta 2 nuovi Guerrieri del Caos."
+   }
+  ],
+  "end@8-1": [
+   {
+    "type": "message",
+    "text": "Con la fiaschetta di Argento Lunare potete raggiungere il Regno della Riflessione."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "alchemist": {
+   "kind": "monster",
+   "name": "Mastro Alchimista",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 3,
+   "def": 3,
+   "hp": 4,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "5. Il Laboratorio dell'Alchimista": "5. The Alchemist's Laboratory",
+   "Nel laboratorio del perfido Mastro Alchimista c'è l'unica scorta conosciuta di Argento Lunare, che apre la via al Regno della Riflessione. Portatevi l'Esploratore, entrate dalla porta di ferro e uscite da quella di legno con la fiaschetta.": "In the laboratory of the wicked Master Alchemist is the only known supply of Lunar Silver, which opens the way to the Realm of Reflection. Take the Scout with you, enter by the iron door and leave by the wooden one with the flask.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "Il Mastro Alchimista conosce gli incantesimi del Caos Colpo Mentale, Rigenerare il Caos, Evocare i Lupi e Licantropia.": "The Master Alchemist knows the Chaos spells Mind Blow, Restore Chaos, Summon Wolves and Lycanthropy.",
+   "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone.": "Portcullis: it blocks movement and sight until opened with its mechanism or with the brass key.",
+   "Centinaia di bottiglie di liquido argentato: solo l'Esploratore sa quale è il vero Argento Lunare. Se è con voi, l'Eroe prende la fiaschetta.": "Hundreds of bottles of silver liquid: only the Scout knows which is the true Lunar Silver. If the Scout is with you, the Hero takes the flask.",
+   "Dardo avvelenato! Se non era disinnescato, l'Eroe perde 2 Punti Corpo. Nel forziere ci sono la chiave d'ottone e gli Stivali Elfici.": "Poisoned dart! If it was not disarmed, the Hero loses 2 Body Points. The chest holds the brass key and the Elven Boots.",
+   "Nel forziere ci sono 2 Pozioni curative (4 Punti Corpo ciascuna) e 750 monete d'oro.": "The chest holds 2 healing Potions (4 Body Points each) and 750 gold coins.",
+   "Se l'Eroe che ha l'Esploratore muore, i mostri lo imprigionano qui: serve la chiave d'ottone per aprire la saracinesca, e ci saranno ogni volta 2 nuovi Guerrieri del Caos.": "If the Hero who has the Scout dies, the monsters imprison the Scout here: the brass key is needed to open the portcullis, and there will be 2 new Chaos Warriors each time.",
+   "Con la fiaschetta di Argento Lunare potete raggiungere il Regno della Riflessione.": "With the flask of Lunar Silver you can reach the Realm of Reflection.",
+   "Mastro Alchimista": "Master Alchemist"
+  }
+ }
+}

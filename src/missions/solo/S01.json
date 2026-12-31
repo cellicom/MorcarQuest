@@ -1,0 +1,407 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Processo",
+ "description": "La vostra prima prova: entrate nelle catacombe della Tomba di Fellmarg, trovate e distruggete Verag, un ripugnante Gargoyle, e tornate alle scale.",
+ "wandering": "orc",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "tomb",
+   "at": "2-11",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "sorcererstable",
+   "at": "6-2",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "6-7",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "table",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "torturetable",
+   "at": "11-4",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "bookcase",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "alchemistsbench",
+   "at": "16-6",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "weaponrack",
+   "at": "16-12",
+   "rot": 90
+  },
+  {
+   "id": "p11",
+   "type": "cupboard",
+   "at": "14-16",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "bookcase",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "block",
+   "at": "2-1",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "zombie",
+   "at": "2-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "skeleton",
+   "at": "3-3",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "skeleton",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "guardian",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "4-7",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "4-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "mummy",
+   "at": "5-10",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "orc",
+   "at": "6-5",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "chest",
+   "at": "6-11",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "goblin",
+   "at": "7-4",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "goblin",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chest",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "throne",
+   "at": "9-11",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "verag",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "12-12",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "chaoswarrior",
+   "at": "12-15",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "15-8",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "chaoswarrior",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "chaoswarrior",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chest",
+   "at": "17-18",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "block",
+   "at": "19-15",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "3-9",
+   "b": "3-10"
+  },
+  {
+   "a": "4-4",
+   "b": "5-4"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-8",
+   "b": "10-8"
+  },
+  {
+   "a": "10-16",
+   "b": "10-17"
+  },
+  {
+   "a": "12-1",
+   "b": "12-2"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "18-4",
+   "b": "19-4"
+  },
+  {
+   "a": "18-8",
+   "b": "19-8"
+  }
+ ],
+ "searches": [
+  "15-12",
+  "17-18",
+  "6-11",
+  "8-12"
+ ],
+ "events": {
+  "find@15-12": [
+   {
+    "type": "message",
+    "text": "Le armi sulla rastrelliera sono scheggiate, arrugginite e rotte: niente che vi serva."
+   }
+  ],
+  "reveal@3-7": [
+   {
+    "type": "message",
+    "text": "Questa mummia, guardiana della tomba di Fellmarg, un tempo era un potente guerriero: attacca con 4 dadi."
+   }
+  ],
+  "find@17-18": [
+   {
+    "type": "message",
+    "text": "Lo scrigno è vuoto."
+   }
+  ],
+  "find@6-11": [
+   {
+    "type": "message",
+    "text": "Nello scrigno ci sono 84 monete d'oro."
+   }
+  ],
+  "find@8-12": [
+   {
+    "type": "message",
+    "text": "Nello scrigno ci sono 120 monete d'oro."
+   }
+  ],
+  "defeated@9-13": [
+   {
+    "type": "message",
+    "text": "Verag è distrutto."
+   }
+  ],
+  "end@15-2": [
+   {
+    "type": "message",
+    "text": "Avete superato la prova."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "verag": {
+   "kind": "monster",
+   "name": "Verag",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 3,
+   "mp": 4
+  },
+  "guardian": {
+   "kind": "monster",
+   "name": "Guardiana di Fellmarg",
+   "img": "Mummy.png",
+   "boss": true,
+   "move": 4,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "Il Processo": "The Trial",
+   "La vostra prima prova: entrate nelle catacombe della Tomba di Fellmarg, trovate e distruggete Verag, un ripugnante Gargoyle, e tornate alle scale.": "Your first test: enter the catacombs of Fellmarg's Tomb, find and destroy Verag, a foul Gargoyle, and return to the stairway.",
+   "Le armi sulla rastrelliera sono scheggiate, arrugginite e rotte: niente che vi serva.": "The weapons on the rack are chipped, rusty and broken: nothing you need.",
+   "Questa mummia, guardiana della tomba di Fellmarg, un tempo era un potente guerriero: attacca con 4 dadi.": "This mummy, guardian of Fellmarg's tomb, was once a mighty warrior: it attacks with 4 dice.",
+   "Lo scrigno è vuoto.": "The casket is empty.",
+   "Nello scrigno ci sono 84 monete d'oro.": "The casket holds 84 gold coins.",
+   "Nello scrigno ci sono 120 monete d'oro.": "The casket holds 120 gold coins.",
+   "Verag è distrutto.": "Verag is destroyed.",
+   "Avete superato la prova.": "You have passed the trial.",
+   "Verag": "Verag",
+   "Guardiana di Fellmarg": "Fellmarg's Guardian"
+  }
+ }
+}

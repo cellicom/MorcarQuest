@@ -1,0 +1,373 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "13. Il Tempio del Ghiaccio",
+ "description": "L'ultimo artefatto è nel Tempio del Ghiaccio, sull'isola di Nofin, circondata da un mare gelato.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "torturetable",
+   "at": "2-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "bookcase",
+   "at": "5-5",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "table",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "alchemistsbench",
+   "at": "13-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "cupboard",
+   "at": "11-21",
+   "rot": 90
+  },
+  {
+   "id": "p8",
+   "type": "fireplace",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "weaponrack",
+   "at": "15-19",
+   "rot": 90
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block2",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "block",
+   "at": "5-1",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "fimir",
+   "at": "7-8",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "8-4",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "block",
+   "at": "8-10",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "8-13",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "frost",
+   "at": "10-15",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "throne",
+   "at": "10-16",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "10-17",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "orc",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chaoswarrior",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "pit",
+   "at": "13-16",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chest",
+   "at": "15-22",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "goblin",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "goblin",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "block2",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "chaoswarrior",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "orc",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "17-13",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "orc",
+   "at": "17-14",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "orc",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "18-11",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "block",
+   "at": "19-26",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-9",
+   "b": "5-10"
+  },
+  {
+   "a": "6-10",
+   "b": "7-10"
+  },
+  {
+   "a": "7-1",
+   "b": "7-2"
+  },
+  {
+   "a": "8-5",
+   "b": "8-6"
+  },
+  {
+   "a": "9-10",
+   "b": "9-11"
+  },
+  {
+   "a": "10-4",
+   "b": "11-4"
+  },
+  {
+   "a": "10-19",
+   "b": "11-19"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "a": "18-3",
+   "b": "19-3"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  },
+  {
+   "a": "18-23",
+   "b": "19-23"
+  }
+ ],
+ "searches": [
+  "15-22",
+  "15-19",
+  "13-2"
+ ],
+ "events": {
+  "find@15-22": [
+   {
+    "type": "message",
+    "text": "Ago avvelenato! Se non era disinnescato: 1 Punto Corpo, l'Eroe salta il prossimo turno e non può difendersi."
+   }
+  ],
+  "find@15-19": [
+   {
+    "type": "message",
+    "text": "Sulla rastrelliera c'è un'imitazione della Lama d'Argento: inservibile, ma vale 350 monete d'oro."
+   }
+  ],
+  "find@13-2": [
+   {
+    "type": "message",
+    "text": "In un sottofondo segreto della scrivania dell'alchimista ci sono 500 monete d'oro."
+   }
+  ],
+  "reveal@10-15": [
+   {
+    "type": "message",
+    "text": "Questo Guerriero del Caos tira a distanza con l'Arco Gelido, 4 dadi."
+   }
+  ],
+  "defeated@10-15": [
+   {
+    "type": "message",
+    "text": "L'Arco Gelido passa all'Eroe che l'ha sconfitto."
+   }
+  ],
+  "end@11-8": [
+   {
+    "type": "message",
+    "text": "Avete tutte le armi leggendarie."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "frost": {
+   "kind": "monster",
+   "name": "Guerriero con l'Arco Gelido",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 7,
+   "atk": 4,
+   "def": 4,
+   "hp": 3,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "13. Il Tempio del Ghiaccio": "13. The Temple of Ice",
+   "L'ultimo artefatto è nel Tempio del Ghiaccio, sull'isola di Nofin, circondata da un mare gelato.": "The last artifact is in the Temple of Ice, on the island of Nofin, surrounded by a frozen sea.",
+   "Ago avvelenato! Se non era disinnescato: 1 Punto Corpo, l'Eroe salta il prossimo turno e non può difendersi.": "Poisoned needle! If it was not disarmed: 1 Body Point, the Hero misses the next turn and cannot defend.",
+   "Sulla rastrelliera c'è un'imitazione della Lama d'Argento: inservibile, ma vale 350 monete d'oro.": "On the rack there is a copy of the Silver Blade: unusable, but worth 350 gold coins.",
+   "In un sottofondo segreto della scrivania dell'alchimista ci sono 500 monete d'oro.": "A secret compartment in the alchemist's desk holds 500 gold coins.",
+   "Questo Guerriero del Caos tira a distanza con l'Arco Gelido, 4 dadi.": "This Chaos Warrior shoots from a distance with the Frost Bow, 4 dice.",
+   "L'Arco Gelido passa all'Eroe che l'ha sconfitto.": "The Frost Bow passes to the Hero who defeated him.",
+   "Avete tutte le armi leggendarie.": "You have all the legendary weapons.",
+   "Guerriero con l'Arco Gelido": "Warrior with the Frost Bow"
+  }
+ }
+}

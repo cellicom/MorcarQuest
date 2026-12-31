@@ -1,0 +1,410 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "7. La Prova della Montagna Bianca",
+ "description": "L'Oracolo della Montagna Bianca risolverà l'enigma della pergamena solo se dimostrerete il vostro valore: varcate la soglia e fate ritorno. Tutti i forzieri sono vuoti; i blocchi nelle stanze sono massi già caduti.",
+ "wandering": "mummy",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "11-15",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "6-7",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "torturetable",
+   "at": "11-23",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "fireplace",
+   "at": "18-15",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "goblin",
+   "at": "2-4",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "goblin",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "fimir",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "4-20",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "4-25",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "skeleton",
+   "at": "5-4",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "pit",
+   "at": "5-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "skeleton",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "zombie",
+   "at": "6-10",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "pit",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "7-21",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "8-20",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "rock",
+   "at": "8-22",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "chaoswarrior",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "goblin",
+   "at": "9-9",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "block",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "chest",
+   "at": "9-25",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "mummy",
+   "at": "11-8",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "chest",
+   "at": "11-22",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "orc",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "orc",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "pit",
+   "at": "13-21",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "fimir",
+   "at": "13-24",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "gargoyle",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "goblin",
+   "at": "15-17",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "16-7",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "orc",
+   "at": "16-9",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "goblin",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "16-24",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "orc",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "skeleton",
+   "at": "17-23",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chest",
+   "at": "18-4",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "orc",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "throne",
+   "at": "18-20",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "2-25",
+   "b": "2-26"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "5-20",
+   "b": "6-20"
+  },
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "6-9",
+   "b": "6-10"
+  },
+  {
+   "a": "6-17",
+   "b": "6-18"
+  },
+  {
+   "a": "8-5",
+   "b": "8-6"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "11-5",
+   "b": "11-6"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "13-21",
+   "b": "13-22"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "17-21",
+   "b": "17-22"
+  },
+  {
+   "a": "18-9",
+   "b": "18-10"
+  },
+  {
+   "secret": true,
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "secret": true,
+   "a": "3-17",
+   "b": "3-18"
+  },
+  {
+   "secret": true,
+   "a": "12-21",
+   "b": "12-22"
+  },
+  {
+   "secret": true,
+   "a": "14-5",
+   "b": "14-6"
+  }
+ ],
+ "searches": [],
+ "events": {
+  "reveal@11-15": [
+   {
+    "type": "message",
+    "text": "Chi esce dalla porta della sala centrale viene invece trasportato: il Barbaro nella stanza B (riga 11, colonna 9), il Mago nella C (riga 2, colonna 12), il Nano nella D (riga 2, colonna 21), l'Elfo nella E (riga 14, colonna 15). Le porte con la X si aprono solo dall'interno della stanza e riportano l'Eroe nella sala centrale."
+   }
+  ],
+  "end@11-15": [
+   {
+    "type": "message",
+    "text": "«Avete superato la prova! La pergamena parla di tre antichi artefatti: la Spada del Fuoco, la Spada dell'Acqua e la Spada d'Argento. Usati insieme possono uccidere un dio. Cercate il signore del castello di Condor.»"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {},
+ "translations": {
+  "en": {
+   "7. La Prova della Montagna Bianca": "7. The Trial of the White Mountain",
+   "L'Oracolo della Montagna Bianca risolverà l'enigma della pergamena solo se dimostrerete il vostro valore: varcate la soglia e fate ritorno. Tutti i forzieri sono vuoti; i blocchi nelle stanze sono massi già caduti.": "The Oracle of the White Mountain will solve the riddle of the scroll only if you prove your worth: cross the threshold and come back. All the chests are empty; the blocks in the rooms are boulders that have already fallen.",
+   "Chi esce dalla porta della sala centrale viene invece trasportato: il Barbaro nella stanza B (riga 11, colonna 9), il Mago nella C (riga 2, colonna 12), il Nano nella D (riga 2, colonna 21), l'Elfo nella E (riga 14, colonna 15). Le porte con la X si aprono solo dall'interno della stanza e riportano l'Eroe nella sala centrale.": "Whoever leaves by the door of the central room is instead transported: the Barbarian to room B (row 11, column 9), the Wizard to C (row 2, column 12), the Dwarf to D (row 2, column 21), the Elf to E (row 14, column 15). The doors marked X open only from inside the room and bring the Hero back to the central room.",
+   "«Avete superato la prova! La pergamena parla di tre antichi artefatti: la Spada del Fuoco, la Spada dell'Acqua e la Spada d'Argento. Usati insieme possono uccidere un dio. Cercate il signore del castello di Condor.»": "“You have passed the trial! The scroll speaks of three ancient artifacts: the Sword of Fire, the Sword of Water and the Silver Sword. Used together they can kill a god. Seek out the lord of Condor castle.”"
+  }
+ }
+}

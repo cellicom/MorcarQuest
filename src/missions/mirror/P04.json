@@ -1,0 +1,575 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "4. L'Esploratore Elfico",
+ "description": "La prima parte del salvataggio della principessa Millandriell. Un Esploratore, l'unico che sa riconoscere il vero Argento Lunare, è prigioniero in una vecchia miniera: entrate dalla porta di ferro, liberatelo e portatelo fuori dalla porta di legno.",
+ "wandering": "chaoswarrior",
+ "start": "19-1",
+ "exit": "1-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "fireplace",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "bookcase",
+   "at": "6-5",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "cupboard",
+   "at": "9-12",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "9-14",
+   "rot": 90
+  },
+  {
+   "id": "p5",
+   "type": "table",
+   "at": "7-24",
+   "rot": 90
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "9-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "wmtrap",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "1-22",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "fimir",
+   "at": "2-22",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "fimir",
+   "at": "2-25",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "chaoswarrior",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chaoswarrior",
+   "at": "3-24",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "chaoswarrior",
+   "at": "4-23",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "fimir",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "6-19",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "fimir",
+   "at": "6-20",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "orc",
+   "at": "6-22",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "orc",
+   "at": "6-25",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "throne",
+   "at": "7-2",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "block",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "spear",
+   "at": "7-16",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "7-19",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "fimir",
+   "at": "7-20",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chest",
+   "at": "8-2",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "goblin",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "fimir",
+   "at": "8-12",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "fimir",
+   "at": "8-14",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "orc",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "chaoswarrior",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "9-4",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "mirrorogre",
+   "at": "9-10",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "giantwolf",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "9-22",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "block",
+   "at": "10-1",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "pit",
+   "at": "10-5",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "fimir",
+   "at": "10-7",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "fimir",
+   "at": "10-8",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "block",
+   "at": "10-18",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "chaoswarrior",
+   "at": "10-22",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "chaoswarrior",
+   "at": "10-23",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "fimir",
+   "at": "10-24",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "fimir",
+   "at": "10-25",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "block",
+   "at": "11-26",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "12-10",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "orc",
+   "at": "12-14",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "block",
+   "at": "12-17",
+   "rot": 0
+  },
+  {
+   "id": "p50",
+   "type": "spear",
+   "at": "13-14",
+   "rot": 0
+  },
+  {
+   "id": "p51",
+   "type": "chaoswarrior",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p52",
+   "type": "mirrorogre",
+   "at": "15-3",
+   "rot": 0
+  },
+  {
+   "id": "p53",
+   "type": "mirrorogre",
+   "at": "15-4",
+   "rot": 0
+  },
+  {
+   "id": "p54",
+   "type": "chaoswarrior",
+   "at": "15-9",
+   "rot": 0
+  },
+  {
+   "id": "p55",
+   "type": "chaoswarrior",
+   "at": "15-12",
+   "rot": 0
+  },
+  {
+   "id": "p56",
+   "type": "orc",
+   "at": "15-13",
+   "rot": 0
+  },
+  {
+   "id": "p57",
+   "type": "orc",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p58",
+   "type": "block2",
+   "at": "16-2",
+   "rot": 0
+  },
+  {
+   "id": "p59",
+   "type": "block",
+   "at": "16-5",
+   "rot": 0
+  },
+  {
+   "id": "p60",
+   "type": "fimir",
+   "at": "16-6",
+   "rot": 0
+  },
+  {
+   "id": "p61",
+   "type": "orc",
+   "at": "16-13",
+   "rot": 0
+  },
+  {
+   "id": "p62",
+   "type": "orc",
+   "at": "16-14",
+   "rot": 0
+  },
+  {
+   "id": "p63",
+   "type": "chaoswarrior",
+   "at": "17-7",
+   "rot": 0
+  },
+  {
+   "id": "p64",
+   "type": "chaoswarrior",
+   "at": "17-8",
+   "rot": 0
+  },
+  {
+   "id": "p65",
+   "type": "block",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p66",
+   "type": "block",
+   "at": "17-12",
+   "rot": 0
+  },
+  {
+   "id": "p67",
+   "type": "block2",
+   "at": "19-13",
+   "rot": 0
+  },
+  {
+   "id": "p68",
+   "type": "scoutnpc",
+   "at": "18-11",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "5-24",
+   "b": "6-24"
+  },
+  {
+   "a": "6-1",
+   "b": "6-2"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "7-16",
+   "b": "8-16"
+  },
+  {
+   "a": "7-21",
+   "b": "7-22"
+  },
+  {
+   "a": "10-9",
+   "b": "11-9"
+  },
+  {
+   "a": "12-14",
+   "b": "13-14"
+  },
+  {
+   "a": "13-8",
+   "b": "14-8"
+  },
+  {
+   "a": "15-9",
+   "b": "15-10"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "secret": true,
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "secret": true,
+   "a": "9-5",
+   "b": "10-5"
+  },
+  {
+   "secret": true,
+   "a": "7-17",
+   "b": "7-18"
+  },
+  {
+   "portcullis": true,
+   "locked": true,
+   "a": "16-4",
+   "b": "17-4"
+  },
+  {
+   "portcullis": true,
+   "locked": true,
+   "a": "16-11",
+   "b": "17-11"
+  }
+ ],
+ "searches": [
+  "7-2",
+  "9-19"
+ ],
+ "events": {
+  "reveal@9-13": [
+   {
+    "type": "message",
+    "text": "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale."
+   }
+  ],
+  "reveal@1-12": [
+   {
+    "type": "message",
+    "text": "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca."
+   }
+  ],
+  "reveal@17-5": [
+   {
+    "type": "message",
+    "text": "La porta A è una trappola: se un Eroe la apre prima che sia disinnescata, la saracinesca di questa stanza si alza e libera gli Orchi, che muovono nel turno di Morcar insieme ai mostri della stanza accanto."
+   }
+  ],
+  "reveal@17-4": [
+   {
+    "type": "message",
+    "text": "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone."
+   }
+  ],
+  "reveal@18-11": [
+   {
+    "type": "message",
+    "text": "L'Esploratore è chiuso dietro una saracinesca: «Trovate la chiave d'ottone». Con la chiave si apre e l'Esploratore segue l'Eroe che la porta. Se quell'Eroe muore, Esploratore e chiave tornano al loro posto, con due Guerrieri del Caos in più a guardia."
+   }
+  ],
+  "find@7-2": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono una pergamena Tesoro Senza Fato, la chiave d'ottone e 800 monete d'oro. Chi torna a cercare trova solo una pergamena."
+   }
+  ],
+  "find@9-19": [
+   {
+    "type": "message",
+    "text": "Le armi della rastrelliera sono arrugginite: non c'è niente di utile."
+   }
+  ],
+  "end@1-26": [
+   {
+    "type": "message",
+    "text": "Se l'Esploratore è con voi, è in salvo."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "scoutnpc": {
+   "kind": "npc",
+   "name": "Esploratore Elfico",
+   "img": "NpcElfScout.png",
+   "boss": false,
+   "move": 6,
+   "atk": 1,
+   "def": 2,
+   "hp": 1,
+   "mp": 3
+  }
+ },
+ "translations": {
+  "en": {
+   "4. L'Esploratore Elfico": "4. The Elven Scout",
+   "La prima parte del salvataggio della principessa Millandriell. Un Esploratore, l'unico che sa riconoscere il vero Argento Lunare, è prigioniero in una vecchia miniera: entrate dalla porta di ferro, liberatelo e portatelo fuori dalla porta di legno.": "The first part of the rescue of Princess Millandriell. A Scout, the only one who can recognise true Lunar Silver, is a prisoner in an old mine: enter by the iron door, free the Scout and lead them out through the wooden door.",
+   "Lupo Gigante: occupa 2 caselle e può attaccare anche in diagonale.": "Giant Wolf: takes up 2 squares and can also attack diagonally.",
+   "Trappola Mostro Errante (segreta, scatta quando un Eroe mette piede sulla casella): l'Eroe si ferma, i mostri erranti della missione compaiono accanto a lui e attaccano subito; lui può solo difendersi. Scatta una volta sola e non si trova con la ricerca.": "Wandering Monster trap (secret, goes off when a Hero steps on the square): the Hero stops, the quest's wandering monsters appear next to them and attack at once; the Hero may only defend. It goes off only once and cannot be found by searching.",
+   "La porta A è una trappola: se un Eroe la apre prima che sia disinnescata, la saracinesca di questa stanza si alza e libera gli Orchi, che muovono nel turno di Morcar insieme ai mostri della stanza accanto.": "Door A is a trap: if a Hero opens it before it is disarmed, the portcullis of this room rises and frees the Orcs, who move on Morcar's turn together with the monsters of the next room.",
+   "Saracinesca: blocca il passaggio e la vista finché non viene aperta con il suo meccanismo o con la chiave d'ottone.": "Portcullis: it blocks movement and sight until opened with its mechanism or with the brass key.",
+   "L'Esploratore è chiuso dietro una saracinesca: «Trovate la chiave d'ottone». Con la chiave si apre e l'Esploratore segue l'Eroe che la porta. Se quell'Eroe muore, Esploratore e chiave tornano al loro posto, con due Guerrieri del Caos in più a guardia.": "The Scout is locked behind a portcullis: “Find the brass key”. With the key it opens and the Scout follows the Hero carrying it. If that Hero dies, Scout and key go back to their places, with two more Chaos Warriors on guard.",
+   "Nel forziere ci sono una pergamena Tesoro Senza Fato, la chiave d'ottone e 800 monete d'oro. Chi torna a cercare trova solo una pergamena.": "The chest holds a Treasure Without Fate scroll, the brass key and 800 gold coins. Whoever searches again finds only a scroll.",
+   "Le armi della rastrelliera sono arrugginite: non c'è niente di utile.": "The weapons on the rack are rusty: there is nothing useful.",
+   "Se l'Esploratore è con voi, è in salvo.": "If the Scout is with you, they are safe.",
+   "Esploratore Elfico": "Elven Scout"
+  }
+ }
+}

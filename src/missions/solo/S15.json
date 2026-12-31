@@ -1,0 +1,377 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Il Mago del Sonno 2: Il Mago del Sonno",
+ "description": "Trovate Lengrati, il Mago del Sonno, assicuratevi che non lanci mai più il suo incantesimo e tornate alle scale.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "17-22",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "sorcererstable",
+   "at": "5-6",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "alchemistsbench",
+   "at": "8-3",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "cupboard",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "fireplace",
+   "at": "18-10",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "weaponrack",
+   "at": "18-16",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "skeleton",
+   "at": "1-11",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "2-16",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "mummy",
+   "at": "3-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "pit",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "chaoswarrior",
+   "at": "3-7",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "pit",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "rock",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "3-25",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "4-11",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "rock",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "gargoyle",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "block2",
+   "at": "6-13",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "skeleton",
+   "at": "7-17",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "zombie",
+   "at": "8-7",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "goblin",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "spear",
+   "at": "8-24",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "10-26",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "pit",
+   "at": "12-4",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "zombie",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "gargoyle",
+   "at": "13-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "fimir",
+   "at": "13-23",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "15-14",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "spear",
+   "at": "16-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "16-17",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "fimir",
+   "at": "16-20",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "lengrati",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "orc",
+   "at": "17-26",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "mummy",
+   "at": "18-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-3",
+   "b": "2-3"
+  },
+  {
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "a": "3-5",
+   "b": "3-6"
+  },
+  {
+   "a": "4-12",
+   "b": "4-13"
+  },
+  {
+   "a": "4-14",
+   "b": "4-15"
+  },
+  {
+   "a": "6-1",
+   "b": "6-2"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "9-24",
+   "b": "10-24"
+  },
+  {
+   "a": "10-3",
+   "b": "11-3"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "13-11",
+   "b": "14-11"
+  },
+  {
+   "a": "13-16",
+   "b": "14-16"
+  },
+  {
+   "a": "13-25",
+   "b": "13-26"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "14-24",
+   "b": "15-24"
+  },
+  {
+   "a": "16-1",
+   "b": "16-2"
+  }
+ ],
+ "searches": [
+  "5-6",
+  "4-24",
+  "8-3",
+  "18-3",
+  "18-16"
+ ],
+ "events": {
+  "find@5-6": [
+   {
+    "type": "message",
+    "text": "Sul tavolo del mago ci sono le pergamene Genio e Vento Veloce."
+   }
+  ],
+  "find@4-24": [
+   {
+    "type": "message",
+    "text": "Chi cerca il tesoro qui è attaccato da un mostro errante."
+   }
+  ],
+  "find@8-3": [
+   {
+    "type": "message",
+    "text": "Sul banco dell'alchimista c'è una bottiglia di Birra Eroica."
+   }
+  ],
+  "find@18-3": [
+   {
+    "type": "message",
+    "text": "Nell'armadio ci sono 50 monete d'oro."
+   }
+  ],
+  "find@18-16": [
+   {
+    "type": "message",
+    "text": "Armi in cattivo stato, tranne la spada magica: è uno spadone che lancia Tempesta una volta per missione, anche senza essere maghi."
+   }
+  ],
+  "reveal@17-11": [
+   {
+    "type": "message",
+    "text": "Una nuvola scura. Lengrati prende la forma di un Eroe, con i suoi valori ed equipaggiamento (usate quelli al posto dei suoi). Chi lo attacca tira 1 dado: con uno scudo nero colpisce il compagno imitato. Ogni turno può lanciare Sonno."
+   }
+  ],
+  "defeated@17-11": [
+   {
+    "type": "message",
+    "text": "Lengrati è sconfitto."
+   }
+  ],
+  "end@17-22": [
+   {
+    "type": "message",
+    "text": "Il Mago del Sonno non farà più danni."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "lengrati": {
+   "kind": "monster",
+   "name": "Lengrati",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 8,
+   "atk": 3,
+   "def": 3,
+   "hp": 4,
+   "mp": 6
+  }
+ },
+ "translations": {
+  "en": {
+   "Il Mago del Sonno 2: Il Mago del Sonno": "The Sleep Wizard 2: The Sleep Wizard",
+   "Trovate Lengrati, il Mago del Sonno, assicuratevi che non lanci mai più il suo incantesimo e tornate alle scale.": "Find Lengrati, the Sleep Wizard, make sure he never casts his spell again and return to the stairway.",
+   "Sul tavolo del mago ci sono le pergamene Genio e Vento Veloce.": "On the wizard's table are the Genie and Swift Wind scrolls.",
+   "Chi cerca il tesoro qui è attaccato da un mostro errante.": "Whoever searches for treasure here is attacked by a wandering monster.",
+   "Sul banco dell'alchimista c'è una bottiglia di Birra Eroica.": "On the alchemist's bench there is a bottle of Heroic Beer.",
+   "Nell'armadio ci sono 50 monete d'oro.": "In the cupboard there are 50 gold coins.",
+   "Armi in cattivo stato, tranne la spada magica: è uno spadone che lancia Tempesta una volta per missione, anche senza essere maghi.": "Weapons in poor condition, except the magic sword: it is a broadsword that casts Tempest once per quest, even for non-wizards.",
+   "Una nuvola scura. Lengrati prende la forma di un Eroe, con i suoi valori ed equipaggiamento (usate quelli al posto dei suoi). Chi lo attacca tira 1 dado: con uno scudo nero colpisce il compagno imitato. Ogni turno può lanciare Sonno.": "A dark cloud. Lengrati takes the shape of a Hero, with that Hero's values and equipment (use those instead of his own). Whoever attacks him rolls 1 die: on a black shield they hit the companion he is imitating. Each turn he may cast Sleep.",
+   "Lengrati è sconfitto.": "Lengrati is defeated.",
+   "Il Mago del Sonno non farà più danni.": "The Sleep Wizard will do no more harm.",
+   "Lengrati": "Lengrati"
+  }
+ }
+}

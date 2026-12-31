@@ -1,0 +1,358 @@
+{
+ "version": 2,
+ "name": "12. Barak Tor, il Tumulo del Signore dei Negromanti",
+ "description": "La guerra con gli orchi dell'est è alle porte e il Re deve unire le terre. Trovate l'antica Stella d'Occidente, custodita a Barak Tor, tumulo del malvagio Signore dei Negromanti, che solo la Lama dello Spirito può ferire. 200 monete d'oro da dividere quando la Stella sarà al sicuro.",
+ "wandering": "skeleton",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "15-2",
+   "rot": 90
+  },
+  {
+   "id": "p2",
+   "type": "block",
+   "at": "1-10",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "block2",
+   "at": "4-13",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "block",
+   "at": "7-11",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "block",
+   "at": "9-26",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "block",
+   "at": "10-2",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "11-17",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "block",
+   "at": "19-1",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "block",
+   "at": "19-10",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "table",
+   "at": "9-13",
+   "rot": 90
+  },
+  {
+   "id": "p13",
+   "type": "tomb",
+   "at": "12-2",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "bookcase",
+   "at": "14-7",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "bookcase",
+   "at": "18-7",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "rock",
+   "at": "1-1",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "spear",
+   "at": "1-16",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "spear",
+   "at": "1-21",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "pit",
+   "at": "7-26",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "pit",
+   "at": "13-17",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "mummy",
+   "at": "3-4",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "zombie",
+   "at": "3-6",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "zombie",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "skeleton",
+   "at": "3-9",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "4-8",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "zombie",
+   "at": "10-12",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "witchlord",
+   "at": "11-2",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "zombie",
+   "at": "11-4",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "skeleton",
+   "at": "11-9",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "skeleton",
+   "at": "12-9",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "skeleton",
+   "at": "13-6",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "zombie",
+   "at": "14-4",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "16-8",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "gargoyle",
+   "at": "16-13",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-4",
+   "b": "2-4"
+  },
+  {
+   "a": "1-8",
+   "b": "2-8"
+  },
+  {
+   "a": "3-12",
+   "b": "3-13"
+  },
+  {
+   "a": "4-9",
+   "b": "4-10"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "10-10",
+   "b": "10-11"
+  },
+  {
+   "a": "10-7",
+   "b": "11-7"
+  },
+  {
+   "a": "12-5",
+   "b": "12-6"
+  },
+  {
+   "a": "13-7",
+   "b": "13-8"
+  },
+  {
+   "a": "14-5",
+   "b": "14-6"
+  },
+  {
+   "a": "18-1",
+   "b": "18-2"
+  },
+  {
+   "a": "18-11",
+   "b": "19-11"
+  },
+  {
+   "secret": true,
+   "a": "5-12",
+   "b": "5-13"
+  },
+  {
+   "secret": true,
+   "a": "7-16",
+   "b": "8-16"
+  },
+  {
+   "secret": true,
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "secret": true,
+   "a": "17-9",
+   "b": "17-10"
+  },
+  {
+   "fake": true,
+   "a": "1-19",
+   "b": "2-19"
+  },
+  {
+   "fake": true,
+   "a": "1-23",
+   "b": "2-23"
+  },
+  {
+   "fake": true,
+   "a": "8-25",
+   "b": "8-26"
+  }
+ ],
+ "searches": [
+  "18-6"
+ ],
+ "events": {
+  "find@18-6": [
+   {
+    "type": "message",
+    "text": "Dietro la libreria è nascosto il Bastone del Mago (vedi la carta artefatto)."
+   }
+  ],
+  "reveal@11-2": [
+   {
+    "type": "message",
+    "text": "«Avete spezzato il sigillo che imprigionava il Signore dei Negromanti. Si è risvegliato: fuggite! Solo la Lama dello Spirito può ferirlo.» Muove di 1 casella, attacca con 2 dadi e conosce: evoca non morti, paura, comando e palla di fuoco."
+   }
+  ],
+  "reveal@1-2": [
+   {
+    "type": "message",
+    "text": "Attenzione: il soffitto qui crollerà da solo dopo il passaggio dell'ultimo eroe, chiudendo per sempre la via del ritorno."
+   }
+  ],
+  "defeated@10-12": [
+   {
+    "type": "message",
+    "text": "Lo zombi stringeva in mano la Stella d'Occidente!"
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "witchlord": {
+   "kind": "monster",
+   "name": "Signore dei Negromanti",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 1,
+   "atk": 2,
+   "hp": 4,
+   "mp": 6,
+   "def": 6
+  }
+ },
+ "lang": "it",
+ "translations": {
+  "en": {
+   "12. Barak Tor, il Tumulo del Signore dei Negromanti": "12. Barak Tor - Barrow of the Witch Lord",
+   "La guerra con gli orchi dell'est è alle porte e il Re deve unire le terre. Trovate l'antica Stella d'Occidente, custodita a Barak Tor, tumulo del malvagio Signore dei Negromanti, che solo la Lama dello Spirito può ferire. 200 monete d'oro da dividere quando la Stella sarà al sicuro.": "War with the orcs of the east is coming and the King must unite the lands. Find the ancient Star of the West, kept in Barak Tor, barrow of the evil Witch Lord, whom only the Spirit Blade can harm. 200 gold coins to be shared when the Star is safe.",
+   "Dietro la libreria è nascosto il Bastone del Mago (vedi la carta artefatto).": "The Wand of Recall is hidden behind the bookcase (see the artifact card).",
+   "«Avete spezzato il sigillo che imprigionava il Signore dei Negromanti. Si è risvegliato: fuggite! Solo la Lama dello Spirito può ferirlo.» Muove di 1 casella, attacca con 2 dadi e conosce: evoca non morti, paura, comando e palla di fuoco.": "\"You have broken the seal that imprisoned the Witch Lord. He has awoken: flee! Only the Spirit Blade can harm him.\" He moves 1 square, attacks with 2 dice and knows: Summon Undead, Fear, Command and Ball of Flame.",
+   "Attenzione: il soffitto qui crollerà da solo dopo il passaggio dell'ultimo eroe, chiudendo per sempre la via del ritorno.": "Beware: the ceiling here will collapse by itself after the last hero has passed, closing the way back for ever.",
+   "Lo zombi stringeva in mano la Stella d'Occidente!": "The zombie was clutching the Star of the West!",
+   "Signore dei Negromanti": "Witch Lord"
+  }
+ }
+}

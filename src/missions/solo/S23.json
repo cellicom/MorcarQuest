@@ -1,0 +1,397 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "Lord Kerg 2: La Battaglia",
+ "description": "Trovate la tana del comandante Chups, sconfiggetelo e tornate alle scale.",
+ "wandering": "fimir",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "stairs",
+   "at": "17-19",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "table",
+   "at": "2-3",
+   "rot": 0
+  },
+  {
+   "id": "p3",
+   "type": "cupboard",
+   "at": "9-2",
+   "rot": 0
+  },
+  {
+   "id": "p4",
+   "type": "bookcase",
+   "at": "5-22",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "fireplace",
+   "at": "12-13",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "weaponrack",
+   "at": "14-19",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "table",
+   "at": "17-3",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "orc",
+   "at": "1-18",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "block2",
+   "at": "2-13",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "goblin",
+   "at": "3-19",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "goblin",
+   "at": "3-23",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "pit",
+   "at": "4-16",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "spear",
+   "at": "4-19",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "orc",
+   "at": "6-16",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "orc",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "orc",
+   "at": "7-7",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "chaoswarrior",
+   "at": "7-24",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "spear",
+   "at": "8-8",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "zombie",
+   "at": "8-19",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "8-23",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "block",
+   "at": "8-26",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "fimir",
+   "at": "9-12",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "rock",
+   "at": "9-13",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "chaoswarrior",
+   "at": "9-15",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "gargoyle",
+   "at": "10-14",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "chups",
+   "at": "11-12",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "mummy",
+   "at": "12-3",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "chaoswarrior",
+   "at": "12-6",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "mummy",
+   "at": "12-8",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "spear",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "rock",
+   "at": "13-4",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "chaoswarrior",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "rock",
+   "at": "16-3",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "pit",
+   "at": "16-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "throne",
+   "at": "16-18",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "skeleton",
+   "at": "16-23",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "goblin",
+   "at": "16-26",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "rock",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "block2",
+   "at": "18-13",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "zombie",
+   "at": "6-4",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "1-16",
+   "b": "2-16"
+  },
+  {
+   "a": "1-24",
+   "b": "2-24"
+  },
+  {
+   "a": "4-3",
+   "b": "5-3"
+  },
+  {
+   "a": "4-17",
+   "b": "4-18"
+  },
+  {
+   "a": "5-19",
+   "b": "6-19"
+  },
+  {
+   "a": "7-5",
+   "b": "7-6"
+  },
+  {
+   "a": "7-13",
+   "b": "8-13"
+  },
+  {
+   "a": "8-9",
+   "b": "8-10"
+  },
+  {
+   "a": "8-21",
+   "b": "8-22"
+  },
+  {
+   "a": "10-6",
+   "b": "11-6"
+  },
+  {
+   "a": "10-8",
+   "b": "11-8"
+  },
+  {
+   "a": "12-17",
+   "b": "12-18"
+  },
+  {
+   "a": "14-3",
+   "b": "15-3"
+  },
+  {
+   "a": "16-14",
+   "b": "16-15"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "18-24",
+   "b": "19-24"
+  },
+  {
+   "a": "12-1",
+   "b": "12-2"
+  }
+ ],
+ "searches": [
+  "5-22",
+  "9-2",
+  "17-3",
+  "14-19"
+ ],
+ "events": {
+  "find@5-22": [
+   {
+    "type": "message",
+    "text": "Trappola magica: tutto l'equipaggiamento di chi cerca finisce sul tavolo della stanza in basso a sinistra."
+   }
+  ],
+  "reveal@11-12": [
+   {
+    "type": "message",
+    "text": "Chups odia i Nani: attacca per primo il Nano, se gli altri non lo tengono occupato."
+   }
+  ],
+  "defeated@11-12": [
+   {
+    "type": "message",
+    "text": "Chups è morto. Nel camino, sotto la cenere, c'è una Bacchetta del Richiamo."
+   }
+  ],
+  "find@9-2": [
+   {
+    "type": "message",
+    "text": "Nell'armadio si apre un corridoio magico: chi lo attraversa tira 1 dado rosso. 1-2: stanza in alto a destra con la libreria; 3-4: sala di Chups; 5-6: stanza del tavolo in basso a sinistra."
+   }
+  ],
+  "find@17-3": [
+   {
+    "type": "message",
+    "text": "Sul tavolo c'è l'equipaggiamento sparito."
+   }
+  ],
+  "find@14-19": [
+   {
+    "type": "message",
+    "text": "Armi arrugginite e rotte."
+   }
+  ],
+  "end@17-19": [
+   {
+    "type": "message",
+    "text": "La minaccia di Chups è finita."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "chups": {
+   "kind": "monster",
+   "name": "Comandante Chups",
+   "img": "ChaosWarrior.png",
+   "boss": true,
+   "move": 10,
+   "atk": 5,
+   "def": 7,
+   "hp": 8,
+   "mp": 5
+  }
+ },
+ "translations": {
+  "en": {
+   "Lord Kerg 2: La Battaglia": "Lord Kerg 2: The Battle",
+   "Trovate la tana del comandante Chups, sconfiggetelo e tornate alle scale.": "Find the lair of Commander Chups, defeat him and return to the stairway.",
+   "Trappola magica: tutto l'equipaggiamento di chi cerca finisce sul tavolo della stanza in basso a sinistra.": "Magic trap: all the equipment of the one searching ends up on the table in the bottom left room.",
+   "Chups odia i Nani: attacca per primo il Nano, se gli altri non lo tengono occupato.": "Chups hates Dwarves: he attacks the Dwarf first, unless the others keep him busy.",
+   "Chups è morto. Nel camino, sotto la cenere, c'è una Bacchetta del Richiamo.": "Chups is dead. In the fireplace, beneath the ash, there is a Wand of Recall.",
+   "Nell'armadio si apre un corridoio magico: chi lo attraversa tira 1 dado rosso. 1-2: stanza in alto a destra con la libreria; 3-4: sala di Chups; 5-6: stanza del tavolo in basso a sinistra.": "A magic corridor opens in the cupboard: whoever goes through it rolls 1 red die. 1-2: top right room with the bookcase; 3-4: Chups's hall; 5-6: room with the table at the bottom left.",
+   "Sul tavolo c'è l'equipaggiamento sparito.": "On the table is the missing equipment.",
+   "Armi arrugginite e rotte.": "Rusty and broken weapons.",
+   "La minaccia di Chups è finita.": "The threat of Chups is over.",
+   "Comandante Chups": "Commander Chups"
+  }
+ }
+}

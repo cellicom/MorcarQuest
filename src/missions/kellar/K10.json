@@ -1,0 +1,419 @@
+{
+ "version": 2,
+ "lang": "it",
+ "name": "10. La Rupe di Grin",
+ "description": "Con la mappa di Grin potete trovare la Rupe: superatela e porterete in salvo la guarnigione di Karak Varn. Non distraetevi, i nemici sono troppi, e muovetevi con attenzione: la Rupe è sorvegliata. La porta d'uscita in alto a destra è chiusa dalla magia finché il suo guardiano è in vita.",
+ "wandering": "fimir",
+ "start": "19-14",
+ "exit": "1-26",
+ "pieces": [
+  {
+   "id": "p1",
+   "type": "cupboard",
+   "at": "2-6",
+   "rot": 0
+  },
+  {
+   "id": "p2",
+   "type": "alchemistsbench",
+   "at": "5-8",
+   "rot": 90
+  },
+  {
+   "id": "p3",
+   "type": "table",
+   "at": "15-3",
+   "rot": 90
+  },
+  {
+   "id": "p4",
+   "type": "weaponrack",
+   "at": "14-6",
+   "rot": 0
+  },
+  {
+   "id": "p5",
+   "type": "block",
+   "at": "1-12",
+   "rot": 0
+  },
+  {
+   "id": "p6",
+   "type": "chest",
+   "at": "2-9",
+   "rot": 0
+  },
+  {
+   "id": "p7",
+   "type": "orc",
+   "at": "3-8",
+   "rot": 0
+  },
+  {
+   "id": "p8",
+   "type": "block",
+   "at": "3-26",
+   "rot": 0
+  },
+  {
+   "id": "p9",
+   "type": "orc",
+   "at": "4-9",
+   "rot": 0
+  },
+  {
+   "id": "p10",
+   "type": "orc",
+   "at": "5-2",
+   "rot": 0
+  },
+  {
+   "id": "p11",
+   "type": "orc",
+   "at": "5-3",
+   "rot": 0
+  },
+  {
+   "id": "p12",
+   "type": "orc",
+   "at": "5-4",
+   "rot": 0
+  },
+  {
+   "id": "p13",
+   "type": "orc",
+   "at": "5-5",
+   "rot": 0
+  },
+  {
+   "id": "p14",
+   "type": "goblin",
+   "at": "6-2",
+   "rot": 0
+  },
+  {
+   "id": "p15",
+   "type": "goblin",
+   "at": "6-3",
+   "rot": 0
+  },
+  {
+   "id": "p16",
+   "type": "goblin",
+   "at": "6-4",
+   "rot": 0
+  },
+  {
+   "id": "p17",
+   "type": "goblin",
+   "at": "6-5",
+   "rot": 0
+  },
+  {
+   "id": "p18",
+   "type": "fimir",
+   "at": "7-2",
+   "rot": 0
+  },
+  {
+   "id": "p19",
+   "type": "chaoswarrior",
+   "at": "7-3",
+   "rot": 0
+  },
+  {
+   "id": "p20",
+   "type": "orc",
+   "at": "7-10",
+   "rot": 0
+  },
+  {
+   "id": "p21",
+   "type": "orc",
+   "at": "7-14",
+   "rot": 0
+  },
+  {
+   "id": "p22",
+   "type": "block",
+   "at": "7-15",
+   "rot": 0
+  },
+  {
+   "id": "p23",
+   "type": "block",
+   "at": "9-1",
+   "rot": 0
+  },
+  {
+   "id": "p24",
+   "type": "orc",
+   "at": "10-10",
+   "rot": 0
+  },
+  {
+   "id": "p25",
+   "type": "block",
+   "at": "11-10",
+   "rot": 0
+  },
+  {
+   "id": "p26",
+   "type": "skeleton",
+   "at": "12-18",
+   "rot": 0
+  },
+  {
+   "id": "p27",
+   "type": "skeleton",
+   "at": "12-19",
+   "rot": 0
+  },
+  {
+   "id": "p28",
+   "type": "skeleton",
+   "at": "12-20",
+   "rot": 0
+  },
+  {
+   "id": "p29",
+   "type": "skeleton",
+   "at": "12-21",
+   "rot": 0
+  },
+  {
+   "id": "p30",
+   "type": "goblin",
+   "at": "14-10",
+   "rot": 0
+  },
+  {
+   "id": "p31",
+   "type": "block2",
+   "at": "14-13",
+   "rot": 0
+  },
+  {
+   "id": "p32",
+   "type": "orc",
+   "at": "15-10",
+   "rot": 0
+  },
+  {
+   "id": "p33",
+   "type": "goblin",
+   "at": "15-11",
+   "rot": 0
+  },
+  {
+   "id": "p34",
+   "type": "mummy",
+   "at": "15-16",
+   "rot": 0
+  },
+  {
+   "id": "p35",
+   "type": "mummy",
+   "at": "15-24",
+   "rot": 0
+  },
+  {
+   "id": "p36",
+   "type": "orc",
+   "at": "16-5",
+   "rot": 0
+  },
+  {
+   "id": "p37",
+   "type": "fimir",
+   "at": "16-10",
+   "rot": 0
+  },
+  {
+   "id": "p38",
+   "type": "goblin",
+   "at": "16-11",
+   "rot": 0
+  },
+  {
+   "id": "p39",
+   "type": "orc",
+   "at": "17-2",
+   "rot": 0
+  },
+  {
+   "id": "p40",
+   "type": "orc",
+   "at": "17-10",
+   "rot": 0
+  },
+  {
+   "id": "p41",
+   "type": "goblin",
+   "at": "17-11",
+   "rot": 0
+  },
+  {
+   "id": "p42",
+   "type": "zombie",
+   "at": "17-16",
+   "rot": 0
+  },
+  {
+   "id": "p43",
+   "type": "zombie",
+   "at": "17-24",
+   "rot": 0
+  },
+  {
+   "id": "p44",
+   "type": "goblin",
+   "at": "18-3",
+   "rot": 0
+  },
+  {
+   "id": "p45",
+   "type": "goblin",
+   "at": "18-4",
+   "rot": 0
+  },
+  {
+   "id": "p46",
+   "type": "goblin",
+   "at": "18-10",
+   "rot": 0
+  },
+  {
+   "id": "p47",
+   "type": "block",
+   "at": "19-11",
+   "rot": 0
+  },
+  {
+   "id": "p48",
+   "type": "block",
+   "at": "19-22",
+   "rot": 0
+  },
+  {
+   "id": "p49",
+   "type": "guardian",
+   "at": "1-24",
+   "rot": 0
+  }
+ ],
+ "doors": [
+  {
+   "a": "4-7",
+   "b": "5-7"
+  },
+  {
+   "a": "9-4",
+   "b": "10-4"
+  },
+  {
+   "a": "9-7",
+   "b": "10-7"
+  },
+  {
+   "a": "17-5",
+   "b": "17-6"
+  },
+  {
+   "a": "16-9",
+   "b": "16-10"
+  },
+  {
+   "a": "16-12",
+   "b": "16-13"
+  },
+  {
+   "a": "18-7",
+   "b": "19-7"
+  },
+  {
+   "a": "14-20",
+   "b": "15-20"
+  },
+  {
+   "a": "16-18",
+   "b": "16-19"
+  },
+  {
+   "a": "16-21",
+   "b": "16-22"
+  },
+  {
+   "a": "18-20",
+   "b": "19-20"
+  }
+ ],
+ "searches": [
+  "2-9"
+ ],
+ "events": {
+  "reveal@18-20": [
+   {
+    "type": "message",
+    "text": "La Nube del Caos, accecante, riempie questa stanza: i mostri non possono entrarci. Chi entra si ferma e tira 1 dado, senza vedere le altre porte. Con 1 o 2 torna nel corridoio dalla porta in basso; con 3 esce dalla porta a sinistra, con 4 da quella in alto, con 5 da quella a destra (se la casella oltre è occupata, vale come un 6); con 6 la Nube attacca: tirate 1 dado da combattimento, con un teschio ogni Eroe nella stanza perde 1 Punto Corpo."
+   }
+  ],
+  "traps@2-9": [
+   {
+    "type": "message",
+    "text": "Il forziere ha una serratura esplosiva."
+   }
+  ],
+  "find@2-9": [
+   {
+    "type": "message",
+    "text": "Nel forziere ci sono 250 monete d'oro. Se la trappola non era stata disattivata, l'Eroe perde 3 Punti Corpo."
+   }
+  ],
+  "reveal@1-24": [
+   {
+    "type": "message",
+    "text": "Il guardiano della Rupe di Grin! È immune a tutti gli incantesimi."
+   }
+  ],
+  "defeated@1-24": [
+   {
+    "type": "message",
+    "text": "Il guardiano è distrutto: la magia che chiudeva la porta d'uscita svanisce."
+   }
+  ],
+  "end@1-26": [
+   {
+    "type": "message",
+    "text": "La porta si apre nell'oscurità della Rocca di Kellar. La notizia del passaggio raggiunge l'Imperatore, che ripiega verso la Rupe di Grin mentre il capitano Kenaron difende il cancello fino all'ultimo. L'Impero è salvo: Mentor consegna a ciascuno 500 monete d'oro."
+   }
+  ]
+ },
+ "roomTexts": {},
+ "custom": {
+  "guardian": {
+   "kind": "monster",
+   "name": "Guardiano della Rupe",
+   "img": "Gargoyle.png",
+   "boss": true,
+   "move": 6,
+   "atk": 4,
+   "def": 5,
+   "hp": 8,
+   "mp": 4
+  }
+ },
+ "translations": {
+  "en": {
+   "10. La Rupe di Grin": "10. Grin's Crag",
+   "Con la mappa di Grin potete trovare la Rupe: superatela e porterete in salvo la guarnigione di Karak Varn. Non distraetevi, i nemici sono troppi, e muovetevi con attenzione: la Rupe è sorvegliata. La porta d'uscita in alto a destra è chiusa dalla magia finché il suo guardiano è in vita.": "With Grin's map you can find the Crag: get past it and you will bring the garrison of Karak Varn to safety. Do not get distracted, the enemies are too many, and move carefully: the Crag is guarded. The exit door at the top right is sealed by magic for as long as its guardian lives.",
+   "La Nube del Caos, accecante, riempie questa stanza: i mostri non possono entrarci. Chi entra si ferma e tira 1 dado, senza vedere le altre porte. Con 1 o 2 torna nel corridoio dalla porta in basso; con 3 esce dalla porta a sinistra, con 4 da quella in alto, con 5 da quella a destra (se la casella oltre è occupata, vale come un 6); con 6 la Nube attacca: tirate 1 dado da combattimento, con un teschio ogni Eroe nella stanza perde 1 Punto Corpo.": "The blinding Cloud of Chaos fills this room: monsters cannot enter it. Whoever enters stops and rolls 1 die, unable to see the other doors. On 1 or 2 they return to the corridor by the bottom door; on 3 they leave by the left door, on 4 by the top one, on 5 by the right one (if the square beyond is occupied, it counts as a 6); on 6 the Cloud attacks: roll 1 combat die, on a skull every Hero in the room loses 1 Body Point.",
+   "Il forziere ha una serratura esplosiva.": "The chest has an explosive lock.",
+   "Nel forziere ci sono 250 monete d'oro. Se la trappola non era stata disattivata, l'Eroe perde 3 Punti Corpo.": "The chest holds 250 gold coins. If the trap had not been disarmed, the Hero loses 3 Body Points.",
+   "Il guardiano della Rupe di Grin! È immune a tutti gli incantesimi.": "The guardian of Grin's Crag! It is immune to all spells.",
+   "Il guardiano è distrutto: la magia che chiudeva la porta d'uscita svanisce.": "The guardian is destroyed: the magic sealing the exit door fades.",
+   "La porta si apre nell'oscurità della Rocca di Kellar. La notizia del passaggio raggiunge l'Imperatore, che ripiega verso la Rupe di Grin mentre il capitano Kenaron difende il cancello fino all'ultimo. L'Impero è salvo: Mentor consegna a ciascuno 500 monete d'oro.": "The door opens onto the darkness of Kellar's Keep. News of the passage reaches the Emperor, who falls back towards Grin's Crag while Captain Kenaron holds the gate to the last. The Empire is saved: Mentor gives each of you 500 gold coins.",
+   "Guardiano della Rupe": "Guardian of the Crag"
+  }
+ }
+}
