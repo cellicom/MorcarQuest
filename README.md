@@ -1,252 +1,258 @@
+<p align="center">
+  <img src="public/theme/morcarquest/ui/logo.svg" alt="MorcarQuest logo" width="200">
+</p>
+
 # MorcarQuest
 
-App per giocare a **HeroQuest senza Master**: tiene la plancia, rivela stanze, mostri, porte e trappole man mano che gli eroi esplorano, legge i testi della missione, tira i dadi. Include le missioni del libro base, della Rocca di Kellar e del Ritorno del Signore degli Stregoni e dell'Orda degli Ogre, e un editor per crearne di proprie.
+[Italiano](README_IT.md)
 
-È un aiuto al gioco da tavolo, non un videogioco: miniature, carte, punti degli eroi, combattimenti e movimento restano al tavolo.
+An app to play **HeroQuest without a Game Master**: it keeps the board, reveals rooms, monsters, doors and traps as the heroes explore, reads the quest texts and rolls the dice. It includes the quests of the base game, Kellar's Keep, Return of the Witch Lord, Against the Ogre Horde and other expansions, plus an editor to create your own.
 
-Progetto amatoriale non ufficiale. HeroQuest è un marchio di Hasbro.
+It is an aid for the board game, not a video game: miniatures, cards, hero points, combat and movement stay on the table.
 
-## Indice
+Unofficial fan project. HeroQuest is a trademark of Hasbro.
 
-- [Avvio](#avvio)
-- [Schermata iniziale](#schermata-iniziale)
-- [In partita](#in-partita)
-- [Impostazioni](#impostazioni)
-- [Le missioni](#le-missioni)
+## Contents
+
+- [Getting started](#getting-started)
+- [Start screen](#start-screen)
+- [During the game](#during-the-game)
+- [Settings](#settings)
+- [The quests](#the-quests)
 - [Editor](#editor)
-- [Eroi e mostri](#eroi-e-mostri)
-- [Salvataggi](#salvataggi)
-- [Formato delle missioni](#formato-delle-missioni)
-- [Sviluppo](#sviluppo)
-- [Limiti noti](#limiti-noti)
+- [Heroes and monsters](#heroes-and-monsters)
+- [Saves](#saves)
+- [Quest format](#quest-format)
+- [Development](#development)
+- [Known limitations](#known-limitations)
 
-## Avvio
+## Getting started
 
-Serve Node.js recente (sviluppata con Node 26).
+You need a recent Node.js (developed with Node 26).
 
     npm install
-    npm run dev       # server di sviluppo
-    npm run build     # controllo dei tipi e build in dist/
+    npm run dev       # development server
+    npm run build     # type check and build into dist/
 
-`dist/` è un sito statico, senza server né database: si può pubblicare anche in una sottocartella. Aprire `index.html` direttamente dal disco non funziona.
+`dist/` is a static site, with no server or database: you can also publish it in a subfolder. Opening `index.html` straight from disk does not work.
 
-## Schermata iniziale
+## Start screen
 
-1. **Missione**: logo e pulsante della missione, che apre l'elenco con ricerca per titolo e filtri per libro (partita salvata, base, La Rocca di Kellar, Il ritorno del Signore degli Stregoni, L'Orda degli Ogre, le tue). Sotto c'è la descrizione. Da qui puoi importare una missione `.json` (anche nel formato della vecchia app), eliminare una tua o cancellare il salvataggio.
-2. **Eroi**: **Inizia** porta alla scelta di 1–5 eroi (nome, classe, ritratto, anche da foto). **Inizia la missione** avvia la partita; se ce n'è già una salvata chiede conferma.
+1. **Quest**: logo and quest button, which opens the list with search by title and filters by book (saved game, base, Kellar's Keep, Return of the Witch Lord, Against the Ogre Horde, your own). The description is shown below. From here you can import a `.json` quest (also in the format of the old app), delete one of yours or delete the saved game.
+2. **Heroes**: **Start** leads to the choice of 1–5 heroes (name, class, portrait, also from a photo). **Start the quest** begins the game; if there is already a saved one, it asks for confirmation.
 
-Nella schermata degli eroi scegli anche la difficoltà. Viene ricordata per missione, salvata con la partita. Nella schermata principale si vede solo sulla partita salvata.
+On the heroes screen you also choose the difficulty. It is remembered per quest and saved with the game. On the main screen it is shown only for the saved game.
 
-| Difficoltà | Punti Corpo dei nemici (boss compresi) |
+| Difficulty | Body Points of enemies (bosses included) |
 |---|---|
-| Facile | 1 |
-| Classica | Quelli delle statistiche |
-| Difficile | Quelli delle statistiche + 1 |
+| Easy | 1 |
+| Classic | As in the statistics |
+| Hard | As in the statistics + 1 |
 
-Con la partita salvata selezionata, **Inizia** la riprende.
+With the saved game selected, **Start** resumes it.
 
-La barra in alto porta a home, partita in corso ed editor, accende o spegne la musica e apre le impostazioni, dove c'è anche lo schermo intero.
+The top bar leads to home, current game and editor, turns the music on or off and opens the settings, where you also find full screen.
 
-## In partita
+## During the game
 
-### Turni
+### Turns
 
-Gli eroi giocano in ordine, poi Morcar (il Master). **Passa turno** passa al successivo e salta i morti. Il teschio accanto a un eroe lo segna come morto, il cuore lo riporta in vita.
+The heroes play in order, then Morcar (the Game Master). **End turn** moves to the next one and skips the dead. The skull next to a hero marks them as dead, the heart revives them.
 
-### Movimento
+### Movement
 
-Trascina un eroe o un mostro, oppure toccalo e poi tocca la destinazione. La casella deve essere scoperta e libera (niente mobili, blocchi, mostri o altri eroi; le scale sì). L'app **non** controlla la distanza né il percorso: conta le caselle al tavolo.
+Drag a hero or a monster, or tap it and then tap the destination. The square must be revealed and free (no furniture, blocks, monsters or other heroes; stairways are fine). The app does **not** check distance or path: count the squares on the table.
 
-### Esplorazione
+### Exploration
 
-- **Porte**: si aprono toccandole, solo con l'eroe di turno su una delle due caselle accanto. Una porta chiusa a chiave chiede se potete aprirla.
-- **Corridoi**: le frecce verdi estendono la vista in linea retta; un blocco la ferma. Nel corridoio largo si scoprono entrambe le file.
-- **Botole, tunnel di ghiaccio, scale a chiocciola collegate**: l'eroe che vi arriva passa sul gemello, che viene scoperto. Danni e fine turno si applicano a mano; i mostri si spostano trascinandoli.
-- **Ingressi**: nelle missioni su mappe collegate le icone verdi a forma di porta sul bordo scoprono il punto da cui gli eroi rientrano.
-- **Testi**: stanze, caselle, ricerche e sconfitte mostrano il loro testo in una finestra.
-- **Diario**: mostra le ultime 5 voci; il pulsante di espansione apre l'elenco completo con data, ora e, sotto le icone, il testo per esteso di finestre e azioni. Le azioni sono disegnate con icone e ritratti (le parole compaiono passandoci sopra). Registra ogni mossa (spostamenti, porte, ricerche, punti, dadi) e ogni messaggio, con le risposte date.
+- **Doors**: tap them to open, only when the active hero is on one of the two adjacent squares. A locked door asks whether you can open it.
+- **Corridors**: the green arrows extend the view in a straight line; a block stops it. In the wide corridor both rows are revealed.
+- **Linked trap doors, ice tunnels, spiral stairs**: a hero who reaches one moves to its twin, which is revealed. Apply damage and end of turn by hand; move monsters by dragging them.
+- **Entrances**: in quests with linked maps, the green door icons on the edge reveal the spot where the heroes come back in.
+- **Texts**: rooms, squares, searches and defeats show their text in a window.
+- **Log**: shows the last 5 entries; the expand button opens the full list with date, time and, under the icons, the full text of windows and actions. Actions are drawn with icons and portraits (the words appear on hover). It records every move (movement, doors, searches, points, dice) and every message, with the answers given.
 
-### Azioni di ricerca
+### Search actions
 
-Ogni eroe ha **una** ricerca per turno fra queste tre. L'app chiede prima se ci sono mostri in vista: in tal caso non si cerca.
+Each hero has **one** search per turn among these three. The app first asks whether there are monsters in sight: if so, you cannot search.
 
-| Azione | Effetto |
+| Action | Effect |
 |---|---|
-| Cerca tesori | Trova i tesori della missione nella stanza dell'eroe o nel corridoio in vista; in una stanza senza nulla invita a pescare una carta |
-| Cerca trappole | Mostra le trappole nella stanza o nel tratto di corridoio dell'eroe e segnala forzieri e mobili trappola |
-| Cerca passaggi segreti | Mostra le porte segrete della zona. Restano chiuse finché un eroe accanto non le apre |
+| Search for treasure | Finds the quest treasure in the hero's room or in the corridor in sight; in an empty room it invites you to draw a card |
+| Search for traps | Shows the traps in the room or corridor stretch of the hero and points out trapped chests and furniture |
+| Search for secret passages | Shows the secret doors in the area. They stay closed until a hero next to them opens them |
 
-In corridoio, prima di ogni ricerca l'eroe guarda in tutte le direzioni e le caselle in vista vengono scoperte.
+In a corridor, before any search the hero looks in every direction and the squares in sight are revealed.
 
-### Mostri
+### Monsters
 
-- Il pulsante **?** apre le statistiche di tutti i mostri base, alla difficoltà della missione; si può cambiare filtro.
-- Il **blocco note** (tra le ricerche e **Completa missione**) è libero: resta salvato anche da una missione all'altra.
-- Il riquadro dei mostri elenca i tipi in vista, più il mostro errante (icona zampa), con accanto il pulsante per farlo comparire.
-- Nel turno di Morcar, toccare un mostro in elenco annuncia il suo attacco a un eroe.
-- **+** aggiunge un mostro su una casella libera.
-- Selezionando un mostro compare la sua scheda con Punti Corpo e Mente; il cestino sulla scheda lo elimina. A 0 Punti Corpo esce dalla plancia.
-- Boss e personaggi hanno sempre la scheda visibile. Con un boss in vista cambia la musica.
-- **Mostro errante** (quando esce la carta): compare accanto all'eroe di turno e tira l'attacco. Se non c'è posto accanto, va il più vicino possibile nella stanza e non attacca.
+- The **?** button opens the statistics of all base monsters, at the quest difficulty; you can change the filter.
+- The **notepad** (between the searches and **Complete quest**) is free-form: it is kept even from one quest to another.
+- The monsters panel lists the types in sight, plus the wandering monster (paw icon), with a button next to it to make it appear.
+- In Morcar's turn, tapping a monster in the list announces its attack on a hero.
+- **+** adds a monster on a free square.
+- Selecting a monster shows its card with Body and Mind Points; the bin on the card removes it. At 0 Body Points it leaves the board.
+- Bosses and characters always have their card visible. With a boss in sight the music changes.
+- **Wandering monster** (when the card is drawn): it appears next to the active hero and rolls its attack. If there is no free square next to them, it goes as close as possible in the room and does not attack.
 
-### Dadi
+### Dice
 
-Da 1 a 10, scelti con **−** e **+**, poi il pulsante col ritratto dell'eroe di turno e il dado, oppure quello con Morcar (per i mostri: nel diario risulta Morcar). La scopa toglie il risultato. Movimento: mostra anche la somma. Combattimento: 3 facce teschio, 2 scudo bianco, 1 scudo nero.
+From 1 to 10, chosen with **−** and **+**, then the button with the portrait of the active hero and the die, or the one with Morcar (for monsters: the log shows Morcar). The broom clears the result. Movement: also shows the total. Combat: 3 skull faces, 2 white shield, 1 black shield.
 
-### Fine missione
+### End of quest
 
-Tocca le scale (o l'uscita, segnata sulla plancia) o il pulsante **Completa missione**: mostra il testo finale e chiude la partita.
+Tap the stairway (or the exit, marked on the board) or the **Complete quest** button: it shows the final text and ends the game.
 
-## Impostazioni
+## Settings
 
-| Opzione | Predefinito |
+| Option | Default |
 |---|---|
-| Musica di sottofondo | attiva |
-| Effetti sonori | attivi |
-| Lettura vocale dei testi (usa la voce del browser) | spenta |
-| Grafiche: **MorcarQuest** (tabellone, pedine, mobili, logo, icona della scheda e testata ridisegnati), **PixelatedQuest** (le stesse cose in pixel art 8-bit, già a colori) o **HeroQuest** (classiche). Ogni grafica ha i suoi suoni e le sue musiche | HeroQuest |
-| Colora icone: eroi rossi, mobili marroni, nemici verdi, porte grigie, trappole viola, PNG blu, blocchi ardesia, tessere verde acqua; le scale restano nere (le foto dei giocatori restano com'erano) | spenta |
-| Lingua (bandiere italiana e inglese) | quella di sistema; inglese se non è l'italiano |
+| Background music | on |
+| Sound effects | on |
+| Text to speech (uses the browser voice) | off |
+| Graphics: **MorcarQuest** (redrawn board, pieces, furniture, logo, tab icon and header), **PixelatedQuest** (the same in 8-bit pixel art, already coloured) or **HeroQuest** (classic). Each set has its own sounds and music | HeroQuest |
+| Colour the icons: heroes red, furniture brown, enemies green, doors grey, traps purple, NPCs blue, blocks slate, tiles teal; stairways stay black (player photos stay as they were) | off |
+| Language (Italian and English flags) | system language; English if it is not Italian |
 
-Il pulsante **Informazioni** mostra logo, versione, descrizione e autore; **Licenze** raccoglie avvertenze su marchi e materiali e le licenze del software usato. La lingua cambia interfaccia e testi delle missioni. I testi delle missioni ufficiali sono riscritti in entrambe le lingue, con i titoli originali.
+The **About** button shows logo, version, description and author; **Licences** collects the notices on trademarks and materials and the licences of the software used. The language changes the interface and the quest texts. The texts of the official quests are rewritten in both languages, with the original titles.
 
-Per tradurre una missione tua, apri l'editor e cambia lingua: i campi di testo scrivono la traduzione e mostrano sotto l'originale.
+To translate a quest of yours, open the editor and switch language: the text fields write the translation and show the original below.
 
-## Le missioni
+## The quests
 
-Mappe e regole vengono dal libro delle missioni del gioco base; i testi italiani e inglesi sono riscritti, non copiati.
+Maps and rules come from the quest book of the base game; the Italian and English texts are rewritten, not copied.
 
-| N. | Titolo | Mostro errante | Regole speciali gestite dall'app |
+| No. | Title | Wandering monster | Special rules handled by the app |
 |---|---|---|---|
-| 1 | La Prova | Orco | Boss Verag; mummia guardiana |
-| 2 | La Liberazione di Sir Ragnar | Orco | Sir Ragnar come alleato; l'allarme apre tutta la mappa; porta segreta; forziere trappola |
-| 3 | Il Covo del Signore degli Orchi | Orco | Boss Ulag |
-| 4 | L'Oro del Principe Magnus | Fimir | Boss Gulthor |
-| 5 | Il Labirinto di Melar | Zombi | Porta dietro il trono scoperta solo cercando tesori; gargoyle di pietra |
-| 6 | L'Eredità del Signore degli Orchi | Fimir | Partenza dalla cella; boss Grak |
-| 7 | Il Mago Scomparso | Mummia | Guerrieri di pietra; Wardoz |
-| 8 | Il Mago del Fuoco | Fimir | Boss Balur |
-| 9 | Corsa contro il Tempo | Fimir | Partenza lontano dalle scale |
-| 10 | Il Castello del Mistero | nessuno | Le porte teletrasportano con 2 dadi |
-| 11 | Il Bastione del Terrore | Fimir | Gargoyle di pietra; guerriero con spada magica |
-| 12 | Barak Tor, il Tumulo del Signore dei Negromanti | Scheletro | Porte finte; Signore dei Negromanti |
-| 13 | La Ricerca della Lama dello Spirito | Guerriero del Caos | |
-| 14 | Ritorno a Barak Tor | Mummia | Signore dei Negromanti più forte |
+| 1 | The Trial | Orc | Boss Verag; guardian mummy |
+| 2 | The Rescue of Sir Ragnar | Orc | Sir Ragnar as an ally; the alarm opens the whole map; secret door; trapped chest |
+| 3 | Lair of the Orc Warlord | Orc | Boss Ulag |
+| 4 | Prince Magnus' Gold | Fimir | Boss Gulthor |
+| 5 | Melar's Maze | Zombie | Door behind the throne revealed only by searching for treasure; stone gargoyle |
+| 6 | Legacy of the Orc Warlord | Fimir | Start from the cell; boss Grak |
+| 7 | The Lost Wizard | Mummy | Stone warriors; Wardoz |
+| 8 | The Fire Mage | Fimir | Boss Balur |
+| 9 | Race Against Time | Fimir | Start away from the stairway |
+| 10 | Castle of Mystery | none | Doors teleport with 2 dice |
+| 11 | Bastion of Dread | Fimir | Stone gargoyle; warrior with a magic sword |
+| 12 | Barak Tor - Barrow of the Witch Lord | Skeleton | False doors; Witch Lord |
+| 13 | Quest for the Spirit Blade | Chaos Warrior | |
+| 14 | Return to Barak Tor | Mummy | Stronger Witch Lord |
 
-Da applicare a mano (l'app mostra il testo): incantesimi dei boss, immunità ai colpi, equipaggiamento perso, oggetti trasportati, taglie e ricompense, massi e soffitti che crollano, una sola porta per turno nella 10.
+To apply by hand (the app shows the text): boss spells, immunity to hits, lost equipment, carried objects, bounties and rewards, falling boulders and ceilings, only one door per turn in quest 10.
 
-Il libro base include anche la missione 0, "Il labirinto".
+The base book also includes quest 0, "The Maze".
 
-### La Rocca di Kellar
+### Kellar's Keep
 
-Dieci missioni. Partono da una porta sul bordo e finiscono a un'uscita (la 3 sulle scale). Mappe, mostri e PNG (Ograk, Petrokk, Gragor, Re scheletrici, guardiano della Rupe) sono nel gioco; le regole speciali (masso che rotola, rinforzi, mutaforma, botole collegate, Nube del Caos) compaiono come messaggi e si applicano a mano. Le scale decorative nei corridoi non sono disegnate.
+Ten quests. They start from a door on the edge and end at an exit (quest 3 on the stairway). Maps, monsters and NPCs (Ograk, Petrokk, Gragor, Skeleton Kings, Rock guardian) are in the game; the special rules (rolling boulder, reinforcements, shapeshifter, linked trap doors, Cloud of Chaos) appear as messages and are applied by hand. The decorative stairs in the corridors are not drawn.
 
-### Il ritorno del Signore degli Stregoni
+### Return of the Witch Lord
 
-Dieci missioni. Mappe, mostri, lapidi e PNG (Cavalieri Fantasma, Bellthor, Skulmar, Guardiani del Giudizio, Kessandria, statue orchesche, Signore degli Stregoni) sono nel gioco. Le regole speciali (Stanza Girevole, Nebbia della Morte, porte che spariscono o ritornano, rinforzi sulle caselle X, immunità) compaiono come messaggi e si applicano a mano.
+Ten quests. Maps, monsters, tombstones and NPCs (Spectral Knights, Bellthor, Skulmar, Guardians of Doom, Kessandria, orc statues, Witch Lord) are in the game. The special rules (Revolving Room, Mist of Death, doors that vanish or return, reinforcements on the X squares, immunities) appear as messages and are applied by hand.
 
-### L'Orda degli Ogre
+### Against the Ogre Horde
 
-Sette missioni. Ogre, trono, pozzi dell'oscurità, lame oscillanti e tessere pavimento (superficie, Fossa del Caos, ponte sul pozzo, sale decorate) usano le icone di HeroScribe. I Punti Corpo degli Ogre sono un'unica fila che si segna a mano: l'app la mostra quando li rivela. Le Porte di Pietra hanno il loro disegno e chiedono se avete fatto i 2 teschi; gli incantesimi mentali compaiono come messaggi.
+Seven quests. Ogres, throne, pits of darkness, swinging blades and floor tiles (surface, Pit of Chaos, bridge over the pit, decorated rooms) use the HeroScribe icons. The Ogres' Body Points are a single row ticked off by hand: the app shows it when it reveals them. Stone Doors have their own drawing and ask whether you rolled the 2 skulls; mind spells appear as messages.
 
-### I Maghi di Morcar
+### Wizards of Morcar
 
-Cinque missioni. I quattro Maghi (Zanwrath, Fanrax, Boroush, Grawshak) con le loro statistiche e le guardie d'élite sono nel gioco, con le trappole magiche (fuoco, uragano, teletrasporto) disegnate sul pavimento. Incantesimi, statua magica, oscurità e trappole magiche si applicano a mano seguendo i messaggi. La missione finale non ha scale: termina quando i quattro Maghi sono morti.
+Five quests. The four Wizards (Zanwrath, Fanrax, Boroush, Grawshak) with their statistics and the elite guards are in the game, with the magic traps (fire, hurricane, teleport) drawn on the floor. Spells, magic statue, darkness and magic traps are applied by hand following the messages. The final quest has no stairway: it ends when the four Wizards are dead.
 
-### L'Orrore Ghiacciato
+### The Frozen Horror
 
-Dieci missioni: tre in solitaria per il Barbaro, poi sei di gruppo più una doppia. La doppia (9 e 10) è divisa in due missioni collegate dalla scala: l'app non conserva punti e mostri uccisi passando dall'una all'altra, vanno segnati a mano. Orrore Ghiacciato, Yeti, orsi polari, Gremlin, mercenari, PNG (Krag, Gothar, Vilor, Kelvinos) e le tessere di ghiaccio sono nel gioco. Ghiaccio scivoloso, scivoli, tunnel, stanze gelate, crepacci, nebbia e trappole Mostro Errante compaiono come messaggi e si applicano a mano. L'ingaggio dei Mercenari non è gestito.
+Ten quests: three solo ones for the Barbarian, then six group ones plus a double one. The double one (9 and 10) is split into two quests linked by the stairway: the app does not keep points and killed monsters when moving from one to the other, so note them by hand. Frozen Horror, Yeti, polar bears, Gremlins, mercenaries, NPCs (Krag, Gothar, Vilor, Kelvinos) and the ice tiles are in the game. Slippery ice, slides, tunnels, frozen rooms, crevasses, fog and Wandering Monster traps appear as messages and are applied by hand. Hiring Mercenaries is not handled.
 
-### Il Mago dello Specchio
+### The Mage of the Mirror
 
-Nove missioni: tre in solitaria per l'Elfo, poi cinque di gruppo più una doppia (9 e 10), unita in una sola: la metà destra del tabellone è la fortezza, la sinistra il Regno della Riflessione, che si scopre cercando il tesoro nella stanza dello specchio. Arcieri e guerrieri elfici, lupi giganti, Ogre, Sinestra, Tormuk, il Mastro Alchimista, i PNG (assistenti della Regina, Esploratore, Millandriell), specchi, santuario, sabbie mobili, botole collegate e saracinesche sono nel gioco. Botole, saracinesche, sabbie mobili, licantropia, incantesimi e trappole Mostro Errante compaiono come messaggi e si applicano a mano.
+Nine quests: three solo ones for the Elf, then five group ones plus a double one (9 and 10), merged into one: the right half of the board is the fortress, the left half the Realm of Reflection, which is revealed by searching for treasure in the mirror room. Elven archers and warriors, giant wolves, Ogres, Sinestra, Tormuk, the Master Alchemist, the NPCs (the Queen's handmaidens, Scout, Millandriell), mirrors, shrine, quicksand, linked trap doors and portcullises are in the game. Trap doors, portcullises, quicksand, lycanthropy, spells and Wandering Monster traps appear as messages and are applied by hand.
 
-### La Compagnia della Morte
+### The Company of Death
 
-Quattro mappe collegate, divise in quattro missioni da giocare nell'ordine 1, 2, 4, 3 (la mappa 3 è il covo di Hinsgrim). Guerrieri della Compagnia e Guardia del Destino, Hinsgrim, Delzarron e lo spirito di Vadim Gorfell sono nel gioco; le quattro armi dei guerrieri sono assegnate a rotazione. La parata con un solo scudo nero, i templi, le trappole dei forzieri e gli incantesimi compaiono come messaggi. Le porte sul bordo, una volta scoperte, portano tutti gli Eroi nella mappa accanto. Tornando in una mappa restano esplorazione, porte, trappole e tesori già trovati; i mostri sono di nuovo al loro posto, come dice il libro. Il gruppo viaggia sempre unito.
+Four linked maps, split into four quests to be played in the order 1, 2, 4, 3 (map 3 is Hinsgrim's lair). Company warriors and Doom Guard, Hinsgrim, Delzarron and the spirit of Vadim Gorfell are in the game; the four weapons of the warriors are assigned in rotation. The parry with a single black shield, temples, chest traps and spells appear as messages. Doors on the edge, once revealed, take all the Heroes to the next map. When you return to a map, exploration, doors, traps and treasures already found remain; the monsters are back in place, as the book says. The group always travels together.
 
-Nell'editor lo strumento Partenza (bandierina) sceglie la casella da cui partono gli eroi, al posto della scala.
+In the editor the Start tool (flag) chooses the square the heroes start from, in place of the stairway.
 
-Nella lista delle missioni (home ed editor) una spunta verde segna quelle completate con «Completa missione»; il dato resta nel browser.
+In the quest list (home and editor) a green tick marks those completed with **Complete quest**; this stays in the browser.
 
-### L'Ascesa del Dio del Caos
+### The Rise of the Chaos God
 
-Quattordici missioni in campagna, dall'isola di Nifon alla battaglia contro Grimdead. PNG: la principessa Miku e Lord Godor. Avversari con nome: Berag, il Capitano, Ginim, Borough (sano e ferito), Grimdead.
+A campaign of fourteen quests, from the isle of Nifon to the battle against Grimdead. NPCs: Princess Miku and Lord Godor. Named opponents: Berag, the Captain, Ginim, Borough (healthy and wounded), Grimdead.
 
-Regole da applicare a mano (la missione le mostra come messaggio): forzieri da trasportare (1), maledizione di Ginim (9), barriera magica (8), porte a senso unico e trasporto per eroe (7), immunità di Borough e Grimdead, sequenza degli artefatti per uccidere Grimdead (14). Nella 12 le porte teletrasportano: tocca la porta per tirare i dadi.
+Rules to apply by hand (the quest shows them as messages): chests to carry (1), Ginim's curse (9), magic barrier (8), one-way doors and per-hero transport (7), immunity of Borough and Grimdead, the sequence of artifacts to kill Grimdead (14). In quest 12 the doors teleport: tap the door to roll the dice.
 
-### Missioni indipendenti
+### Standalone quests
 
-24 missioni fuori dalle espansioni, in gran parte mini campagne: Gli Occhi del Caos (2), La Caccia alle Creature (3), Il Mago del Sonno (3), La Città degli Schiavi (5), Lord Kerg (3), più le missioni singole. Tra queste ce ne sono due in solitaria (Barbaro e Mago).
+24 quests outside the expansions, mostly mini campaigns: Eyes of Chaos (2), The Hunt for the Creatures (3), The Sleep Wizard (3), The City of Slaves (5), Lord Kerg (3), plus the single quests. Two of them are solo (Barbarian and Wizard).
 
-Mostri e PNG sono sul tabellone; le regole speciali compaiono come messaggi e si applicano a mano. Chiavi, oggetti portati da una missione all'altra e le zone all'aperto della Locanda del Caos non sono gestiti dall'app.
-
+Monsters and NPCs are on the board; the special rules appear as messages and are applied by hand. Keys, objects carried from one quest to another and the outdoor areas of The Inn of Chaos are not handled by the app.
 
 ## Editor
 
-- **A destra** della plancia: file (nuova, apri, salva, esporta, prova, aiuto) con in fondo il primo errore o la spunta verde, poi strumenti (seleziona, gomma, porta, porta segreta, tesoro, nuova creatura, ruota, annulla, ripeti, info), pezzi e proprietà.
-- **Info missione** (ⓘ): nome, descrizione e mostro errante. È già aperta su una missione nuova.
-- **Aiuto** (?): spiega ogni pulsante con esempi.
-- **Pezzi**: mobili, blocchi, trappole, mostri, personaggi. I pezzi grandi si ruotano e non possono attraversare muri o sovrapporsi.
-- **Trascinamento**: un pezzo dalla palette alla plancia, oppure pezzi e porte già messi. L'immagine segue il puntatore, il riquadro verde o rosso dice se si può lasciare lì.
-- **Nuova creatura**: nome, immagine, movimento, attacco, difesa, Corpo, Mente; boss oppure personaggio alleato.
-- **Testi**: descrizione, stanza scoperta, casella scoperta, ricerca, sconfitta (boss e personaggi), fine missione (scale).
-- **Porte**: possono essere chiuse a chiave.
-- **File**: nuova, apri (ufficiali o tue), importa, salva nelle mie missioni, esporta `.json`, prova.
+- **To the right** of the board: files (new, open, save, export, play test, help) with the first error or the green tick at the bottom, then tools (select, eraser, door, secret door, treasure, new creature, rotate, undo, redo, info), pieces and properties.
+- **Quest info** (ⓘ): name, description and wandering monster. It is already open on a new quest.
+- **Help** (?): explains every button with examples.
+- **Pieces**: furniture, blocks, traps, monsters, characters. Large pieces can be rotated and cannot cross walls or overlap.
+- **Dragging**: a piece from the palette to the board, or pieces and doors already placed. The image follows the pointer, the green or red box tells whether you can drop it there.
+- **New creature**: name, image, movement, attack, defence, Body, Mind; boss or allied character.
+- **Texts**: description, room revealed, square revealed, search, defeat (bosses and characters), end of quest (stairway).
+- **Doors**: can be locked.
+- **Files**: new, open (official or yours), import, save to my quests, export `.json`, play test.
 
-Controlli prima di provare: nome presente, esattamente una scala, pezzi e porte in posizione valida, mostro errante valido.
+Checks before testing: name present, exactly one stairway, pieces and doors in valid positions, valid wandering monster.
 
-| Tasto | Azione |
+| Key | Action |
 |---|---|
-| R | Ruota |
-| Canc / Backspace | Elimina la selezione |
-| Esc | Torna alla selezione |
-| Ctrl+Z | Annulla |
-| Ctrl+Shift+Z / Ctrl+Y | Ripeti |
+| R | Rotate |
+| Del / Backspace | Delete the selection |
+| Esc | Back to selection |
+| Ctrl+Z | Undo |
+| Ctrl+Shift+Z / Ctrl+Y | Redo |
 
-Punto di partenza diverso dalle scale, teletrasporti, porte finte o nascoste ed eventi speciali si impostano solo nel JSON. L'editor li conserva.
+A starting point other than the stairway, teleports, false or hidden doors and special events can only be set in the JSON. The editor keeps them.
 
-## Eroi e mostri
+## Heroes and monsters
 
-### Eroi
+### Heroes
 
-| Classe | Movimento (dadi) | Attacco | Difesa | Corpo | Mente |
+| Class | Movement (dice) | Attack | Defence | Body | Mind |
 |---|---|---|---|---|---|
-| Barbaro | 2 | 3 | 2 | 8 | 2 |
-| Nano | 2 | 2 | 2 | 7 | 3 |
-| Elfo | 2 | 2 | 2 | 6 | 4 |
-| Mago | 2 | 1 | 2 | 4 | 6 |
-| Ladro | 2 | 2 | 2 | 4 | 6 |
+| Barbarian | 2 | 3 | 2 | 8 | 2 |
+| Dwarf | 2 | 2 | 2 | 7 | 3 |
+| Elf | 2 | 2 | 2 | 6 | 4 |
+| Wizard | 2 | 1 | 2 | 4 | 6 |
+| Thief | 2 | 2 | 2 | 4 | 6 |
 
-Le abilità di classe sono solo indicate con un'icona.
+Class abilities are only indicated by an icon.
 
-### Mostri
+### Monsters
 
-| Mostro | Movimento | Attacco | Difesa | Corpo | Mente |
+| Monster | Movement | Attack | Defence | Body | Mind |
 |---|---|---|---|---|---|
 | Goblin | 10 | 2 | 1 | 1 | 1 |
-| Orco | 8 | 3 | 2 | 1 | 2 |
+| Orc | 8 | 3 | 2 | 1 | 2 |
 | Fimir | 6 | 3 | 3 | 2 | 3 |
-| Scheletro | 6 | 2 | 2 | 1 | 0 |
-| Zombi | 5 | 2 | 3 | 1 | 0 |
-| Mummia | 4 | 3 | 4 | 3 | 3 |
-| Guerriero del Caos | 7 | 4 | 4 | 3 | 3 |
-| Stregone del Caos | 7 | 4 | 4 | 3 | 3 |
+| Skeleton | 6 | 2 | 2 | 1 | 0 |
+| Zombie | 5 | 2 | 3 | 1 | 0 |
+| Mummy | 4 | 3 | 4 | 3 | 3 |
+| Chaos Warrior | 7 | 4 | 4 | 3 | 3 |
+| Chaos Warlock | 7 | 4 | 4 | 3 | 3 |
 | Gargoyle | 6 | 4 | 5 | 3 | 4 |
 
-## Salvataggi
+## Saves
 
-Tutto resta nel `localStorage` del browser: impostazioni, eroi, partita in corso, missioni salvate e bozza dell'editor. Cambiando browser o cancellando i dati si perde. Per conservare una missione usa **Esporta**. La partita in corso non si può esportare.
+Everything stays in the browser's `localStorage`: settings, heroes, current game, saved quests and editor draft. Changing browser or clearing the data loses it. To keep a quest use **Export**. The current game cannot be exported.
 
-## Formato delle missioni
+## Quest format
 
-JSON, versione 2. La plancia ha 19 righe e 26 colonne; una casella è `"riga-colonna"` a partire da 1. Le stanze sono definite in `src/game/board.json`.
+JSON, version 2. The board has 19 rows and 26 columns; a square is `"row-column"` starting from 1. Rooms are defined in `src/game/board.json`.
 
 ```json
 {
   "version": 2,
-  "name": "Esempio",
-  "description": "Testo letto all'inizio.",
+  "name": "Example",
+  "description": "Text read at the start.",
+  "lang": "en",
   "wandering": "orc",
   "pieces": [
     { "id": "p1", "type": "stairs", "at": "2-2", "rot": 90 },
@@ -254,61 +260,60 @@ JSON, versione 2. La plancia ha 19 righe e 26 colonne; una casella è `"riga-col
   ],
   "doors": [{ "a": "3-5", "b": "3-6" }],
   "searches": ["4-5"],
-  "events": { "find@4-5": [{ "type": "message", "text": "25 monete d'oro." }] },
-  "roomTexts": { "A": "La stanza è fredda." },
+  "events": { "find@4-5": [{ "type": "message", "text": "25 gold coins." }] },
+  "roomTexts": { "A": "The room is cold." },
   "custom": {}
 }
 ```
 
-| Campo | Contenuto |
+| Field | Content |
 |---|---|
-| `wandering` | Tipo di mostro errante; `""` se non c'è |
-| `lang` | Opzionale: lingua dei testi, `it` (predefinita) o `en` |
-| `translations` | Opzionale: `{ "en": { "testo originale": "translation" } }` |
-| `start` | Opzionale: casella di partenza, se diversa dalle scale |
-| `exit` | Opzionale: casella d'uscita, per le missioni che non finiscono sulle scale |
-| `teleports` | Opzionale: da totale dei 2 dadi (`"2"`…`"12"`) a casella |
-| `pieces` | `at` è la casella in alto a sinistra; `rot` è 0, 90, 180 o 270 |
-| `doors` | Lato fra due caselle. Opzioni: `secret`, `locked`, `fake`, `hidden` (porta segreta che nessuna ricerca trova) |
-| `searches` | Caselle con un tesoro da cercare |
-| `events` | Chiave `evento@casella`; eventi `reveal`, `find`, `traps`, `defeated`, `end` |
-| `custom` | Creature della missione: `kind` (`monster`/`npc`), `name`, `img`, `boss`, `move`, `atk`, `def`, `hp`, `mp`. Possono ridefinire un tipo standard |
+| `wandering` | Wandering monster type; `""` if there is none |
+| `lang` | Optional: language of the texts, `it` (default) or `en` |
+| `translations` | Optional: `{ "en": { "original text": "translation" } }` |
+| `start` | Optional: starting square, if different from the stairway |
+| `exit` | Optional: exit square, for quests that do not end on the stairway |
+| `teleports` | Optional: from the total of 2 dice (`"2"`…`"12"`) to a square |
+| `pieces` | `at` is the top left square; `rot` is 0, 90, 180 or 270 |
+| `doors` | Side between two squares. Options: `secret`, `locked`, `fake`, `hidden` (secret door that no search finds) |
+| `searches` | Squares with a treasure to search for |
+| `events` | Key `event@square`; events `reveal`, `find`, `traps`, `defeated`, `end` |
+| `custom` | Quest creatures: `kind` (`monster`/`npc`), `name`, `img`, `boss`, `move`, `atk`, `def`, `hp`, `mp`. They can redefine a standard type |
 
-Azioni di un evento: `{ "type": "message", "text": "…" }`, `{ "type": "revealDoor", "door": "8-5|8-6" }` (con `"open": true` la porta si apre anche), `{ "type": "revealAll" }`.
+Event actions: `{ "type": "message", "text": "…" }`, `{ "type": "revealDoor", "door": "8-5|8-6" }` (with `"open": true` the door also opens), `{ "type": "revealAll" }`.
 
-Tipi di pezzo:
+Piece types:
 
-- **Mostri**: `goblin`, `orc`, `fimir`, `skeleton`, `zombie`, `mummy`, `chaoswarrior`, `chaoswarlock`, `gargoyle`
-- **Mobili**: `stairs`, `table`, `bookcase`, `cupboard`, `fireplace`, `weaponrack`, `tomb`, `torturetable`, `alchemistsbench`, `sorcererstable`, `gravestone`, `chest`, `throne`, `ogrethrone`
-- **Tessere pavimento**: `surface`, `chaosroom`, `pitroom`, `battleroom`, `carpetroom`, `suneyeroom` (scrivile per prime, così le figure stanno sopra)
-- **Blocchi**: `block`, `block2`
-- **Trappole**: `pit`, `spear`, `rock`, `arrow`
+- **Monsters**: `goblin`, `orc`, `fimir`, `skeleton`, `zombie`, `mummy`, `chaoswarrior`, `chaoswarlock`, `gargoyle`
+- **Furniture**: `stairs`, `table`, `bookcase`, `cupboard`, `fireplace`, `weaponrack`, `tomb`, `torturetable`, `alchemistsbench`, `sorcererstable`, `gravestone`, `chest`, `throne`, `ogrethrone`
+- **Floor tiles**: `surface`, `chaosroom`, `pitroom`, `battleroom`, `carpetroom`, `suneyeroom` (write them first, so the figures are drawn on top)
+- **Blocks**: `block`, `block2`
+- **Traps**: `pit`, `spear`, `rock`, `arrow`
 
-## Sviluppo
+## Development
 
-Vue 3, Quasar 2, Vite, TypeScript, Pinia, vue-i18n, Vitest. Icone Material Design.
+Vue 3, Quasar 2, Vite, TypeScript, Pinia, vue-i18n, Vitest. Material Design icons.
 
-    npm test          # regole, missioni, convertitore
+    npm test          # rules, quests, converter
     npm run build
 
-| Percorso | Contenuto |
+| Path | Content |
 |---|---|
-| `src/game/` | Regole, formato, validazione e convertitore, senza interfaccia |
-| `src/pages/` | Home, partita, editor |
-| `src/missions/` | Le missioni: `base/` e una cartella per ogni espansione |
-| `public/theme/<tema>/` | Tutto ciò che cambia con la grafica (`heroquest`, `morcarquest`, `pixelatedquest`): `img/` pedine, mobili, porte e tessere, `heroes/` ritratti, `sounds/` effetti e musiche, `ui/` tabellone, logo, favicon e sfondo. I nomi dei file sono uguali in tutti i temi |
-| `public/` | Font e bandiere, comuni a tutti i temi |
-| `tools/pixel-art/` | `node tools/pixel-art/gen.mjs` (serve Playwright) crea la grafica PixelatedQuest in `public/theme/pixelatedquest/` dai disegni Morcar |
-| `tools/sounds/` | `node tools/sounds/gen.mjs` (serve ffmpeg) crea i suoni di MorcarQuest e PixelatedQuest |
-| `tools/morcar-art/` | `node tools/morcar-art/gen.mjs` ridisegna la grafica MorcarQuest in `public/theme/morcarquest/` |
-| `.github/workflows/version.yml` | Versionamento |
+| `src/game/` | Rules, format, validation and converter, with no interface |
+| `src/pages/` | Home, game, editor |
+| `src/missions/` | The quests: `base/` and a folder for each expansion |
+| `public/theme/<theme>/` | Everything that changes with the graphics (`heroquest`, `morcarquest`, `pixelatedquest`): `img/` pieces, furniture, doors and tiles, `heroes/` portraits, `sounds/` effects and music, `ui/` board, logo, favicon and background. File names are the same in all themes |
+| `public/` | Fonts and flags, shared by all themes |
+| `tools/pixel-art/` | `node tools/pixel-art/gen.mjs` (needs Playwright) creates the PixelatedQuest graphics in `public/theme/pixelatedquest/` from the Morcar drawings |
+| `tools/sounds/` | `node tools/sounds/gen.mjs` (needs ffmpeg) creates the MorcarQuest and PixelatedQuest sounds |
+| `tools/morcar-art/` | `node tools/morcar-art/gen.mjs` redraws the MorcarQuest graphics in `public/theme/morcarquest/` |
+| `.github/workflows/version.yml` | Versioning |
 
-**Versione**: a ogni push su un branch una GitHub Action incrementa la patch in `package.json` con un nuovo commit. Dopo un push esegui `git pull` prima del commit successivo.
+**Version**: on every push to a branch a GitHub Action bumps the patch in `package.json` with a new commit. After a push run `git pull` before the next commit.
 
-## Limiti noti
+## Known limitations
 
-- Nessun controllo di distanza, percorso o linea di vista di attacchi e incantesimi.
-- Carte, equipaggiamento, oro e punti degli eroi non sono gestiti.
-- Incantesimi e disarmo delle trappole si risolvono al tavolo.
-- Le statistiche dei mostri non sono state confrontate con lo schermo del Master ufficiale.
-- Non provata su dispositivi veri, Safari o Firefox.
+- No check of distance, path or line of sight for attacks and spells.
+- Cards, equipment, gold and hero points are not handled.
+- Spells and trap disarming are resolved on the table.
+- Monster statistics have not been compared with the official Game Master screen.
