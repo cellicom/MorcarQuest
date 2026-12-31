@@ -31,6 +31,7 @@ export function parseMission (data: unknown): Mission {
     m.pieces.every(p => isObj(p) && typeof p.id === 'string' && isCell(p.at) && [0, 90, 180, 270].includes(p.rot) && defOf(m, p.type)) &&
     m.doors.every(d => isObj(d) && isCell(d.a) && isCell(d.b)) &&
     (m.start === undefined || isCell(m.start)) &&
+    (m.starts === undefined || (Array.isArray(m.starts) && m.starts.every(isCell))) &&
     (m.exit === undefined || isCell(m.exit)) &&
     (m.teleports === undefined || (isObj(m.teleports) && Object.values(m.teleports).every(isCell))) &&
     (m.entries === undefined || (Array.isArray(m.entries) && m.entries.every(isCell))) &&

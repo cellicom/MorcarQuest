@@ -191,7 +191,7 @@ export function openDoor (g: Game, d: Door): Notice[] {
   return out
 }
 
-export function newGame (mission: Mission, heroes: Hero[]): { game: Game, notices: Notice[] } {
+export function newGame (mission: Mission, heroes: Hero[], random = Math.random): { game: Game, notices: Notice[] } {
   const game: Game = {
     mission: JSON.parse(JSON.stringify(mission)),
     heroes: heroes.map(h => ({ ...h, alive: true, canSearch: true, at: undefined })),
@@ -202,7 +202,7 @@ export function newGame (mission: Mission, heroes: Hero[]): { game: Game, notice
   const stairs = game.mission.pieces.find(p => p.type === 'stairs')
   const start = game.mission.start ?? stairs?.at
   if (start) enter(game, start, notices)
-  placeHeroes(game)
+  placeHeroes(game, undefined, random)
   return { game, notices }
 }
 
@@ -330,7 +330,12 @@ export function wanderingMonster (g: Game, random = Math.random): { piece: Piece
 }
 
 /** heroes without a position start on the stairs, or around the quest's starting square */
-export function placeHeroes (g: Game, from?: Cell) {
+export function placeHeroes (g: Game, from?: Cell, random = Math.random) {
+  if (!from && g.mission.starts) {
+    const corners = g.mission.starts.slice(0, 4)
+    const fifth = g.mission.starts[4]
+    g.heroes.forEach((h, i) => { h.at ??= i < 4 ? corners.splice(Math.floor(random() * corners.length), 1)[0] : fifth })
+  }
   const stairs = g.mission.pieces.find(p => p.type === 'stairs')
   const anchor = from ?? g.mission.start ?? stairs?.at
   if (!anchor) return

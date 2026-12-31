@@ -53,6 +53,8 @@ export interface Mission {
   wandering: string
   /** where heroes begin, if not on the stairs */
   start?: Cell
+  /** one square per hero: the first four are dealt at random, a fifth hero takes the fifth */
+  starts?: Cell[]
   /** the way out, for quests that do not end on the stairs */
   exit?: Cell
   /** squares with a door on the edge of the board, in quests laid out over linked maps */

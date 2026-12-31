@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import Q00 from '../missions/base/Q00.json'
 import Q01 from '../missions/base/Q01.json'
 import Q02 from '../missions/base/Q02.json'
 import Q05 from '../missions/base/Q05.json'
@@ -428,5 +429,16 @@ describe('stone doors and portcullises', () => {
   it('can stand across a corridor, where a wooden door cannot', () => {
     expect(problems(mission({ start: '1-1', doors: [makeDoor('1-3', '1-4', { stone: true }), makeDoor('1-5', '1-6', { portcullis: true })] }))).toEqual([])
     expect(problems(mission({ start: '1-1', doors: [makeDoor('1-3', '1-4')] }))).toEqual(['badDoor'])
+  })
+})
+
+describe('the maze', () => {
+  it('deals a different corner to each hero, and the bottom edge to a fifth', () => {
+    const five = Array.from({ length: 5 }, () => newHero('elf', 'e'))
+    for (const random of [() => 0, () => 0.99, Math.random]) {
+      const at = newGame(parseMission(Q00), five, random).game.heroes.map(h => h.at)
+      expect(at.slice(0, 4).sort()).toEqual(['1-1', '1-26', '19-1', '19-26'])
+      expect(at[4]).toBe('19-10')
+    }
   })
 })

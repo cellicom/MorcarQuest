@@ -272,6 +272,7 @@ JSON, versione 2. La plancia ha 19 righe e 26 colonne; una casella è `"riga-col
 | `lang` | Opzionale: lingua dei testi, `it` (predefinita) o `en` |
 | `translations` | Opzionale: `{ "en": { "testo originale": "translation" } }` |
 | `start` | Opzionale: casella di partenza, se diversa dalle scale |
+| `starts` | Opzionale: una casella di partenza per eroe; le prime quattro sono estratte a sorte, la quinta va al quinto eroe |
 | `exit` | Opzionale: casella d'uscita, per le missioni che non finiscono sulle scale |
 | `teleports` | Opzionale: da totale dei 2 dadi (`"2"`…`"12"`) a casella |
 | `pieces` | `at` è la casella in alto a sinistra; `rot` è 0, 90, 180 o 270 |

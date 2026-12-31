@@ -272,6 +272,7 @@ JSON, version 2. The board has 19 rows and 26 columns; a square is `"row-column"
 | `lang` | Optional: language of the texts, `it` (default) or `en` |
 | `translations` | Optional: `{ "en": { "original text": "translation" } }` |
 | `start` | Optional: starting square, if different from the stairway |
+| `starts` | Optional: one starting square per hero; the first four are dealt at random, the fifth goes to the fifth hero |
 | `exit` | Optional: exit square, for quests that do not end on the stairway |
 | `teleports` | Optional: from the total of 2 dice (`"2"`…`"12"`) to a square |
 | `pieces` | `at` is the top left square; `rot` is 0, 90, 180 or 270 |

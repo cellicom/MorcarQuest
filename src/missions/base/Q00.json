@@ -2,9 +2,10 @@
  "version": 2,
  "lang": "it",
  "name": "0. Il labirinto",
- "description": "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da uno dei quattro angoli della plancia: spostateli lì prima di cominciare. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.",
+ "description": "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da un diverso angolo della plancia, estratto a sorte; un quinto Eroe parte dal bordo in basso. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.",
  "wandering": "orc",
  "start": "19-1",
+ "starts": ["1-1", "1-26", "19-1", "19-26", "19-10"],
  "pieces": [
   {
    "id": "p1",
@@ -208,7 +209,7 @@
  "translations": {
   "en": {
    "0. Il labirinto": "0. The Maze",
-   "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da uno dei quattro angoli della plancia: spostateli lì prima di cominciare. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.": "Your last test before setting out: use everything you have been taught and find the way out. The whole map is visible from the start. Each Hero begins in one of the four corners of the board: move them there before you begin. The quest ends when all the Heroes have reached the spiral stairway in the centre; the first to get there wins 100 gold coins.",
+   "La vostra ultima prova prima di partire: usate tutto ciò che vi è stato insegnato e trovate la via d'uscita. Tutta la mappa è visibile fin dall'inizio. Ogni Eroe parte da un diverso angolo della plancia, estratto a sorte; un quinto Eroe parte dal bordo in basso. La missione finisce quando tutti gli Eroi hanno raggiunto la scala a chiocciola al centro; il primo ad arrivarci vince 100 monete d'oro.": "Your last test before setting out: use everything you have been taught and find the way out. The whole map is visible from the start. Each Hero begins in a different corner of the board, drawn at random; a fifth Hero begins on the bottom edge. The quest ends when all the Heroes have reached the spiral stairway in the centre; the first to get there wins 100 gold coins.",
    "Siete usciti dal labirinto! Il primo Eroe arrivato alla scala riceve 100 monete d'oro.": "You are out of the maze! The first Hero to reach the stairway receives 100 gold coins."
   }
  }
