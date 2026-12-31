@@ -57,6 +57,11 @@ function colour (svg, name, folder) {
   if (token) {
     const [, ground, rim, skin, mid, clothes] = token
     // humans are drawn in paper, monsters in mid: so each takes its flesh from the right one
+    // Morcar is already in colour, like the favicon: only the frame takes the token colours
+    if (name.startsWith('YeOlde')) {
+      return svg.replace(`fill="${M_PAPER}" stroke="${M_INK}" stroke-width="5"`, `fill="${ground}" stroke="${rim}" stroke-width="7"`)
+        .replace(`stroke="${M_MID}" stroke-width="1.2"`, 'stroke="none" stroke-width="0"').replaceAll('#e0bd66', GOLD)
+    }
     const human = folder === 'heroes' || /Npc|Elf|Elven|Scout|Halberdier|Swordsman|Crossbowman|Kelvinos|Archmage|Millandriell/.test(name)
     svg = svg
       .replace(`fill="${M_PAPER}" stroke="${M_INK}" stroke-width="5"`, `fill="${ground}" stroke="${rim}" stroke-width="7"`)

@@ -177,6 +177,29 @@ Object.assign(FACES, {
   EyeOfChaos: line('M50 4 V22 M50 78 V96 M14 14 L28 28 M86 14 L72 28 M14 86 L28 72 M86 86 L72 72', 6) + path('M6 50 Q50 10 94 50 Q50 90 6 50Z') + dot(50, 50, 18, PAPER) + path('M50 34 Q58 50 50 66 Q42 50 50 34Z')
 })
 
+/** the MorcarQuest emblem, and Morcar himself: a hooded sorcerer reading, lit from below by the pages of his book */
+const GOLD = '#e0bd66', ROBE = '#7a3f9e', SHADE = '#4b2566', FLESH = '#e8b796', GLOW = '#fff0a8'
+const sorcerer =
+  // staff with its orb, behind the shoulder
+  line('M83 92 L86 24', 4.5, '#8a5a3a') + dot(86.5, 17, 7.5, '#63d8c8', INK, 2.5) + dot(84, 14.5, 2, PAPER) +
+  // robe and hood
+  path('M10 98 Q14 62 32 52 L68 52 Q86 62 90 98Z', ROBE, INK, 3) +
+  path('M24 56 Q18 24 40 12 Q48 3 62 2 Q55 8 58 12 Q80 24 76 56 Q64 66 50 66 Q36 66 24 56Z', ROBE, INK, 3) +
+  path('M32 50 Q28 24 50 19 Q72 24 68 50 Q60 62 50 62 Q40 62 32 50Z', SHADE, INK, 2) +
+  // face in the shadow of the hood: eyes on the page
+  path('M37 34 Q50 28 63 34 L61 50 Q50 58 39 50Z', FLESH, INK, 2) +
+  mirror(line('M39 36 L47 39', 3) + line('M41 42 H46', 2.6) + line('M39 35 L35 33', 2, PAPER)) +
+  line('M50 39 L48 47 L52 47', 1.8) +
+  // beard and moustache falling behind the book
+  path('M38 47 Q44 51 50 49 Q56 51 62 47 Q68 66 58 72 L54 66 L50 78 L46 66 L42 72 Q32 66 38 47Z', PAPER, INK, 2.5) +
+  line('M41 53 Q46 50 50 52 Q54 50 59 53', 2.5, MID) +
+  // the open book
+  path('M12 66 Q32 60 50 70 Q68 60 88 66 L86 90 Q68 84 50 94 Q32 84 14 90Z', '#a22633', INK, 3) +
+  path('M17 68 Q34 63 49 73 V88 Q34 80 18 85Z', GLOW, INK, 1.8) + path('M83 68 Q66 63 51 73 V88 Q66 80 82 85Z', GLOW, INK, 1.8) +
+  mirror(line('M23 72 Q34 70 44 76 M23 77 Q34 75 44 81', 1.8, '#8a5a3a')) +
+  // hands holding it
+  mirror(path('M8 80 Q14 72 20 80 L20 90 Q14 96 9 90Z', FLESH, INK, 2.2) + line('M13 82 H19 M13 87 H19', 1.3))
+
 /* ---- heroes ---- */
 const bigSword = path('M76 76 L88 24 L93 14 L96 26 L86 80Z', PAPER, INK, 2.5) + line('M70 70 L92 78 M80 76 L76 90', 5)
 const beardLong = skin('M30 54 Q40 62 50 58 Q60 62 70 54 Q70 80 50 100 Q30 80 30 54Z') + line('M40 68 L46 90 M50 68 V94 M60 68 L54 90', 1.8)
@@ -196,10 +219,7 @@ const heroes = {
     line('M50 56 L48 61 L52 62', 2) + line('M42 67 Q52 72 60 64', 2.8) + line('M22 90 Q50 70 78 90', 3, PAPER) + PROPS.dagger,
   'DragonStrike.Wizard_EU': path('M16 94 Q10 16 50 6 Q90 16 84 94Z', MID, INK, 3.5) + torso(INK) + skin('M32 40 Q34 24 50 24 Q66 24 68 40 Q68 62 50 76 Q32 62 32 40Z') +
     brows(43, 5, 11, 1, 3) + eyes(49, 6, 10, 1) + line('M50 50 L47 61 L52 61', 2) + line('M43 68 H57', 3) + line('M22 40 Q36 12 50 16 Q64 12 78 40', 4) + dot(50, 26, 3.5) + PROPS.staff,
-  'YeOldeInn.Morcar_EU': mirror(skin('M32 32 C8 20 0 46 14 58 C22 64 30 56 24 50 C14 50 14 38 30 44Z')) + path('M18 96 Q18 60 30 44 L70 44 Q82 60 82 96Z') +
-    skin('M32 34 Q34 18 50 18 Q66 18 68 34 L64 58 L50 80 L36 58Z', MID) + path('M30 36 Q32 12 50 12 Q68 12 70 36 L58 26 L50 34 L42 26Z') +
-    brows(40, 3, 15, 10, 4.5) + mirror(path('M34 44 L46 49 L36 52Z', PAPER, INK, 1.5) + dot(41, 49, 1.6)) + line('M50 46 L46 60 L53 60', 2.2) +
-    path('M39 65 Q50 62 61 65 L57 69 Q50 66 43 69Z') + path('M44 72 L50 96 L56 72 Q50 76 44 72Z') + line('M28 92 L50 84 L72 92', 3, PAPER),
+  'YeOldeInn.Morcar_EU': `<g transform="translate(4 3) scale(.92)">${sorcerer}</g>`,
 
   /* ---- people met in the quests ---- */
   'TheMageOfTheMirror.Prospector_EU': man({ hat: skin('M16 36 Q30 30 30 20 Q50 4 70 20 Q70 30 84 36 Q50 30 16 36Z', MID), mouth: '' }) +
@@ -491,29 +511,6 @@ function board () {
   out += line(walls, 8, '#0c0a12') + line(walls, 3, '#c9a24a')
   return svg(W, H, out, ' preserveAspectRatio="none"')
 }
-/** the MorcarQuest emblem: a hooded sorcerer reading, lit from below by the pages of his book */
-const GOLD = '#e0bd66', ROBE = '#7a3f9e', SHADE = '#4b2566', FLESH = '#e8b796', GLOW = '#fff0a8'
-const sorcerer =
-  // staff with its orb, behind the shoulder
-  line('M83 92 L86 24', 4.5, '#8a5a3a') + dot(86.5, 17, 7.5, '#63d8c8', INK, 2.5) + dot(84, 14.5, 2, PAPER) +
-  // robe and hood
-  path('M10 98 Q14 62 32 52 L68 52 Q86 62 90 98Z', ROBE, INK, 3) +
-  path('M24 56 Q18 24 40 12 Q48 3 62 2 Q55 8 58 12 Q80 24 76 56 Q64 66 50 66 Q36 66 24 56Z', ROBE, INK, 3) +
-  path('M32 50 Q28 24 50 19 Q72 24 68 50 Q60 62 50 62 Q40 62 32 50Z', SHADE, INK, 2) +
-  // face in the shadow of the hood: eyes on the page
-  path('M37 34 Q50 28 63 34 L61 50 Q50 58 39 50Z', FLESH, INK, 2) +
-  mirror(line('M39 36 L47 39', 3) + line('M41 42 H46', 2.6) + line('M39 35 L35 33', 2, PAPER)) +
-  line('M50 39 L48 47 L52 47', 1.8) +
-  // beard and moustache falling behind the book
-  path('M38 47 Q44 51 50 49 Q56 51 62 47 Q68 66 58 72 L54 66 L50 78 L46 66 L42 72 Q32 66 38 47Z', PAPER, INK, 2.5) +
-  line('M41 53 Q46 50 50 52 Q54 50 59 53', 2.5, MID) +
-  // the open book
-  path('M12 66 Q32 60 50 70 Q68 60 88 66 L86 90 Q68 84 50 94 Q32 84 14 90Z', '#a22633', INK, 3) +
-  path('M17 68 Q34 63 49 73 V88 Q34 80 18 85Z', GLOW, INK, 1.8) + path('M83 68 Q66 63 51 73 V88 Q66 80 82 85Z', GLOW, INK, 1.8) +
-  mirror(line('M23 72 Q34 70 44 76 M23 77 Q34 75 44 81', 1.8, '#8a5a3a')) +
-  // hands holding it
-  mirror(path('M8 80 Q14 72 20 80 L20 90 Q14 96 9 90Z', FLESH, INK, 2.2) + line('M13 82 H19 M13 87 H19', 1.3))
-
 const emblem = dot(50, 50, 49, GOLD, INK, 2) + dot(50, 50, 43, '#1d1530', INK, 2) +
   `<g transform="translate(13 12) scale(.74)">${sorcerer}</g>`
 fs.mkdirSync(OUT + 'ui', { recursive: true })
