@@ -110,7 +110,7 @@ Tocca le scale (o l'uscita, segnata sulla plancia) o il pulsante **Completa miss
 | Musica di sottofondo | attiva |
 | Effetti sonori | attivi |
 | Lettura vocale dei testi (usa la voce del browser) | spenta |
-| Grafiche: **MorcarQuest** (tabellone, pedine, mobili, logo, icona della scheda e testata ridisegnati), **PixelatedQuest** (le stesse cose in pixel art 8-bit, già a colori) o **HeroQuest** (classiche). Ogni grafica ha i suoi suoni e le sue musiche | HeroQuest |
+| Grafiche: **MorcarQuest** (tabellone, pedine, mobili, logo, icona della scheda e testata ridisegnati), **PixelatedQuest** (le stesse cose in pixel art 8-bit, già a colori) o **HeroQuest** (classiche). Ogni grafica ha i suoi suoni e le sue musiche | MorcarQuest |
 | Colora icone: eroi rossi, mobili marroni, nemici verdi, porte grigie, trappole viola, PNG blu, blocchi ardesia, tessere verde acqua; le scale restano nere (le foto dei giocatori restano com'erano) | spenta |
 | Lingua (bandiere italiana e inglese) | quella di sistema; inglese se non è l'italiano |
 

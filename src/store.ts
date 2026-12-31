@@ -41,7 +41,7 @@ export const questList = (mine: Mission[]) => [
 ]
 
 export const useStore = defineStore('app', () => {
-  const defaults = { bgm: true, se: true, tts: false, art: 'heroquest' as ArtSet, color: false, lang: i18n.global.locale.value as 'it' | 'en' }
+  const defaults = { bgm: true, se: true, tts: false, art: 'morcar' as ArtSet, color: false, lang: i18n.global.locale.value as 'it' | 'en' }
   const settings = reactive(load<typeof defaults>('mq2_settings', defaults, v => ({ ...defaults, ...v })))
   const heroes = ref<Hero[]>(load('mq2_heroes', [newHero('barbarian', 'Aragorn'), newHero('dwarf', 'Ghimli'), newHero('elf', 'Legolas'), newHero('wizard', 'Gandalf'), newHero('thief', 'Bilbo')]))
   if (heroes.value.length === 4) heroes.value.push(newHero('thief', 'Bilbo')) // saved when four was the maximum

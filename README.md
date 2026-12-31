@@ -110,7 +110,7 @@ Tap the stairway (or the exit, marked on the board) or the **Complete quest** bu
 | Background music | on |
 | Sound effects | on |
 | Text to speech (uses the browser voice) | off |
-| Graphics: **MorcarQuest** (redrawn board, pieces, furniture, logo, tab icon and header), **PixelatedQuest** (the same in 8-bit pixel art, already coloured) or **HeroQuest** (classic). Each set has its own sounds and music | HeroQuest |
+| Graphics: **MorcarQuest** (redrawn board, pieces, furniture, logo, tab icon and header), **PixelatedQuest** (the same in 8-bit pixel art, already coloured) or **HeroQuest** (classic). Each set has its own sounds and music | MorcarQuest |
 | Colour the icons: heroes red, furniture brown, enemies green, doors grey, traps purple, NPCs blue, blocks slate, tiles teal; stairways stay black (player photos stay as they were) | off |
 | Language (Italian and English flags) | system language; English if it is not Italian |
 
